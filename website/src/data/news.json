@@ -1,10 +1,103 @@
 {
-  "synced_at": "2026-11-28T16:53:48+00:00",
+  "synced_at": "2026-11-28T23:41:36+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13611011",
+      "title": "Motherwell seal comfortable win over Hibernian to climb out of bottom two",
+      "url": "https://www.skysports.com/football/news/13611011/motherwell-3-0-hibs-emmanuel-longelo-oscar-priestman-and-callum-hendry-on-target-as-home-side-move-out-of-scottish-premiership-bottom-two",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13617818",
+      "title": "Aberdeen 2-0 Dundee",
+      "url": "https://www.skysports.com/football/video/13617818/aberdeen-2-0-dundee-scottish-premiership-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13617765",
+      "title": "'We threw everything at it!' - McInnes reacts as Rangers go top",
+      "url": "https://www.skysports.com/football/video/13617765/rangers-derek-mcinnes-reacts-to-dramatic-win-over-falkirk-as-gers-go-top-of-the-table-we-threw-everything-at-it",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13617794",
+      "title": "Ipswich come from behind TWICE to share points with Villa",
+      "url": "https://www.skysports.com/football/video/13617794/ipswich-town-2-2-aston-villa-premier-league-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13617788",
+      "title": "What does Man Utd 0-4 Brentford mean for Mauricio Pochettino? - The Verdict",
+      "url": "https://www.skysports.com/football/video/13617788/manchester-utd-0-4-brentford-what-does-heavy-defeat-mean-for-mauricio-pochettino",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13613218",
+      "title": "Ipswich twice fight back in exciting draw with Villa",
+      "url": "https://www.skysports.com/football/news/13613218/ipswich-2-2-aston-villa-leif-davis-grabs-equaliser-as-town-show-powers-of-recovery",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13617782",
+      "title": "'They want a penalty there!' - Ipswich pen shout",
+      "url": "https://www.skysports.com/football/video/13617782/header-d-oshea-ipswich-2-2-aston-villa",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13617771",
+      "title": "Pochettino admits Man Utd job is tougher than he expected",
+      "url": "https://www.skysports.com/football/news/13617771/mauricio-pochettino-admits-manchester-united-job-tougher-than-expected-after-second-successive-4-0-premier-league-thrashing",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
     {
       "slug": "13617528",
       "title": "Bristol Rovers 1-3 Tranmere Rovers",
@@ -403,228 +496,127 @@
       "byline": ""
     },
     {
-      "slug": "13616211",
-      "title": "Crawley 0-0 Barnet",
-      "url": "https://www.skysports.com/football/video/13616211/crawley-town-0-0-barnet-league-two-highlights",
+      "slug": "13617850",
+      "title": "Bellingham sent off for diving during Real Madrid defeat!",
+      "url": "https://www.skysports.com/football/video/13617850/jude-bellingham-sent-off-for-diving-during-real-madrid-defeat",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/768x432/f7b92c84841d67b88ecab7a63b980400979e54bdf61444bff358fd67c6091358_7415770.jpg?20261124222445",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13616210",
-      "title": "Bromley 1-1 Wycombe",
-      "url": "https://www.skysports.com/football/video/13616210/bromley-1-1-wycombe-league-one-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/768x432/32eec1a9e396cff963dd36da70aec323abe40a16e01de1355c49457f4141fedd_7415767.jpg?20261124222341",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13610591",
-      "title": "Rangers edge Aberdeen in five-goal thriller to cut Celtic's Premiership lead",
-      "url": "https://www.skysports.com/football/news/13610591/rangers-3-2-aberdeen-gers-beat-dons-in-five-goal-thriller-to-cut-celtics-premiership-lead-to-one-point",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/768x432/skysports-rangers-aberdeen_7415736.jpg?20261124220106",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13616026",
-      "title": "Millwall hit with partial stadium closure for discriminatory chanting",
-      "url": "https://www.skysports.com/football/video/13616026/millwall-hit-with-partial-stadium-closure-for-discriminatory-chanting",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/768x432/skysports-millwall-fairbrother_7415417.jpg?20261124153817",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13616010",
-      "title": "Could Man Utd really be relegated this season?",
-      "url": "https://www.skysports.com/football/video/13616010/explained-could-manchester-united-really-be-relegated-this-season",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/768x432/skysports-walker-pochettino_7415397.jpg?20261124151712",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13616003",
-      "title": "Explained: How Senegal have won the 2025 AFCON title... again!",
-      "url": "https://www.skysports.com/football/video/13616003/afcon-how-senegal-have-won-the-2025-afcon-title-again",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/768x432/skysports-afcon-senegal-morocco_7415368.jpg?20261124145447",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13615545",
-      "title": "Senegal confirmed AFCON 2025 champions after appeal",
-      "url": "https://www.skysports.com/football/news/13615545/senegal-crowned-afcon-2025-champions-by-court-of-arbitration-for-sport-following-appeal",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/768x432/skysports-sadio-mane_7415365.jpg?20261124145012",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13615754",
-      "title": "Millwall first club hit with partial closure over discriminatory chants",
-      "url": "https://www.skysports.com/football/news/13615754/millwall-forced-to-partially-close-the-den-after-commission-proves-fa-charges-of-discriminatory-chanting",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/768x432/skysports-the-den-millwall_7414741.jpg?20261123192207",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13617579",
-      "title": "'They're in trouble' - Merse reacts to Brentford's goals at Man Utd",
-      "url": "https://www.skysports.com/football/video/13617579/manchester-utd-vs-brentford-paul-merson-reacts-to-both-goals-from-the-visitors",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-paul-merson-man-utd_7418741.jpg?20261128154348",
-      "excerpt": "Paul Merson reacts to all three goals as Manchester United fall 3-0 behind in Mauricio Pochettino's first game in charge at Old Trafford.",
-      "published_label": "28 November 2026 · 15:37",
-      "published_iso": "2026-11-28T15:37:00+00:00",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-d-sa_7419287.jpg?20261128224745",
+      "excerpt": "Jude Bellingham was sent off after receiving a second yellow card after he was seen diving on VAR during Real Madrid's game against Deportivo Alaves.",
+      "published_label": "28 November 2026 · 22:45",
+      "published_iso": "2026-11-28T22:45:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Paul Merson reacts to all three goals as Manchester United fall 3-0 behind in Mauricio Pochettino's first game in charge at Old Trafford."
+        "Jude Bellingham was sent off after receiving a second yellow card after he was seen diving on VAR during Real Madrid's game against Deportivo Alaves."
       ]
     },
     {
-      "slug": "13617537",
-      "title": "Late Field volley rescues point for Norwich",
-      "url": "https://www.skysports.com/football/video/13617537/preston-1-1-norwich-city-championship-highlights",
+      "slug": "13617848",
+      "title": "'We want more women in the game' - Wiegman gives masterclass to aspiring female coaches",
+      "url": "https://www.skysports.com/football/video/13617848/lionesses-england-manager-sarina-wiegman-welcomes-three-aspiring-elite-female-coaches-to-st-george-s-park",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-preston-norwich-highlights_7418652.jpg?20261128145344",
-      "excerpt": "Highlights of the Sky Bet Championship match between Preston and Norwich City.",
-      "published_label": "28 November 2026 · 14:42",
-      "published_iso": "2026-11-28T14:42:00+00:00",
+      "image": "https://e0.365dm.com/26/11/2048x1152/sky-sports-england-sarina-wiegman_7419292.jpg?20261128230142",
+      "excerpt": "The Chase football coaching programme is helping to create more inspirational female coaches across the UK, by providing fully funded access to qualifications for people from low-income backgrounds. For more info, visit: https://shorturl.at…",
+      "published_label": "28 November 2026 · 22:41",
+      "published_iso": "2026-11-28T22:41:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Highlights of the Sky Bet Championship match between Preston and Norwich City."
+        "The Chase football coaching programme is helping to create more inspirational female coaches across the UK, by providing fully funded access to qualifications for people from low-income backgrounds. For more info, visit: https://shorturl.at/4VkHk"
       ]
     },
     {
-      "slug": "13617558",
-      "title": "Exeter City 0-0 Crawley",
-      "url": "https://www.skysports.com/football/news/13617558/exeter-city-0-0-crawley",
+      "slug": "13617847",
+      "title": "Papers: Ex-Man City boss in frame for Arsenal Women job",
+      "url": "https://www.skysports.com/football/transfer-paper-talk/13617847/arsenal-women-nick-cushing-among-candidates-to-replace-renee-slegers-at-the-emirates",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/23/01/2048x1152/skysports-efl-league-two-gholam_6025971.jpg?20230116150032",
-      "excerpt": "Exeter failed to make the most of their dominance as they were held to a goalless draw at home by Crawley Town in League Two.",
-      "published_label": "28 November 2026 · 14:00",
-      "published_iso": "2026-11-28T14:00:00+00:00",
+      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
+      "excerpt": "The top stories and transfer rumours from Sunday's newspapers... Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW WSL",
+      "published_label": "28 November 2026 · 22:30",
+      "published_iso": "2026-11-28T22:30:00+00:00",
       "byline": "Sky Sports",
       "body": [
-        "Exeter failed to make the most of their dominance as they were held to a goalless draw at home by Crawley Town in League Two.",
-        "Exeter's Ethan Sutherland curled a free kick narrowly wide from 20 yards and George Birch failed to make connection to a Sutherland cross as Exeter stated their intent from the start.",
-        "Josh Gordon was then denied by a superb stop from Crawley goalkeeper Vito Mannone, low down to his left before Birch dragged another effort wide from distance. Watch FREE League Two highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺",
-        "Crawley's first effort came five minutes before half-time when Dylan Morgan's shot deflected high, but it was a half devoid of clear-cut opportunities."
+        "The top stories and transfer rumours from Sunday's newspapers... Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW WSL",
+        "Denver Summit and fomer Man City head coach Nick Cushing has been identified as a candidate to become the next Arsenal Women head coach following the departure of Renee Slegers - The Athletic EFL",
+        "West Ham United head coach Scott Parker has described Jarrod Bowen's ankle injury as a \"big blow\", with the winger set to have a scan to determine its severity - The Athletic",
+        "Jamie Vardy's future at Burnley is in doubt after he was left out of the matchday squad and ended up watching his old club Leicester instead - Daily Telegraph European Football"
       ]
     },
     {
-      "slug": "13617556",
-      "title": "MK Dons 0-0 Notts County",
-      "url": "https://www.skysports.com/football/news/13617556/mk-dons-0-0-notts-county",
+      "slug": "13617797",
+      "title": "How much worse can it possibly get for Man Utd?",
+      "url": "https://www.skysports.com/football/news/13617797/manchester-united-get-worse-by-the-week-is-this-rock-bottom-or-can-new-levels-of-low-be-found-in-the-perils-of-the-premier-league-relegation-scrap",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/23/01/2048x1152/skysports-efl-league-one-gholam_6025969.jpg?20230116150021",
-      "excerpt": "MK Dons and 10-man Notts County played out a goalless draw at Stadium MK in League One.",
-      "published_label": "28 November 2026 · 14:00",
-      "published_iso": "2026-11-28T14:00:00+00:00",
-      "byline": "Sky Sports",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-premier-league-mauricio-pochettino_7418895.jpg?20261128171021",
+      "excerpt": "Mauricio Pochettino is new to this. It's not his fault. But one might argue there is a reason Joshua Zirkzee had not started a Premier League game since early May until Saturday. He is not very good.",
+      "published_label": "28 November 2026 · 22:30",
+      "published_iso": "2026-11-28T22:30:00+00:00",
+      "byline": "Laura Hunter",
       "body": [
-        "MK Dons and 10-man Notts County played out a goalless draw at Stadium MK in League One.",
-        "County's Daniel Kanu was sent off for a headbutt just after the hour mark, but neither side were at their fluent best as the game ended all square.",
-        "The draw extended MK Dons' unbeaten run to six league games, while the Magpies have lost just one of their last five. Watch FREE League Two highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺",
-        "A tight first half yielded few opportunities. MK Dons' best opportunity saw Magpies goalkeeper James Belshaw deny Alex Gilbey's attempt, while the visitors saw Luka Smyth volley wide and James Gibbons' cross-shot hit the post."
+        "Mauricio Pochettino is new to this. It's not his fault. But one might argue there is a reason Joshua Zirkzee had not started a Premier League game since early May until Saturday. He is not very good.",
+        "The new Manchester United boss is of course learning on the job. He is not just contending with one problem position, but many.",
+        "A defence so bad it breaks records weekly. A midfield so open buses could drive through it. And an attack so devoid of conviction it's easy to forget a forward is on the field of play at all.",
+        "What makes this Manchester United mire so soul-destroying for fans is its pervasiveness. A scroll of social media on Saturday evening neatly painted the picture: debate roared over which department was most at fault for shipping four goals to a Brentford side that had not won at Old Trafford in 89 years."
       ]
     },
     {
-      "slug": "13617551",
-      "title": "Peterborough 1-2 Cambridge",
-      "url": "https://www.skysports.com/football/news/13617551/peterborough-1-2-cambridge",
+      "slug": "13617841",
+      "title": "Motherwell 3-0 Hibernian",
+      "url": "https://www.skysports.com/football/video/13617841/motherwell-3-0-hibernian-scottish-premiership",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/23/01/2048x1152/skysports-efl-league-one-gholam_6025969.jpg?20230116150021",
-      "excerpt": "Ben Knight netted a late winner as Cambridge earned the bragging rights with their first away league derby-day victory at Peterborough since 1990 as they triumphed 2-1 at the Weston Homes Stadium.",
-      "published_label": "28 November 2026 · 14:00",
-      "published_iso": "2026-11-28T14:00:00+00:00",
+      "image": "https://e0.365dm.com/26/11/2048x1152/2e308a2da393b1024be16203f01cff570c5cfcabe51c93947192d2814c1b8f0a_7419272.jpg?20261128221103",
+      "excerpt": "Highlights from the Scottish Premiership match between Motherwell and Hibernian.",
+      "published_label": "28 November 2026 · 22:04",
+      "published_iso": "2026-11-28T22:04:00+00:00",
       "byline": "Sky Sports",
+      "kind": "video",
       "body": [
-        "Ben Knight netted a late winner as Cambridge earned the bragging rights with their first away league derby-day victory at Peterborough since 1990 as they triumphed 2-1 at the Weston Homes Stadium.",
-        "The pressure continued to pile on Posh boss Robbie Savage after his side squandered a 1-0 lead as their woeful run stretched to just one win in nine in all competitions.",
-        "Visiting goalkeeper Jake Eastwood did well to tip Harry Ashfield's flick from a long throw over the bar and produced an even better save to push the same player's low strike past a post in the 15th minute. Watch FREE League One highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺",
-        "Harry Leonard fired Posh in front with his 11th goal of the season after he was sent on his way by Harrison Jones in the 33rd minute."
+        "Highlights from the Scottish Premiership match between Motherwell and Hibernian."
       ]
     },
     {
-      "slug": "13616450",
-      "title": "Chaotic and controversial - Norwich rescue point at Preston",
-      "url": "https://www.skysports.com/football/news/13616450/preston-1-1-norwich-sam-field-rescues-point-for-canaries-as-philippe-clement-sent-off-in-game-with-referee-drama",
+      "slug": "13617835",
+      "title": "Rangers 2-1 Falkirk",
+      "url": "https://www.skysports.com/football/video/13617835/rangers-2-1-falkirk-scottish-premiership-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-efl-championship_7418595.jpg?20261128142008",
-      "excerpt": "Sam Field's late equaliser ensured Norwich left Deepdale with a deserved share of the spoils in a 1-1 draw with Preston on a chaotic afternoon involving referee drama and plenty of cards shown.",
-      "published_label": "28 November 2026 · 14:00",
-      "published_iso": "2026-11-28T14:00:00+00:00",
+      "image": "https://e0.365dm.com/26/11/2048x1152/8256c3accc293b0b3f7d58011a6d987be26bc269a6525e5b90d738778414658b_7419253.jpg?20261128212304",
+      "excerpt": "Watch highlights from the Scottish Premiership match between Rangers and Falkirk.",
+      "published_label": "28 November 2026 · 21:20",
+      "published_iso": "2026-11-28T21:20:00+00:00",
       "byline": "Sky Sports",
+      "kind": "video",
       "body": [
-        "Sam Field's late equaliser ensured Norwich left Deepdale with a deserved share of the spoils in a 1-1 draw with Preston on a chaotic afternoon involving referee drama and plenty of cards shown.",
-        "The 28-year-old's 86th-minute drive from the edge of the area found the net via a bounce and a slight deflection, cancelling out a penalty 12 minutes earlier from Delano Burgzorg.",
-        "The substitute converted from the spot after Ben Chrisene had upended Alfie Devine as he tried to latch on to Andrija Vukcevic's teasing cross. Watch FREE Championship highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺",
-        "Preston were happy to let Norwich have the ball and the Canaries took until the 20th minute to engineer a meaningful chance as Anthony Musaba's first-time effort from Kellen Fisher's low centre was deflected just over the bar by Stanley Mills."
+        "Watch highlights from the Scottish Premiership match between Rangers and Falkirk."
       ]
     },
     {
-      "slug": "13616442",
-      "title": "Wolves held by managerless Lincoln",
-      "url": "https://www.skysports.com/football/news/13616442/lincoln-0-0-wolves-managerless-imps-end-run-of-five-straight-defeats-to-claim-valuable-point",
+      "slug": "13617825",
+      "title": "Can Man Utd turn things around? Young unconvinced by Man Utd squad",
+      "url": "https://www.skysports.com/football/video/13617825/manchester-utd-0-4-brentford-ashley-young-reflects-on-pochettinos-first-home-loss",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-lincoln-wolves_7418655.jpg?20261128145446",
-      "excerpt": "Lincoln ended a run of five straight defeats as they held high-flying Wolves to a 0-0 stalemate to earn a valuable Championship point.",
-      "published_label": "28 November 2026 · 14:00",
-      "published_iso": "2026-11-28T14:00:00+00:00",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-young-man-utd_7419228.jpg?20261128203916",
+      "excerpt": "Ashley Young discusses Manchester United's 4-0 loss to Brentford, their current slump and how Mauricio Pochettino can turn things around.",
+      "published_label": "28 November 2026 · 20:34",
+      "published_iso": "2026-11-28T20:34:00+00:00",
       "byline": "Sky Sports",
+      "kind": "video",
       "body": [
-        "Lincoln ended a run of five straight defeats as they held high-flying Wolves to a 0-0 stalemate to earn a valuable Championship point.",
-        "The Imps had sacked head coaches Tom Shaw and Chris Cohen in midweek, and the players turned in a gutsy display for interim boss Shaun Pearson, more than matching Wolves throughout.",
-        "And they were a coat of paint from snatching a surprise victory, with Ben House's second-half strike hitting the crossbar as Wanderers laboured in the pouring rain. Watch FREE Championship highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺",
-        "Pearson made four changes to the side that were hammered 4-0 at Charlton in midweek, a defeat that prompted the dismissal of Shaw and Cohen, while Wolves recalled skipper Toti Gomes, one of three changes to their starting XI."
+        "Ashley Young discusses Manchester United's 4-0 loss to Brentford, their current slump and how Mauricio Pochettino can turn things around."
       ]
     },
     {
-      "slug": "13616430",
-      "title": "Montgomery strikes to earn 10-man Blackburn win over Charlton",
-      "url": "https://www.skysports.com/football/news/13616430/blackburn-1-0-charlton-kristi-montgomery-strikes-late-to-give-10-man-rovers",
+      "slug": "13617821",
+      "title": "St Mirren 1-4 Kilmarnock",
+      "url": "https://www.skysports.com/football/video/13617821/st-mirren-1-4-kilmarnock-scottish-premiership-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-blackburn-charlton_7418645.jpg?20261128144625",
-      "excerpt": "Kristi Montgomery struck late to give 10-man Blackburn a deserved 1-0 win over Charlton.",
-      "published_label": "28 November 2026 · 14:00",
-      "published_iso": "2026-11-28T14:00:00+00:00",
+      "image": "https://e0.365dm.com/26/11/2048x1152/7c15bf3b16fff0fa64d4448539f73b6d11c12054256d127c13d3a70442710620_7419215.jpg?20261128202118",
+      "excerpt": "Highlights from the Scottish Premiership match between St Mirren and Kilmarnock.",
+      "published_label": "28 November 2026 · 20:30",
+      "published_iso": "2026-11-28T20:30:00+00:00",
       "byline": "Sky Sports",
+      "kind": "video",
       "body": [
-        "Kristi Montgomery struck late to give 10-man Blackburn a deserved 1-0 win over Charlton.",
-        "In their first home game since Tony Mowbray stepped back, the hosts put in a dominant and gutsy display which epitomised their manager, for whom the whole stadium paused to applaud in the fourth minute.",
-        "They were frustrated for much of the afternoon as a combination of Arthur Okonkwo, the woodwork and wasteful finishing looked to thwart them. Watch FREE Championship highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺",
-        "But Montgomery's stunning curling effort in the 77th minute - his second of the season - gave them a win and they held on despite Sean McLoughlin's straight red card eight minutes from the end."
+        "Highlights from the Scottish Premiership match between St Mirren and Kilmarnock."
       ]
     }
   ]
