@@ -1,10 +1,117 @@
 {
-  "synced_at": "2026-11-29T07:28:53+00:00",
+  "synced_at": "2026-11-29T16:56:57+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13613234",
+      "title": "Maddison scores direct from a corner as Spurs win at 10-man Sunderland",
+      "url": "https://www.skysports.com/football/news/13613234/sunderland-0-2-tottenham-james-maddisons-double-downs-10-man-sunderland-after-thomas-meuniers-red-card",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13618024",
+      "title": "Maddison double gives Spurs win over 10-man Sunderland",
+      "url": "https://www.skysports.com/football/video/13618024/sunderland-0-2-spurs-premier-league-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13618020",
+      "title": "Wharton nips in with a second for Palace late on",
+      "url": "https://www.skysports.com/football/video/13618020/goal-j-strand-larsen-crystal-palace-2-3-hull",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13618011",
+      "title": "Strand Larsen pulls one back for Palace",
+      "url": "https://www.skysports.com/football/video/13618011/goal-j-strand-larsen-90-crystal-palace-1-3-hull",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13618006",
+      "title": "'Glorious football' as Slater makes it THREE for Hull",
+      "url": "https://www.skysports.com/football/video/13618006/goal-r-slater-80-crystal-palace-0-2-hull",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13617999",
+      "title": "Direct corner goal! Maddison scores second in spectacular fashion",
+      "url": "https://www.skysports.com/football/video/13617999/goal-j-maddison-sunderland-0-2-spurs",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13617994",
+      "title": "'The ref's stuck with his decision!' - Celtic denied penalty after VAR check!",
+      "url": "https://www.skysports.com/football/video/13617994/hes-stuck-with-his-decision-celtic-denied-penalty-after-var-check",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13617995",
+      "title": "Super-subs Scott and Kluivert combine to give Bournemouth the lead!",
+      "url": "https://www.skysports.com/football/video/13617995/goal-j-kluivert-62-fulham-1-2-bournemouth",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13617989",
+      "title": "Roefs produces stunning save to deny Tonali header from close range",
+      "url": "https://www.skysports.com/football/video/13617989/save-r-roefs-54-sunderland-0-1-spurs",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
     {
       "slug": "13617528",
       "title": "Bristol Rovers 1-3 Tranmere Rovers",
@@ -392,264 +499,129 @@
       "kind": "video"
     },
     {
-      "slug": "13610596",
-      "title": "Hibernian finally register home win after battling past Dundee",
-      "url": "https://www.skysports.com/football/news/13610596/hibernian-2-1-dundee-goals-from-martin-boyle-and-chris-cadden-secure-hibs-win-at-easter-road-for-first-time-in-eight-months",
+      "slug": "13618049",
+      "title": "'SIUUU!' | Hearts score two in quick succession to take the lead against Celtic!",
+      "url": "https://www.skysports.com/football/video/13618049/siuuu-hearts-score-two-in-quick-succession-to-take-the-lead-against-celtic",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/768x432/skysports-hibs-dundee_7415758.jpg?20261124222004",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13617850",
-      "title": "Bellingham sent off for diving during Real Madrid defeat!",
-      "url": "https://www.skysports.com/football/video/13617850/jude-bellingham-sent-off-for-diving-during-real-madrid-defeat",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-d-sa_7419287.jpg?20261128224745",
-      "excerpt": "Jude Bellingham was sent off after receiving a second yellow card after he was seen diving on VAR during Real Madrid's game against Deportivo Alaves.",
-      "published_label": "28 November 2026 · 22:45",
-      "published_iso": "2026-11-28T22:45:00+00:00",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-l-o_7419770.jpg?20261129164318",
+      "excerpt": "Hearts scored two quick goals to take the lead against Celtic.",
+      "published_label": "29 November 2026 · 16:36",
+      "published_iso": "2026-11-29T16:36:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Jude Bellingham was sent off after receiving a second yellow card after he was seen diving on VAR during Real Madrid's game against Deportivo Alaves."
+        "Hearts scored two quick goals to take the lead against Celtic."
       ]
     },
     {
-      "slug": "13617848",
-      "title": "'We want more women in the game' - Wiegman gives masterclass to aspiring female coaches",
-      "url": "https://www.skysports.com/football/video/13617848/lionesses-england-manager-sarina-wiegman-welcomes-three-aspiring-elite-female-coaches-to-st-george-s-park",
+      "slug": "13618046",
+      "title": "Bournemouth defeat Fulham to claim eleventh win in a row despite late red",
+      "url": "https://www.skysports.com/football/video/13618046/fulham-1-2-bournemouth-premier-league-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/sky-sports-england-sarina-wiegman_7419292.jpg?20261128230142",
-      "excerpt": "The Chase football coaching programme is helping to create more inspirational female coaches across the UK, by providing fully funded access to qualifications for people from low-income backgrounds. For more info, visit: https://shorturl.at…",
-      "published_label": "28 November 2026 · 22:41",
-      "published_iso": "2026-11-28T22:41:00+00:00",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-fulham-bournemouth_7419678.jpg?20261129155910",
+      "excerpt": "FREE TO WATCH: Highlights from Fulham’s match against Bournemouth in the Premier League.",
+      "published_label": "29 November 2026 · 16:31",
+      "published_iso": "2026-11-29T16:31:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "The Chase football coaching programme is helping to create more inspirational female coaches across the UK, by providing fully funded access to qualifications for people from low-income backgrounds. For more info, visit: https://shorturl.at/4VkHk"
+        "FREE TO WATCH: Highlights from Fulham’s match against Bournemouth in the Premier League."
       ]
     },
     {
-      "slug": "13617847",
-      "title": "Papers: Ex-Man City boss in frame for Arsenal Women job",
-      "url": "https://www.skysports.com/football/transfer-paper-talk/13617847/arsenal-women-nick-cushing-among-candidates-to-replace-renee-slegers-at-the-emirates",
+      "slug": "13618038",
+      "title": "Hearts respond immediately to Celtic opener!",
+      "url": "https://www.skysports.com/football/video/13618038/hearts-respond-immediately-to-celtic-opener",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
-      "excerpt": "The top stories and transfer rumours from Sunday's newspapers... Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW WSL",
-      "published_label": "28 November 2026 · 22:30",
-      "published_iso": "2026-11-28T22:30:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "The top stories and transfer rumours from Sunday's newspapers... Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW WSL",
-        "Denver Summit and fomer Man City head coach Nick Cushing has been identified as a candidate to become the next Arsenal Women head coach following the departure of Renee Slegers - The Athletic EFL",
-        "West Ham United head coach Scott Parker has described Jarrod Bowen's ankle injury as a \"big blow\", with the winger set to have a scan to determine its severity - The Athletic",
-        "Jamie Vardy's future at Burnley is in doubt after he was left out of the matchday squad and ended up watching his old club Leicester instead - Daily Telegraph European Football"
-      ]
-    },
-    {
-      "slug": "13617797",
-      "title": "How much worse can it possibly get for Man Utd?",
-      "url": "https://www.skysports.com/football/news/13617797/manchester-united-get-worse-by-the-week-is-this-rock-bottom-or-can-new-levels-of-low-be-found-in-the-perils-of-the-premier-league-relegation-scrap",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-premier-league-mauricio-pochettino_7418895.jpg?20261128171021",
-      "excerpt": "Mauricio Pochettino is new to this. It's not his fault. But one might argue there is a reason Joshua Zirkzee had not started a Premier League game since early May until Saturday. He is not very good.",
-      "published_label": "28 November 2026 · 22:30",
-      "published_iso": "2026-11-28T22:30:00+00:00",
-      "byline": "Laura Hunter",
-      "body": [
-        "Mauricio Pochettino is new to this. It's not his fault. But one might argue there is a reason Joshua Zirkzee had not started a Premier League game since early May until Saturday. He is not very good.",
-        "The new Manchester United boss is of course learning on the job. He is not just contending with one problem position, but many.",
-        "A defence so bad it breaks records weekly. A midfield so open buses could drive through it. And an attack so devoid of conviction it's easy to forget a forward is on the field of play at all.",
-        "What makes this Manchester United mire so soul-destroying for fans is its pervasiveness. A scroll of social media on Saturday evening neatly painted the picture: debate roared over which department was most at fault for shipping four goals to a Brentford side that had not won at Old Trafford in 89 years."
-      ]
-    },
-    {
-      "slug": "13617841",
-      "title": "Motherwell 3-0 Hibernian",
-      "url": "https://www.skysports.com/football/video/13617841/motherwell-3-0-hibernian-scottish-premiership",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/2e308a2da393b1024be16203f01cff570c5cfcabe51c93947192d2814c1b8f0a_7419272.jpg?20261128221103",
-      "excerpt": "Highlights from the Scottish Premiership match between Motherwell and Hibernian.",
-      "published_label": "28 November 2026 · 22:04",
-      "published_iso": "2026-11-28T22:04:00+00:00",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-r-e_7419741.jpg?20261129162619",
+      "excerpt": "Hearts equalise just minutes after Celtic took the lead during their SPFL match.",
+      "published_label": "29 November 2026 · 16:20",
+      "published_iso": "2026-11-29T16:20:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Highlights from the Scottish Premiership match between Motherwell and Hibernian."
+        "Hearts equalise just minutes after Celtic took the lead during their SPFL match."
       ]
     },
     {
-      "slug": "13617835",
-      "title": "Rangers 2-1 Falkirk",
-      "url": "https://www.skysports.com/football/video/13617835/rangers-2-1-falkirk-scottish-premiership-highlights",
+      "slug": "13618032",
+      "title": "Maddison: We worked on the corner routine yesterday",
+      "url": "https://www.skysports.com/football/video/13618032/james-maddison-we-worked-on-the-corner-routine-yesterday",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/8256c3accc293b0b3f7d58011a6d987be26bc269a6525e5b90d738778414658b_7419253.jpg?20261128212304",
-      "excerpt": "Watch highlights from the Scottish Premiership match between Rangers and Falkirk.",
-      "published_label": "28 November 2026 · 21:20",
-      "published_iso": "2026-11-28T21:20:00+00:00",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-james-maddison_7419755.jpg?20261129163248",
+      "excerpt": "James Maddison joked that Spurs had worked on the corner routine the day before, after scoring direct from a corner in their 2-0 win over Sunderland.",
+      "published_label": "29 November 2026 · 16:14",
+      "published_iso": "2026-11-29T16:14:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Watch highlights from the Scottish Premiership match between Rangers and Falkirk."
+        "James Maddison joked that Spurs had worked on the corner routine the day before, after scoring direct from a corner in their 2-0 win over Sunderland."
       ]
     },
     {
-      "slug": "13617825",
-      "title": "Can Man Utd turn things around? Young unconvinced by Man Utd squad",
-      "url": "https://www.skysports.com/football/video/13617825/manchester-utd-0-4-brentford-ashley-young-reflects-on-pochettinos-first-home-loss",
+      "slug": "13618031",
+      "title": "Important win for Newcastle as Brighton's unbeaten home record ends",
+      "url": "https://www.skysports.com/football/video/13618031/brighton-0-1-newcastle-premier-league-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-young-man-utd_7419228.jpg?20261128203916",
-      "excerpt": "Ashley Young discusses Manchester United's 4-0 loss to Brentford, their current slump and how Mauricio Pochettino can turn things around.",
-      "published_label": "28 November 2026 · 20:34",
-      "published_iso": "2026-11-28T20:34:00+00:00",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-football-premier-league_7419724.jpg?20261129161836",
+      "excerpt": "FREE TO WATCH: Highlights from the Premier League match between Brighton and Newcastle United.",
+      "published_label": "29 November 2026 · 16:14",
+      "published_iso": "2026-11-29T16:14:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Ashley Young discusses Manchester United's 4-0 loss to Brentford, their current slump and how Mauricio Pochettino can turn things around."
+        "FREE TO WATCH: Highlights from the Premier League match between Brighton and Newcastle United."
       ]
     },
     {
-      "slug": "13617818",
-      "title": "Aberdeen 2-0 Dundee",
-      "url": "https://www.skysports.com/football/video/13617818/aberdeen-2-0-dundee-scottish-premiership-highlights",
+      "slug": "13613228",
+      "title": "McBurnie inspires Hull win as Palace remain rock-bottom",
+      "url": "https://www.skysports.com/football/news/13613228/crystal-palace-2-3-hull-city-oli-mcburnie-stars-as-tigers-pile-misery-on-thomas-franks-bottom-of-the-table-eagles",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/06164e0cefd82fae593e9c27f335fdb8d822c366c32aaefefb163a24edd404bd_7419206.jpg?20261128201303",
-      "excerpt": "Highlights from the Scottish Premiership match between Aberdeen and Dundee.",
-      "published_label": "28 November 2026 · 20:30",
-      "published_iso": "2026-11-28T20:30:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-hull-mcburnie-palace_7419661.jpg?20261129154949",
+      "excerpt": "Oli McBurnie continued his remarkable run of form with a goal and an assist as Hull City stunned Crystal Palace 3-2 at Selhurst Park, extending the Eagles' Premier League losing run to six matches and leaving Thomas Frank's side rooted to t…",
+      "published_label": "29 November 2026 · 16:00",
+      "published_iso": "2026-11-29T16:00:00+00:00",
+      "byline": "William Bitibiri",
       "body": [
-        "Highlights from the Scottish Premiership match between Aberdeen and Dundee."
+        "Oli McBurnie continued his remarkable run of form with a goal and an assist as Hull City stunned Crystal Palace 3-2 at Selhurst Park, extending the Eagles' Premier League losing run to six matches and leaving Thomas Frank's side rooted to the bottom of the table.",
+        "Palace scored twice late on but failed to move above Hull, whose supporters taunted the hosts with chants of \"you're going down with Manchester United\" as the pressure mounted. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
+        "McBurnie headed Hull ahead before the visitors took control, with Sorba Thomas and Regan Slater putting them three goals clear. The striker's goal and assist take him to seven goal contributions in his last five games, continuing a run which has helped Hull build momentum after last weekend's victory over Brighton.",
+        "Palace looked increasingly desperate as they searched for a way back, with the tactics board coming out as Frank attempted to find a solution."
       ]
     },
     {
-      "slug": "13617821",
-      "title": "St Mirren 1-4 Kilmarnock",
-      "url": "https://www.skysports.com/football/video/13617821/st-mirren-1-4-kilmarnock-scottish-premiership-highlights",
+      "slug": "13613231",
+      "title": "Ruthless Bournemouth make it 11 in a row with Fulham victory",
+      "url": "https://www.skysports.com/football/news/13613231/fulham-1-2-bournemouth-super-subs-alex-scott-and-justin-kluivert-combine-to-give-cherries-eleventh-straight-win",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/7c15bf3b16fff0fa64d4448539f73b6d11c12054256d127c13d3a70442710620_7419215.jpg?20261128202118",
-      "excerpt": "Highlights from the Scottish Premiership match between St Mirren and Kilmarnock.",
-      "published_label": "28 November 2026 · 20:30",
-      "published_iso": "2026-11-28T20:30:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-justin-kluivert-bournemouth_7419640.jpg?20261129153525",
+      "excerpt": "Bournemouth's incredible winning run extended to 11 games in all competitions as Marco Rose's inspired substitutions led them to a 2-1 win over Fulham.",
+      "published_label": "29 November 2026 · 16:00",
+      "published_iso": "2026-11-29T16:00:00+00:00",
+      "byline": "Callum Bishop",
       "body": [
-        "Highlights from the Scottish Premiership match between St Mirren and Kilmarnock."
+        "Bournemouth's incredible winning run extended to 11 games in all competitions as Marco Rose's inspired substitutions led them to a 2-1 win over Fulham.",
+        "The Cherries, who last lost a game on October 10, had substitutes Alex Scott and Justin Kluivert to thank as the duo combined for the winner shortly after the hour mark and just 107 seconds after coming off the bench.",
+        "Fulham skipper Calvin Bassey had been in the headlines prior to the game, with Alvaro Arbeloa ruling out a January sale of the reported Man Utd target. However, he was in the spotlight for the wrong reasons as the visitors took the lead.",
+        "Bassey was caught in two minds on the ball and gifted possession to Rayan, who drove forward and found Evanilson, who then played in Marcus Tavernier to slot in the opener. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺"
       ]
     },
     {
-      "slug": "13611011",
-      "title": "Motherwell seal comfortable win over Hibernian to climb out of bottom two",
-      "url": "https://www.skysports.com/football/news/13611011/motherwell-3-0-hibs-emmanuel-longelo-oscar-priestman-and-callum-hendry-on-target-as-home-side-move-out-of-scottish-premiership-bottom-two",
+      "slug": "13613240",
+      "title": "Brighton beaten again as Newcastle secure big win for Jaissle",
+      "url": "https://www.skysports.com/football/news/13613240/brighton-0-1-newcastle-harvey-barnes-penalty-inflicts-back-to-back-premier-league-defeats-on-seagulls",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-motherwell-hendry_7419163.jpg?20261128193844",
-      "excerpt": "Motherwell leapfrogged visitors Hibernian and moved out of the relegation play-off position in the Scottish Premiership as they secured an impressive 3-0 victory over the Edinburgh side at Fir Park.",
-      "published_label": "28 November 2026 · 20:00",
-      "published_iso": "2026-11-28T20:00:00+00:00",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-harvey-barnes-premier-league_7419547.jpg?20261129142810",
+      "excerpt": "High-flying Brighton suffered a second successive Premier League defeat as Harvey Barnes’ early penalty earned Newcastle a 1-0 success at the Amex Stadium.",
+      "published_label": "29 November 2026 · 16:00",
+      "published_iso": "2026-11-29T16:00:00+00:00",
       "byline": "Sky Sports",
       "body": [
-        "Motherwell leapfrogged visitors Hibernian and moved out of the relegation play-off position in the Scottish Premiership as they secured an impressive 3-0 victory over the Edinburgh side at Fir Park.",
-        "After a low-quality first half, Well found themselves two goals to the good at the break through Emmanuel Longelo's fierce near-post strike and Oscar Priestman's drive which deflected in off Jack Iredale.",
-        "Callum Hendry then came off the bench to grab his first goal in over 12 months as Hibs faded badly in the second half. Teams | Stats Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract",
-        "Motherwell manager Alfred Johansson had made just one enforced change from the side who lost to Rangers last weekend, with Regan Charles-Cook replacing the injured Ibrahim Said."
-      ]
-    },
-    {
-      "slug": "13617794",
-      "title": "Ipswich come from behind TWICE to share points with Villa",
-      "url": "https://www.skysports.com/football/video/13617794/ipswich-town-2-2-aston-villa-premier-league-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-football-premier-league_7419159.jpg?20261128193715",
-      "excerpt": "FREE TO WATCH: Highlights from the Premier League match between Ipswich Town and Aston Villa.",
-      "published_label": "28 November 2026 · 19:35",
-      "published_iso": "2026-11-28T19:35:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "FREE TO WATCH: Highlights from the Premier League match between Ipswich Town and Aston Villa."
-      ]
-    },
-    {
-      "slug": "13617788",
-      "title": "What does Man Utd 0-4 Brentford mean for Mauricio Pochettino? - The Verdict",
-      "url": "https://www.skysports.com/football/video/13617788/manchester-utd-0-4-brentford-what-does-heavy-defeat-mean-for-mauricio-pochettino",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-manchester-united_7419157.jpg?20261128193505",
-      "excerpt": "Sky Sports' Danyal Khan is at Old Trafford following Manchester United's second consecutive 4-0 defeat in the Premier League - where does it leave the club and new head coach Mauricio Pochettino?",
-      "published_label": "28 November 2026 · 19:30",
-      "published_iso": "2026-11-28T19:30:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Sky Sports' Danyal Khan is at Old Trafford following Manchester United's second consecutive 4-0 defeat in the Premier League - where does it leave the club and new head coach Mauricio Pochettino?"
-      ]
-    },
-    {
-      "slug": "13613218",
-      "title": "Ipswich twice fight back in exciting draw with Villa",
-      "url": "https://www.skysports.com/football/news/13613218/ipswich-2-2-aston-villa-leif-davis-grabs-equaliser-as-town-show-powers-of-recovery",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-leif-davis-premier-league_7419110.jpg?20261128185024",
-      "excerpt": "Ipswich came from behind twice to pick up a 2-2 draw with Aston Villa, who extended their run of unbeaten Premier League games to eight.",
-      "published_label": "28 November 2026 · 19:30",
-      "published_iso": "2026-11-28T19:30:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Ipswich came from behind twice to pick up a 2-2 draw with Aston Villa, who extended their run of unbeaten Premier League games to eight.",
-        "There was a snap and purpose about Aston Villa in the early stages. Boubacar Kamara had already sliced a great opening wide before Alysson scampered through following a Johan Manzambi pass to send the visitors ahead.",
-        "Ipswich rallied though and within two minutes were level as Emersonn was given the freedom of the Villa box to twist and fire home.",
-        "Villa regained control though with Manzambi pulling the strings. The second goal came from a corner as Joao Gomes produced an epic acrobatic finish to silence Portman Road."
-      ]
-    },
-    {
-      "slug": "13617782",
-      "title": "'They want a penalty there!' - Ipswich pen shout",
-      "url": "https://www.skysports.com/football/video/13617782/header-d-oshea-ipswich-2-2-aston-villa",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-football-premier-league_7419136.jpg?20261128192222",
-      "excerpt": "Ipswich want a penalty after Villa's Ross Barkley handles the ball but the referee waves play on.",
-      "published_label": "28 November 2026 · 19:18",
-      "published_iso": "2026-11-28T19:18:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Ipswich want a penalty after Villa's Ross Barkley handles the ball but the referee waves play on."
-      ]
-    },
-    {
-      "slug": "13617771",
-      "title": "Pochettino admits Man Utd job is tougher than he expected",
-      "url": "https://www.skysports.com/football/news/13617771/mauricio-pochettino-admits-manchester-united-job-tougher-than-expected-after-second-successive-4-0-premier-league-thrashing",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-mauricio-pochettino_7418833.jpg?20261128165120",
-      "excerpt": "Manchester United boss Mauricio Pochettino has admitted the job he faces at Old Trafford is \"tougher than expected\" after a humiliating 4-0 defeat to Brentford left his side facing another difficult week.",
-      "published_label": "28 November 2026 · 19:00",
-      "published_iso": "2026-11-28T19:00:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Manchester United boss Mauricio Pochettino has admitted the job he faces at Old Trafford is \"tougher than expected\" after a humiliating 4-0 defeat to Brentford left his side facing another difficult week.",
-        "Pochettino's first home game in charge ended in a second successive four-goal Premier League defeat after the same result against Liverpool, with the new head coach acknowledging the scale of the challenge facing him. Man Utd 0-4 Brentford - as it happened | Teams | Stats Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
-        "Asked whether the job had proved tougher than expected, he said: \"Of course, yes.\"",
-        "\"We have to keep testing, keep improving, keep working. We cannot stop. We have to review, analyse clips, trying to give the tools to keep improving."
-      ]
-    },
-    {
-      "slug": "13617765",
-      "title": "'We threw everything at it!' - McInnes reacts as Rangers go top",
-      "url": "https://www.skysports.com/football/video/13617765/rangers-derek-mcinnes-reacts-to-dramatic-win-over-falkirk-as-gers-go-top-of-the-table-we-threw-everything-at-it",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-derek-mcinnes-rangers_7333921.jpg?20260828185625",
-      "excerpt": "Derek McInnes reacts to Rangers’ dramatic late 2-1 win over Falkirk as they go top of the Scottish Premiership.",
-      "published_label": "28 November 2026 · 18:21",
-      "published_iso": "2026-11-28T18:21:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Derek McInnes reacts to Rangers’ dramatic late 2-1 win over Falkirk as they go top of the Scottish Premiership."
+        "High-flying Brighton suffered a second successive Premier League defeat as Harvey Barnes’ early penalty earned Newcastle a 1-0 success at the Amex Stadium.",
+        "Fabian Hurzeler's side were being touted as potential title contenders in the build-up to last weekend's shock 2-0 loss at Hull.",
+        "But they failed to bounce back and slipped to a first home defeat of the campaign after Barnes converted from the spot in the eighth minute following Luka Vuskovic's foul on Joe Willock. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
+        "Vuskovic later limped off injured to add to Brighton's problems before Magpies boss Matthias Jaissle, 38, came out on top against 33-year-old Hurzeler in the battle of the division's two youngest managers."
       ]
     }
   ]
