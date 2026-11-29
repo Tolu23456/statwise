@@ -1,103 +1,10 @@
 {
-  "synced_at": "2026-11-28T23:41:36+00:00",
+  "synced_at": "2026-11-29T07:28:53+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
-    {
-      "slug": "13611011",
-      "title": "Motherwell seal comfortable win over Hibernian to climb out of bottom two",
-      "url": "https://www.skysports.com/football/news/13611011/motherwell-3-0-hibs-emmanuel-longelo-oscar-priestman-and-callum-hendry-on-target-as-home-side-move-out-of-scottish-premiership-bottom-two",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13617818",
-      "title": "Aberdeen 2-0 Dundee",
-      "url": "https://www.skysports.com/football/video/13617818/aberdeen-2-0-dundee-scottish-premiership-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13617765",
-      "title": "'We threw everything at it!' - McInnes reacts as Rangers go top",
-      "url": "https://www.skysports.com/football/video/13617765/rangers-derek-mcinnes-reacts-to-dramatic-win-over-falkirk-as-gers-go-top-of-the-table-we-threw-everything-at-it",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13617794",
-      "title": "Ipswich come from behind TWICE to share points with Villa",
-      "url": "https://www.skysports.com/football/video/13617794/ipswich-town-2-2-aston-villa-premier-league-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13617788",
-      "title": "What does Man Utd 0-4 Brentford mean for Mauricio Pochettino? - The Verdict",
-      "url": "https://www.skysports.com/football/video/13617788/manchester-utd-0-4-brentford-what-does-heavy-defeat-mean-for-mauricio-pochettino",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13613218",
-      "title": "Ipswich twice fight back in exciting draw with Villa",
-      "url": "https://www.skysports.com/football/news/13613218/ipswich-2-2-aston-villa-leif-davis-grabs-equaliser-as-town-show-powers-of-recovery",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13617782",
-      "title": "'They want a penalty there!' - Ipswich pen shout",
-      "url": "https://www.skysports.com/football/video/13617782/header-d-oshea-ipswich-2-2-aston-villa",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13617771",
-      "title": "Pochettino admits Man Utd job is tougher than he expected",
-      "url": "https://www.skysports.com/football/news/13617771/mauricio-pochettino-admits-manchester-united-job-tougher-than-expected-after-second-successive-4-0-premier-league-thrashing",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
     {
       "slug": "13617528",
       "title": "Bristol Rovers 1-3 Tranmere Rovers",
@@ -605,6 +512,21 @@
       ]
     },
     {
+      "slug": "13617818",
+      "title": "Aberdeen 2-0 Dundee",
+      "url": "https://www.skysports.com/football/video/13617818/aberdeen-2-0-dundee-scottish-premiership-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/11/2048x1152/06164e0cefd82fae593e9c27f335fdb8d822c366c32aaefefb163a24edd404bd_7419206.jpg?20261128201303",
+      "excerpt": "Highlights from the Scottish Premiership match between Aberdeen and Dundee.",
+      "published_label": "28 November 2026 · 20:30",
+      "published_iso": "2026-11-28T20:30:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights from the Scottish Premiership match between Aberdeen and Dundee."
+      ]
+    },
+    {
       "slug": "13617821",
       "title": "St Mirren 1-4 Kilmarnock",
       "url": "https://www.skysports.com/football/video/13617821/st-mirren-1-4-kilmarnock-scottish-premiership-highlights",
@@ -617,6 +539,117 @@
       "kind": "video",
       "body": [
         "Highlights from the Scottish Premiership match between St Mirren and Kilmarnock."
+      ]
+    },
+    {
+      "slug": "13611011",
+      "title": "Motherwell seal comfortable win over Hibernian to climb out of bottom two",
+      "url": "https://www.skysports.com/football/news/13611011/motherwell-3-0-hibs-emmanuel-longelo-oscar-priestman-and-callum-hendry-on-target-as-home-side-move-out-of-scottish-premiership-bottom-two",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-motherwell-hendry_7419163.jpg?20261128193844",
+      "excerpt": "Motherwell leapfrogged visitors Hibernian and moved out of the relegation play-off position in the Scottish Premiership as they secured an impressive 3-0 victory over the Edinburgh side at Fir Park.",
+      "published_label": "28 November 2026 · 20:00",
+      "published_iso": "2026-11-28T20:00:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Motherwell leapfrogged visitors Hibernian and moved out of the relegation play-off position in the Scottish Premiership as they secured an impressive 3-0 victory over the Edinburgh side at Fir Park.",
+        "After a low-quality first half, Well found themselves two goals to the good at the break through Emmanuel Longelo's fierce near-post strike and Oscar Priestman's drive which deflected in off Jack Iredale.",
+        "Callum Hendry then came off the bench to grab his first goal in over 12 months as Hibs faded badly in the second half. Teams | Stats Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract",
+        "Motherwell manager Alfred Johansson had made just one enforced change from the side who lost to Rangers last weekend, with Regan Charles-Cook replacing the injured Ibrahim Said."
+      ]
+    },
+    {
+      "slug": "13617794",
+      "title": "Ipswich come from behind TWICE to share points with Villa",
+      "url": "https://www.skysports.com/football/video/13617794/ipswich-town-2-2-aston-villa-premier-league-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-football-premier-league_7419159.jpg?20261128193715",
+      "excerpt": "FREE TO WATCH: Highlights from the Premier League match between Ipswich Town and Aston Villa.",
+      "published_label": "28 November 2026 · 19:35",
+      "published_iso": "2026-11-28T19:35:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "FREE TO WATCH: Highlights from the Premier League match between Ipswich Town and Aston Villa."
+      ]
+    },
+    {
+      "slug": "13617788",
+      "title": "What does Man Utd 0-4 Brentford mean for Mauricio Pochettino? - The Verdict",
+      "url": "https://www.skysports.com/football/video/13617788/manchester-utd-0-4-brentford-what-does-heavy-defeat-mean-for-mauricio-pochettino",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-manchester-united_7419157.jpg?20261128193505",
+      "excerpt": "Sky Sports' Danyal Khan is at Old Trafford following Manchester United's second consecutive 4-0 defeat in the Premier League - where does it leave the club and new head coach Mauricio Pochettino?",
+      "published_label": "28 November 2026 · 19:30",
+      "published_iso": "2026-11-28T19:30:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Sky Sports' Danyal Khan is at Old Trafford following Manchester United's second consecutive 4-0 defeat in the Premier League - where does it leave the club and new head coach Mauricio Pochettino?"
+      ]
+    },
+    {
+      "slug": "13613218",
+      "title": "Ipswich twice fight back in exciting draw with Villa",
+      "url": "https://www.skysports.com/football/news/13613218/ipswich-2-2-aston-villa-leif-davis-grabs-equaliser-as-town-show-powers-of-recovery",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-leif-davis-premier-league_7419110.jpg?20261128185024",
+      "excerpt": "Ipswich came from behind twice to pick up a 2-2 draw with Aston Villa, who extended their run of unbeaten Premier League games to eight.",
+      "published_label": "28 November 2026 · 19:30",
+      "published_iso": "2026-11-28T19:30:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Ipswich came from behind twice to pick up a 2-2 draw with Aston Villa, who extended their run of unbeaten Premier League games to eight.",
+        "There was a snap and purpose about Aston Villa in the early stages. Boubacar Kamara had already sliced a great opening wide before Alysson scampered through following a Johan Manzambi pass to send the visitors ahead.",
+        "Ipswich rallied though and within two minutes were level as Emersonn was given the freedom of the Villa box to twist and fire home.",
+        "Villa regained control though with Manzambi pulling the strings. The second goal came from a corner as Joao Gomes produced an epic acrobatic finish to silence Portman Road."
+      ]
+    },
+    {
+      "slug": "13617782",
+      "title": "'They want a penalty there!' - Ipswich pen shout",
+      "url": "https://www.skysports.com/football/video/13617782/header-d-oshea-ipswich-2-2-aston-villa",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-football-premier-league_7419136.jpg?20261128192222",
+      "excerpt": "Ipswich want a penalty after Villa's Ross Barkley handles the ball but the referee waves play on.",
+      "published_label": "28 November 2026 · 19:18",
+      "published_iso": "2026-11-28T19:18:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Ipswich want a penalty after Villa's Ross Barkley handles the ball but the referee waves play on."
+      ]
+    },
+    {
+      "slug": "13617771",
+      "title": "Pochettino admits Man Utd job is tougher than he expected",
+      "url": "https://www.skysports.com/football/news/13617771/mauricio-pochettino-admits-manchester-united-job-tougher-than-expected-after-second-successive-4-0-premier-league-thrashing",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-mauricio-pochettino_7418833.jpg?20261128165120",
+      "excerpt": "Manchester United boss Mauricio Pochettino has admitted the job he faces at Old Trafford is \"tougher than expected\" after a humiliating 4-0 defeat to Brentford left his side facing another difficult week.",
+      "published_label": "28 November 2026 · 19:00",
+      "published_iso": "2026-11-28T19:00:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Manchester United boss Mauricio Pochettino has admitted the job he faces at Old Trafford is \"tougher than expected\" after a humiliating 4-0 defeat to Brentford left his side facing another difficult week.",
+        "Pochettino's first home game in charge ended in a second successive four-goal Premier League defeat after the same result against Liverpool, with the new head coach acknowledging the scale of the challenge facing him. Man Utd 0-4 Brentford - as it happened | Teams | Stats Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
+        "Asked whether the job had proved tougher than expected, he said: \"Of course, yes.\"",
+        "\"We have to keep testing, keep improving, keep working. We cannot stop. We have to review, analyse clips, trying to give the tools to keep improving."
+      ]
+    },
+    {
+      "slug": "13617765",
+      "title": "'We threw everything at it!' - McInnes reacts as Rangers go top",
+      "url": "https://www.skysports.com/football/video/13617765/rangers-derek-mcinnes-reacts-to-dramatic-win-over-falkirk-as-gers-go-top-of-the-table-we-threw-everything-at-it",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-derek-mcinnes-rangers_7333921.jpg?20260828185625",
+      "excerpt": "Derek McInnes reacts to Rangers’ dramatic late 2-1 win over Falkirk as they go top of the Scottish Premiership.",
+      "published_label": "28 November 2026 · 18:21",
+      "published_iso": "2026-11-28T18:21:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Derek McInnes reacts to Rangers’ dramatic late 2-1 win over Falkirk as they go top of the Scottish Premiership."
       ]
     }
   ]
