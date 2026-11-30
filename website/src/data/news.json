@@ -1,21 +1,10 @@
 {
-  "synced_at": "2026-11-29T16:56:57+00:00",
+  "synced_at": "2026-11-30T00:17:28+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
-    {
-      "slug": "13613234",
-      "title": "Maddison scores direct from a corner as Spurs win at 10-man Sunderland",
-      "url": "https://www.skysports.com/football/news/13613234/sunderland-0-2-tottenham-james-maddisons-double-downs-10-man-sunderland-after-thomas-meuniers-red-card",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
     {
       "slug": "13618024",
       "title": "Maddison double gives Spurs win over 10-man Sunderland",
@@ -499,6 +488,111 @@
       "kind": "video"
     },
     {
+      "slug": "13618216",
+      "title": "Kolo Muani sent off for Juventus after PUNCH floors Como's Valle",
+      "url": "https://www.skysports.com/football/video/13618216/randal-kolo-muani-sent-off-for-juventus-after-punch-floors-comos-alex-valle",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-juventus-muani-como_7420225.jpg?20261129232503",
+      "excerpt": "Juventus forward Randal Kolo Muani was sent off after punching Como's Alex Valle in Serie A.",
+      "published_label": "29 November 2026 · 23:20",
+      "published_iso": "2026-11-29T23:20:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Juventus forward Randal Kolo Muani was sent off after punching Como's Alex Valle in Serie A."
+      ]
+    },
+    {
+      "slug": "13618212",
+      "title": "Como cruise passed Juventus after Muani sees red for punch",
+      "url": "https://www.skysports.com/football/video/13618212/como-3-0-juventus-serie-a-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/11/2048x1152/como-juventus-serie-a-footbal_7420219.jpg?20261129230758",
+      "excerpt": "Highlights of the Serie A match between Como and Juventus.",
+      "published_label": "29 November 2026 · 22:58",
+      "published_iso": "2026-11-29T22:58:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Serie A match between Como and Juventus."
+      ]
+    },
+    {
+      "slug": "13618183",
+      "title": "Past and present Man City players' social media reactions to Gyokeres' handball incident",
+      "url": "https://www.skysports.com/football/video/13618183/arsenal-vs-man-city-players-react-to-gyokeres-handball-incident-on-social-media",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-arsenal-man-city_7420118.jpg?20261129202803",
+      "excerpt": "Jack Grealish, Erling Haaland and Elliot Anderson post on their social media reacting to the controversial decision to deny Man City a late penalty at Emirates.",
+      "published_label": "29 November 2026 · 20:22",
+      "published_iso": "2026-11-29T20:22:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Jack Grealish, Erling Haaland and Elliot Anderson post on their social media reacting to the controversial decision to deny Man City a late penalty at Emirates."
+      ]
+    },
+    {
+      "slug": "13618180",
+      "title": "Go karting, Laser Quest! - Keane solution for Man Utd's problems",
+      "url": "https://www.skysports.com/football/video/13618180/roy-keane-gives-his-solution-for-man-utds-problems",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-keane-man-utd_7420119.jpg?20261129202820",
+      "excerpt": "Roy Keane believes the Manchester Utd players need to look at themselves to find solutions to their problems on the pitch.",
+      "published_label": "29 November 2026 · 20:11",
+      "published_iso": "2026-11-29T20:11:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Roy Keane believes the Manchester Utd players need to look at themselves to find solutions to their problems on the pitch."
+      ]
+    },
+    {
+      "slug": "13618178",
+      "title": "Do Manchester City need to replace Donnarumma?",
+      "url": "https://www.skysports.com/football/video/13618178/gary-neville-podcast-do-manchester-city-need-to-replace-gianluigi-donnarumma",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-football-manchester-city_7420116.jpg?20261129202521",
+      "excerpt": "Gary Neville and Jamie Carragher discuss why they think Manchester City should invest in a new goalkeeper following some sketchy games from Gianluigi Donnarumma.",
+      "published_label": "29 November 2026 · 20:05",
+      "published_iso": "2026-11-29T20:05:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Gary Neville and Jamie Carragher discuss why they think Manchester City should invest in a new goalkeeper following some sketchy games from Gianluigi Donnarumma."
+      ]
+    },
+    {
+      "slug": "13618175",
+      "title": "'He misses match-winning chances' - Wright worried by wasteful Gyokeres",
+      "url": "https://www.skysports.com/football/video/13618175/ian-wright-worried-by-wasteful-viktor-gyokeres-he-misses-match-winning-chances",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-ian-wright-arsenal_7420123.jpg?20261129203811",
+      "excerpt": "Ian Wright says Viktor Gyokeres is missing the sort of chances that can win Arsenal matches and he needs to work harder on his finishing.",
+      "published_label": "29 November 2026 · 20:02",
+      "published_iso": "2026-11-29T20:02:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Ian Wright says Viktor Gyokeres is missing the sort of chances that can win Arsenal matches and he needs to work harder on his finishing."
+      ]
+    },
+    {
+      "slug": "13618170",
+      "title": "'It's painful' - Should Man Utd stop doing laps of honour at Old Trafford?",
+      "url": "https://www.skysports.com/football/video/13618170/gary-neville-podcast-should-manchester-united-stop-doing-laps-of-honours-at-old-trafford",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-football-manchester-united_7420107.jpg?20261129201912",
+      "excerpt": "Gary Neville and Jamie Carragher discuss why they think Manchester United should stop doing laps of Old Trafford following damning results.",
+      "published_label": "29 November 2026 · 19:53",
+      "published_iso": "2026-11-29T19:53:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Gary Neville and Jamie Carragher discuss why they think Manchester United should stop doing laps of Old Trafford following damning results."
+      ]
+    },
+    {
       "slug": "13618049",
       "title": "'SIUUU!' | Hearts score two in quick succession to take the lead against Celtic!",
       "url": "https://www.skysports.com/football/video/13618049/siuuu-hearts-score-two-in-quick-succession-to-take-the-lead-against-celtic",
@@ -514,114 +608,20 @@
       ]
     },
     {
-      "slug": "13618046",
-      "title": "Bournemouth defeat Fulham to claim eleventh win in a row despite late red",
-      "url": "https://www.skysports.com/football/video/13618046/fulham-1-2-bournemouth-premier-league-highlights",
+      "slug": "13613234",
+      "title": "Maddison scores direct from a corner as Spurs win at 10-man Sunderland",
+      "url": "https://www.skysports.com/football/news/13613234/sunderland-0-2-tottenham-james-maddisons-double-downs-10-man-sunderland-after-thomas-meuniers-red-card",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-fulham-bournemouth_7419678.jpg?20261129155910",
-      "excerpt": "FREE TO WATCH: Highlights from Fulham’s match against Bournemouth in the Premier League.",
-      "published_label": "29 November 2026 · 16:31",
-      "published_iso": "2026-11-29T16:31:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "FREE TO WATCH: Highlights from Fulham’s match against Bournemouth in the Premier League."
-      ]
-    },
-    {
-      "slug": "13618038",
-      "title": "Hearts respond immediately to Celtic opener!",
-      "url": "https://www.skysports.com/football/video/13618038/hearts-respond-immediately-to-celtic-opener",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-r-e_7419741.jpg?20261129162619",
-      "excerpt": "Hearts equalise just minutes after Celtic took the lead during their SPFL match.",
-      "published_label": "29 November 2026 · 16:20",
-      "published_iso": "2026-11-29T16:20:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Hearts equalise just minutes after Celtic took the lead during their SPFL match."
-      ]
-    },
-    {
-      "slug": "13618032",
-      "title": "Maddison: We worked on the corner routine yesterday",
-      "url": "https://www.skysports.com/football/video/13618032/james-maddison-we-worked-on-the-corner-routine-yesterday",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-james-maddison_7419755.jpg?20261129163248",
-      "excerpt": "James Maddison joked that Spurs had worked on the corner routine the day before, after scoring direct from a corner in their 2-0 win over Sunderland.",
-      "published_label": "29 November 2026 · 16:14",
-      "published_iso": "2026-11-29T16:14:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "James Maddison joked that Spurs had worked on the corner routine the day before, after scoring direct from a corner in their 2-0 win over Sunderland."
-      ]
-    },
-    {
-      "slug": "13618031",
-      "title": "Important win for Newcastle as Brighton's unbeaten home record ends",
-      "url": "https://www.skysports.com/football/video/13618031/brighton-0-1-newcastle-premier-league-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-football-premier-league_7419724.jpg?20261129161836",
-      "excerpt": "FREE TO WATCH: Highlights from the Premier League match between Brighton and Newcastle United.",
-      "published_label": "29 November 2026 · 16:14",
-      "published_iso": "2026-11-29T16:14:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "FREE TO WATCH: Highlights from the Premier League match between Brighton and Newcastle United."
-      ]
-    },
-    {
-      "slug": "13613228",
-      "title": "McBurnie inspires Hull win as Palace remain rock-bottom",
-      "url": "https://www.skysports.com/football/news/13613228/crystal-palace-2-3-hull-city-oli-mcburnie-stars-as-tigers-pile-misery-on-thomas-franks-bottom-of-the-table-eagles",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-hull-mcburnie-palace_7419661.jpg?20261129154949",
-      "excerpt": "Oli McBurnie continued his remarkable run of form with a goal and an assist as Hull City stunned Crystal Palace 3-2 at Selhurst Park, extending the Eagles' Premier League losing run to six matches and leaving Thomas Frank's side rooted to t…",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-james-maddison-spurs_7419570.jpg?20261129144609",
+      "excerpt": "James Maddison's double, including a goal directly from a corner, gave Tottenham a 2-0 win at 10-man Sunderland to leave the Black Cats in the relegation zone.",
       "published_label": "29 November 2026 · 16:00",
       "published_iso": "2026-11-29T16:00:00+00:00",
-      "byline": "William Bitibiri",
+      "byline": "Declan Olley",
       "body": [
-        "Oli McBurnie continued his remarkable run of form with a goal and an assist as Hull City stunned Crystal Palace 3-2 at Selhurst Park, extending the Eagles' Premier League losing run to six matches and leaving Thomas Frank's side rooted to the bottom of the table.",
-        "Palace scored twice late on but failed to move above Hull, whose supporters taunted the hosts with chants of \"you're going down with Manchester United\" as the pressure mounted. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "McBurnie headed Hull ahead before the visitors took control, with Sorba Thomas and Regan Slater putting them three goals clear. The striker's goal and assist take him to seven goal contributions in his last five games, continuing a run which has helped Hull build momentum after last weekend's victory over Brighton.",
-        "Palace looked increasingly desperate as they searched for a way back, with the tactics board coming out as Frank attempted to find a solution."
-      ]
-    },
-    {
-      "slug": "13613231",
-      "title": "Ruthless Bournemouth make it 11 in a row with Fulham victory",
-      "url": "https://www.skysports.com/football/news/13613231/fulham-1-2-bournemouth-super-subs-alex-scott-and-justin-kluivert-combine-to-give-cherries-eleventh-straight-win",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-justin-kluivert-bournemouth_7419640.jpg?20261129153525",
-      "excerpt": "Bournemouth's incredible winning run extended to 11 games in all competitions as Marco Rose's inspired substitutions led them to a 2-1 win over Fulham.",
-      "published_label": "29 November 2026 · 16:00",
-      "published_iso": "2026-11-29T16:00:00+00:00",
-      "byline": "Callum Bishop",
-      "body": [
-        "Bournemouth's incredible winning run extended to 11 games in all competitions as Marco Rose's inspired substitutions led them to a 2-1 win over Fulham.",
-        "The Cherries, who last lost a game on October 10, had substitutes Alex Scott and Justin Kluivert to thank as the duo combined for the winner shortly after the hour mark and just 107 seconds after coming off the bench.",
-        "Fulham skipper Calvin Bassey had been in the headlines prior to the game, with Alvaro Arbeloa ruling out a January sale of the reported Man Utd target. However, he was in the spotlight for the wrong reasons as the visitors took the lead.",
-        "Bassey was caught in two minds on the ball and gifted possession to Rayan, who drove forward and found Evanilson, who then played in Marcus Tavernier to slot in the opener. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺"
-      ]
-    },
-    {
-      "slug": "13613240",
-      "title": "Brighton beaten again as Newcastle secure big win for Jaissle",
-      "url": "https://www.skysports.com/football/news/13613240/brighton-0-1-newcastle-harvey-barnes-penalty-inflicts-back-to-back-premier-league-defeats-on-seagulls",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-harvey-barnes-premier-league_7419547.jpg?20261129142810",
-      "excerpt": "High-flying Brighton suffered a second successive Premier League defeat as Harvey Barnes’ early penalty earned Newcastle a 1-0 success at the Amex Stadium.",
-      "published_label": "29 November 2026 · 16:00",
-      "published_iso": "2026-11-29T16:00:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "High-flying Brighton suffered a second successive Premier League defeat as Harvey Barnes’ early penalty earned Newcastle a 1-0 success at the Amex Stadium.",
-        "Fabian Hurzeler's side were being touted as potential title contenders in the build-up to last weekend's shock 2-0 loss at Hull.",
-        "But they failed to bounce back and slipped to a first home defeat of the campaign after Barnes converted from the spot in the eighth minute following Luka Vuskovic's foul on Joe Willock. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "Vuskovic later limped off injured to add to Brighton's problems before Magpies boss Matthias Jaissle, 38, came out on top against 33-year-old Hurzeler in the battle of the division's two youngest managers."
+        "James Maddison's double, including a goal directly from a corner, gave Tottenham a 2-0 win at 10-man Sunderland to leave the Black Cats in the relegation zone.",
+        "Thomas Meunier's 12th-minute red card allowed Spurs to pick up a fifth win in six games, while Sunderland remain third-bottom and two points from safety.",
+        "Meunier was initially shown a yellow card for a late tackle on Omar Marmoush, but VAR sent referee Peter Bankes to the pitchside monitor, where he showed the defender a straight red card - a decision Sky Sports' Roy Keane believed Meunier could have \"no complaints\" about. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
+        "Tottenham boss Roberto De Zerbi made six changes from last Saturday's home win over Ipswich, but Maddison was one of the players to keep his place - and it was easy to see why."
       ]
     }
   ]
