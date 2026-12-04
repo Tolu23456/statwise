@@ -1,10 +1,93 @@
 {
-  "synced_at": "2026-12-03T18:10:30+00:00",
+  "synced_at": "2026-12-04T09:41:14+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13619750",
+      "title": "Kinsky denies stunning Sessegnon volley with fingertip save!",
+      "url": "https://www.skysports.com/football/video/13619750/save-a-kinsky-42-tottenham-hotspur-0-1-fulham",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13619747",
+      "title": "BIG call! Leno's blushes spared while Spurs fume as equaliser ruled out",
+      "url": "https://www.skysports.com/football/video/13619747/shot-p-porro-tottenham-hotspur-0-1-fulham",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13619746",
+      "title": "'This could've been a SHOCKER!' - Kinsky error almost gifts Fulham a second",
+      "url": "https://www.skysports.com/football/video/13619746/shot-s-berge-29-tottenham-hotspur-0-1-fulham",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13619743",
+      "title": "Clever Muniz finish gives Fulham opener at Spurs!",
+      "url": "https://www.skysports.com/football/video/13619743/goal-r-muniz-21-tottenham-hotspur-0-1-fulham",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13619742",
+      "title": "King comes inches away from tapping in opener",
+      "url": "https://www.skysports.com/football/video/13619742/shot-j-king-tottenham-hotspur-0-1-fulham",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13619738",
+      "title": "Awkward King effort bounces just over the crossbar",
+      "url": "https://www.skysports.com/football/video/13619738/shot-j-king-8-tottenham-hotspur-0-0-fulham",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13619727",
+      "title": "Pro Ref admits mistake in Liverpool opener vs Sunderland",
+      "url": "https://www.skysports.com/football/news/13619727/sunderland-say-pro-ref-chief-howard-webb-acknowledged-mistake-in-build-up-to-florian-wirtzs-opener-for-liverpool",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
     {
       "slug": "13619542",
       "title": "Ref Watch: Did the ball go out? - Liverpool's opener against Sunderland analysed",
@@ -413,209 +496,129 @@
       "byline": ""
     },
     {
-      "slug": "13616882",
-      "title": "'Man Utd being relegated would be biggest shock in history... but it won't happen'",
-      "url": "https://www.skysports.com/football/news/13616882/man-utd-being-relegated-would-be-the-biggest-shock-in-history-but-it-wont-happen-says-paul-merson",
+      "slug": "13619688",
+      "title": "Papers: Trio of Man Utd stars heading for Old Trafford exit in January",
+      "url": "https://www.skysports.com/football/transfer-paper-talk/13619688/manchester-united-transfer-news-trio-of-stars-heading-for-old-trafford-exit-in-january-paper-talk",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13617073",
-      "title": "Papers: Liverpool interested in exploring Musiala deal",
-      "url": "https://www.skysports.com/football/news/13617073/liverpool-transfer-news-reds-prepared-to-explore-jamal-musiala-deal-next-summer-if-he-can-prove-fitness-paper-talk",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/08/768x432/skysports-paper-talk-football_7317647.jpg?20260809160824",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13616909",
-      "title": "Explained: Why Fofana is apologising after viral interview",
-      "url": "https://www.skysports.com/football/video/13616909/explained-wesley-fofana-apologises-following-unauthorised-interview",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13616076",
-      "title": "PL Predictions: How will your club fare this weekend?",
-      "url": "https://www.skysports.com/football/news/13616076/premier-league-predictions-and-jones-knows-best-bets-nottingham-forest-vs-chelsea-arsenal-vs-manchester-city-and-more",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/10/768x432/skysports-premier-league-predictions_7385438.jpg?20261024123906",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13615822",
-      "title": "Meet the ex-Motherwell coach now tactically transforming Toulouse too",
-      "url": "https://www.skysports.com/football/news/13615822/jens-berthel-askou-interview-former-motherwell-coach-transforming-toulouse-with-commitment-to-possession-football",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/768x432/skysports-jens-berthel-askou_7414882.jpg?20261123214500",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13616843",
-      "title": "'It was unfortunate, he's apologised' - Alonso confirms clear the air talks with Fofana",
-      "url": "https://www.skysports.com/football/video/13616843/chelsea-latest-xabi-alonso-confirms-esley-fofana-apology-following-unfortunate-comments",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13616842",
-      "title": "'We want to show a reaction' - Alonso calls on Chelsea players to bounce back from Leeds defeat",
-      "url": "https://www.skysports.com/football/video/13616842/chelsea-latest-xabi-alonso-calls-on-players-on-bounce-back-from-leeds-defeat",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13619611",
-      "title": "Arsenal are too sloppy and chaotic - it's not just their attack",
-      "url": "https://www.skysports.com/football/news/13619611/arsenals-recent-issues-are-not-just-in-attack-mikel-artetas-side-are-too-sloppy-and-chaotic-at-the-other-end-too",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-arsenal-draws_7423403.jpg?20261203140017",
-      "excerpt": "You could see it coming. And when it happened, it wasn't a surprise. Dango Ouattara broke through and scored for Brentford, leaving Arsenal dejected as two more points were thrown away. It has become a theme of late.",
-      "published_label": "03 December 2026 · 14:25",
-      "published_iso": "2026-12-03T14:25:00+00:00",
-      "byline": "Sam Blitz",
+      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
+      "excerpt": "The top stories and transfer rumours from Friday's newspapers... PREMIER LEAGUE",
+      "published_label": "03 December 2026 · 23:30",
+      "published_iso": "2026-12-03T23:30:00+00:00",
+      "byline": "Sky Sports",
       "body": [
-        "You could see it coming. And when it happened, it wasn't a surprise. Dango Ouattara broke through and scored for Brentford, leaving Arsenal dejected as two more points were thrown away. It has become a theme of late.",
-        "In three out of their last four matches - against Newcastle, Borussia Dortmund and Brentford - Arsenal have played the same game over and over and over again. Go ahead and lead at half-time, miss chances to go two goals up, make individual errors to concede goals and end up drawing the game. Transfer Centre LIVE! | Arsenal news & transfers 🔴⚪ Arsenal fixtures & scores | FREE Arsenal highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
-        "Mikel Arteta cut a very annoyed figure after the game. Normally so protective of his players, he seemed fed up with the repetitive nature of his team.",
-        "\"You need to do the things to win those games because the opposition is there,\" he said after the game. \"And we have given the opportunity to the opponent to get something out of the games.\""
+        "The top stories and transfer rumours from Friday's newspapers... PREMIER LEAGUE",
+        "Manchester United are expected to see at least three players depart in January amid their Premier League struggles, with 20-year-old English defender Ayden Heaven , Dutch striker Joshua Zirkzee , 25, and Argentina centre-back Lisandro Martinez , 28, the most likely candidates - Daily Mail",
+        "Man Utd are unlikely to appoint a new director of football before January - the Sun Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW",
+        "Liverpool have withdrawn their interest in Newcastle and England defender Lewis Hall , 22, as a left-back is no longer on their list of priorities for the January window - Daily Express"
       ]
     },
     {
-      "slug": "13615651",
-      "title": "Kilmarnock sack McCann with club bottom of Scottish Premiership",
-      "url": "https://www.skysports.com/football/news/13615651/neil-mccann-kilmarnock-sack-manager-with-club-bottom-of-scottish-premiership-after-dismal-start-to-season",
+      "slug": "13619779",
+      "title": "De Zerbi: First half wasn’t good enough – now is the moment to improve",
+      "url": "https://www.skysports.com/football/video/13619779/roberto-de-zerbi-first-half-wasn-t-good-enough-now-is-the-moment-to-improve",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-neil-mccann-kilmarnock_7415196.jpg?20261124113635",
-      "excerpt": "Neil McCann has been sacked as Kilmarnock manager with the club bottom of the Scottish Premiership.",
-      "published_label": "03 December 2026 · 14:20",
-      "published_iso": "2026-12-03T14:20:00+00:00",
-      "byline": "Sahil Jaidka",
-      "body": [
-        "Neil McCann has been sacked as Kilmarnock manager with the club bottom of the Scottish Premiership.",
-        "The 52-year-old was appointed last January and guided the Rugby Park outfit out of a relegation battle to secure top-flight safety.",
-        "However, this season Killie have won just three of their 16 league games and find themselves five points adrift at the bottom of the table. Scottish Premiership fixtures | Table | Live on Sky Sports Got Sky? Watch Scottish Premiership games on your phone Not got Sky? Stream Scottish Premiership games flexibly on your phone",
-        "Wednesday night's 2-1 defeat to Hibernian left them further adrift and means they have now conceded 36 goals - the most of any side in the Premiership"
-      ]
-    },
-    {
-      "slug": "13619589",
-      "title": "'So many special memories' - Sharp reflects on taking his boyhood club to the PL",
-      "url": "https://www.skysports.com/football/video/13619589/billy-sharp-reflects-on-his-dream-journey-with-boyhood-club-sheffield-united-and-gaining-premier-league-promotion",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-billy-sharp-sheffield-united_7423369.jpg?20261203130925",
-      "excerpt": "Billy Sharp sits down with Sky Sports’ Simeon Gholam to reflect on his journey with boyhood club Sheffield United, from playing in League One to helping the Blades reach the Premier League.",
-      "published_label": "03 December 2026 · 12:57",
-      "published_iso": "2026-12-03T12:57:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-roberto-zerbi-de_7423779.jpg?20261203223802",
+      "excerpt": "Roberto De Zerbi wasn’t pleased with Spurs’ first half performance in their 1-1 draw with Fulham and feels that now is the right moment to see his side improve.",
+      "published_label": "03 December 2026 · 22:30",
+      "published_iso": "2026-12-03T22:30:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Billy Sharp sits down with Sky Sports’ Simeon Gholam to reflect on his journey with boyhood club Sheffield United, from playing in League One to helping the Blades reach the Premier League."
+        "Roberto De Zerbi wasn’t pleased with Spurs’ first half performance in their 1-1 draw with Fulham and feels that now is the right moment to see his side improve."
       ]
     },
     {
-      "slug": "13619574",
-      "title": "'Jarrod's been a shining light' - How will West Ham cope without Bowen?",
-      "url": "https://www.skysports.com/football/video/13619574/west-ham-without-jarrod-bowen-who-steps-up-in-captain-s-absence",
+      "slug": "13619774",
+      "title": "Arbeloa: We knew it would be difficult, but we were unlucky",
+      "url": "https://www.skysports.com/football/video/13619774/alvaro-arbeloa-we-knew-it-would-be-difficult-but-we-were-unlucky",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-jarrod-bowen-west-ham_7423349.jpg?20261203124426",
-      "excerpt": "Simeon Gholam and David Prutton discuss how West Ham will cope without captain and star player Jarrod Bowen, who is expected to be sidelined for a couple of weeks after suffering an injury against Stoke.",
-      "published_label": "03 December 2026 · 12:24",
-      "published_iso": "2026-12-03T12:24:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-alvaro-arbeloa_7423767.jpg?20261203221902",
+      "excerpt": "Alvaro Arbeloa felt his Fulham side were unlucky not to win, after Lucas Bergvall’s goal took a heavy deflection, in their 1-1 draw with Tottenham Hotspur.",
+      "published_label": "03 December 2026 · 22:11",
+      "published_iso": "2026-12-03T22:11:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Simeon Gholam and David Prutton discuss how West Ham will cope without captain and star player Jarrod Bowen, who is expected to be sidelined for a couple of weeks after suffering an injury against Stoke."
+        "Alvaro Arbeloa felt his Fulham side were unlucky not to win, after Lucas Bergvall’s goal took a heavy deflection, in their 1-1 draw with Tottenham Hotspur."
       ]
     },
     {
-      "slug": "13619561",
-      "title": "Ex-players call for FIFA votes in open letter to Infantino",
-      "url": "https://www.skysports.com/football/news/13619561/didier-drogba-gary-lineker-and-alex-scott-among-ex-players-joining-the-players-council-asking-fifa-for-a-vote-in-football-decisions",
+      "slug": "13619773",
+      "title": "'It's not a foul!' - Was Porro's goal harshly disallowed?",
+      "url": "https://www.skysports.com/football/video/13619773/tottenham-vs-fulham-was-pedro-porros-goal-harshly-disallowed-for-a-foul-on-antonee-robinson",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/08/768x432/skysports-gianni-infantino_7316467.jpg?20260807222346",
-      "excerpt": "Some of the world's most famous ex-footballers, headed by former Arsenal midfielder Mathieu Flamini, have come together to launch a new organisation to lobby FIFA for a voice and a vote in future footballing decisions.",
-      "published_label": "03 December 2026 · 12:20",
-      "published_iso": "2026-12-03T12:20:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Some of the world's most famous ex-footballers, headed by former Arsenal midfielder Mathieu Flamini, have come together to launch a new organisation to lobby FIFA for a voice and a vote in future footballing decisions.",
-        "The Players Council is a collaboration of 39 players from 32 countries, including names such as Didier Drogba , Olivier Giroud , Gary Lineker , Ilkay Gundogan , Henrik Mkhitaryan , Juan Mata , Eden Hazard, Raphael Varane and Alex Scott MBE .",
-        "The newly formed organisation is calling for two seats and two votes on the FIFA Council - one to be held by a woman, one by a man - so that a player's perspective can be heard before any key decisions are taken concerning the future of the world game.",
-        "The Players Council mantra is to \"protect football's principles, values and soul\" in the light of recent FIFA scandals, including president Gianni Infantino's attempt to sell off part of the governing body's commercial ventures. The Council's principles would allow for any recommendation to come from a total of 39 votes - 37 of those from former players, and two of them from supporters, on the basis of a majority ballot online."
-      ]
-    },
-    {
-      "slug": "13619570",
-      "title": "Explained: What would relegation mean for Man Utd's finances?",
-      "url": "https://www.skysports.com/football/video/13619570/explained-what-would-relegation-mean-for-manchester-uniteds-finances",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-manchester-united_7423343.jpg?20261203123450",
-      "excerpt": "Kaveh Solhekol explains what relegation could mean for Manchester United's finances.",
-      "published_label": "03 December 2026 · 12:19",
-      "published_iso": "2026-12-03T12:19:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-porro-goal_7423770.jpg?20261203222233",
+      "excerpt": "Jamie Redknapp and Steve Sidwell discuss Pedro Porro's disallowed goal for a foul on Antonee Robinson.",
+      "published_label": "03 December 2026 · 22:10",
+      "published_iso": "2026-12-03T22:10:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Kaveh Solhekol explains what relegation could mean for Manchester United's finances."
+        "Jamie Redknapp and Steve Sidwell discuss Pedro Porro's disallowed goal for a foul on Antonee Robinson."
       ]
     },
     {
-      "slug": "13619556",
-      "title": "Estevao LOVES a stoppage-time winner... and a knee-slide celebration!",
-      "url": "https://www.skysports.com/football/video/13619556/estevao-delivers-another-stoppage-time-winner-before-celebrating-with-his-trademark-knee-slide",
+      "slug": "13619769",
+      "title": "Spurs' winning home run ended by draw with Fulham",
+      "url": "https://www.skysports.com/football/video/13619769/spurs-1-1-fulham-premier-league-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-estevao-goal-estevao-knee-slide-celeb_7423315.jpg?20261203120129",
-      "excerpt": "After Estevao’s dramatic late winner against Crystal Palace, we rewind to his stoppage-time winner against Liverpool in 2025 that brought about another trademark knee-slide celebration.",
-      "published_label": "03 December 2026 · 11:46",
-      "published_iso": "2026-12-03T11:46:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-spurs-fulham_7423750.jpg?20261203220348",
+      "excerpt": "FREE TO WATCH: Highlights from Spurs' match against Fulham in the Premier League.",
+      "published_label": "03 December 2026 · 22:00",
+      "published_iso": "2026-12-03T22:00:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "After Estevao’s dramatic late winner against Crystal Palace, we rewind to his stoppage-time winner against Liverpool in 2025 that brought about another trademark knee-slide celebration."
+        "FREE TO WATCH: Highlights from Spurs' match against Fulham in the Premier League."
       ]
     },
     {
-      "slug": "13619554",
-      "title": "Forest to lodge complain to Pro Ref - do they have a case?",
-      "url": "https://www.skysports.com/football/video/13619554/ref-watch-nottingham-forest-lodge-complain-to-proref-do-they-have-a-case",
+      "slug": "13618396",
+      "title": "Spurs miss Maddison in draw with Fulham",
+      "url": "https://www.skysports.com/football/news/13618396/tottenham-1-1-fulham-lucas-bergvall-levels-after-rodrigo-muniz-finish-but-spurs-miss-rested-james-maddison",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-ref-watch-forest_7423299.jpg?20261203114754",
-      "excerpt": "Nottingham Forest will lodge a formal complaint with Pro Ref demanding an explanation for a number of key decisions which the club feel cost them a win against Hull City. Ref Watch analyses whether or not they have a case.",
-      "published_label": "03 December 2026 · 11:43",
-      "published_iso": "2026-12-03T11:43:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-lucas-bergvall-tottenham_7423730.jpg?20261203212320",
+      "excerpt": "Lucas Bergvall's deflected strike earned Spurs a 1-1 draw with Fulham on a night Roberto De Zerbi opted to rest key man James Maddison.",
+      "published_label": "03 December 2026 · 21:59",
+      "published_iso": "2026-12-03T21:59:00+00:00",
+      "byline": "Peter Smith",
+      "body": [
+        "Lucas Bergvall's deflected strike earned Spurs a 1-1 draw with Fulham on a night Roberto De Zerbi opted to rest key man James Maddison.",
+        "The Spurs boss said it was not the \"right moment\" to deploy Maddison for three games in a row, with the player's injury history and Sunday's north London derby at home to Arsenal in mind. But once again, Maddison's importance to Spurs was clear.",
+        "He scored both goals in the win at Sunderland at the weekend. Spurs have won all four Premier League games he's started this season. Without him in the XI, Spurs have won just one of nine now.",
+        "On Thursday, they managed just one shot on target from 12 efforts, with an Expected Goals figure of 0.44. That's their lowest of the season. How they could have done with some of Maddison's magic as they chased a winner. De Zerbi will believe his decision will be vindicated in the longer term. As it happened | Teams | Stats | Watch FREE PL highlights Latest news and rumours: Tottenham | Fulham Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream Premier League games with no contract 📺"
+      ]
+    },
+    {
+      "slug": "13619635",
+      "title": "PL Predictions: How will your team fare this weekend?",
+      "url": "https://www.skysports.com/football/news/13619635/premier-league-predictions-and-jones-knows-best-bets-newcastle-vs-sunderland-tottenham-vs-arsenal-and-more",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/10/2048x1152/skysports-premier-league-predictions_7385438.jpg?20261024123906",
+      "excerpt": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no con…",
+      "published_label": "03 December 2026 · 21:55",
+      "published_iso": "2026-12-03T21:55:00+00:00",
+      "byline": "Lewis Jones",
+      "body": [
+        "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺 Play our NEW Premier League predictor! Chelsea vs Liverpool, Saturday 12.30pm",
+        "Was Xabi Alonso two minutes away from the chop in midweek? Two minutes later, Stamford Bridge was experiencing that wonderful release of energy and emotion only football can provide.",
+        "My betting process doesn't lean too heavily on such narratives. The numbers suggest Chelsea are a value play here at 23/10 with Sky Bet in the win market but I'm struggling to get there against opposition of this quality as Liverpool's expected goals supremacy figure of +0.77 per 90 minutes is now the second best in the Premier League, compared to Chelsea's -0.07.",
+        "The better bet is Florian Wirtz to score or assist at 5/4 with Sky Bet, which is an interesting runner again."
+      ]
+    },
+    {
+      "slug": "13619759",
+      "title": "Bergvall's deflected effort brings Spurs level!",
+      "url": "https://www.skysports.com/football/video/13619759/goal-l-bergvall-60-tottenham-hotspur-1-1-fulham",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-goal-spurs_7423731.jpg?20261203212558",
+      "excerpt": "Bergvall's deflected effort brings Spurs level against Fulham",
+      "published_label": "03 December 2026 · 21:23",
+      "published_iso": "2026-12-03T21:23:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Nottingham Forest will lodge a formal complaint with Pro Ref demanding an explanation for a number of key decisions which the club feel cost them a win against Hull City. Ref Watch analyses whether or not they have a case."
+        "Bergvall's deflected effort brings Spurs level against Fulham"
       ]
     }
   ]
