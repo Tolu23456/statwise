@@ -1,10 +1,57 @@
 {
-  "synced_at": "2026-12-05T02:27:07+00:00",
+  "synced_at": "2026-12-05T13:21:25+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13619894",
+      "title": "Andrews reveals secrets of why the elite fear Brentford",
+      "url": "https://www.skysports.com/football/news/13619894/keith-andrews-exclusive-interview-how-fearless-brentford-are-disrupting-the-premier-leagues-elite",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13620163",
+      "title": "TEN straight wins! PSG extend lead at the top",
+      "url": "https://www.skysports.com/football/video/13620163/toulouse-0-2-paris-saint-germain-ligue-1-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13620168",
+      "title": "Another goal closer! Ronaldo heads towards goalscoring milestone",
+      "url": "https://www.skysports.com/football/video/13620168/cristiano-ronaldo-edges-closer-to-1-000-goal-milestone-with-header",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13620160",
+      "title": "Ronaldo header secures victory for Al-Nassr over Al-Qadsiah",
+      "url": "https://www.skysports.com/football/video/13620160/al-nassr-1-0-al-qadsiah-saudi-pro-league-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
     {
       "slug": "13620095",
       "title": "Bamford gives Blades the lead vs West Ham... but was it offside?",
@@ -21,17 +68,6 @@
       "slug": "13620070",
       "title": "Pochettino warns Fernandes to improve his 'manners' with referees",
       "url": "https://www.skysports.com/football/news/13620070/bruno-fernandes-mauricio-pochettino-tells-man-utd-captain-to-improve-his-manners-with-referees",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13619894",
-      "title": "Andrews: How fearless Brentford are disrupting the elite",
-      "url": "https://www.skysports.com/football/news/13619894/keith-andrews-exclusive-interview-how-fearless-brentford-are-disrupting-the-premier-leagues-elite",
       "source": "Sky Sports",
       "image": "",
       "excerpt": "",
@@ -461,161 +497,127 @@
       "kind": "video"
     },
     {
-      "slug": "13617515",
-      "title": "Peterborough 1-2 Cambridge",
-      "url": "https://www.skysports.com/football/video/13617515/peterborough-1-2-cambridge-league-one-highlights",
+      "slug": "13620241",
+      "title": "Iling-Junior fires Bolton ahead in Lancashire derby!",
+      "url": "https://www.skysports.com/football/video/13620241/samuel-iling-junior-fires-bolton-ahead-in-lancashire-derby",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13617455",
-      "title": "Cole in talks to become Bristol Rovers boss as pressure mounts on Evans",
-      "url": "https://www.skysports.com/football/news/13617455/ashley-cole-in-talks-to-take-over-at-bristol-rovers-as-pressure-mounts-on-steve-evans-after-defeat-to-tranmere",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13616425",
-      "title": "Why is Championship cheat code Parker finding life tough at West Ham?",
-      "url": "https://www.skysports.com/football/news/13616425/why-scott-parker-has-been-unable-to-halt-west-ham-s-slide-in-the-early-weeks-of-his-tenure-after-inheriting-significant-problems",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13620151",
-      "title": "Bayern Munich 0-1 SC Paderborn",
-      "url": "https://www.skysports.com/football/video/13620151/bayern-munich-0-1-sc-paderborn-bundesliga-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-bayern-munich_7424690.jpg?20261204235133",
-      "excerpt": "Highlights of the Bundesliga match between Bayern Munich and SC Paderborn.",
-      "published_label": "04 December 2026 · 23:49",
-      "published_iso": "2026-12-04T23:49:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-samuel-iling-junior_7424890.jpg?20261205130619",
+      "excerpt": "Ruben Rodrigues burst through the Blackburn defence and the ball fell nicely for Samuel Iling-Junior who netted the opener for Bolton.",
+      "published_label": "05 December 2026 · 13:00",
+      "published_iso": "2026-12-05T13:00:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Highlights of the Bundesliga match between Bayern Munich and SC Paderborn."
+        "Ruben Rodrigues burst through the Blackburn defence and the ball fell nicely for Samuel Iling-Junior who netted the opener for Bolton."
       ]
     },
     {
-      "slug": "13620148",
-      "title": "Papers: Real Madrid amused by Man Utd pursuit of highly-touted starlet",
-      "url": "https://www.skysports.com/football/transfer-paper-talk/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk",
+      "slug": "13620237",
+      "title": "Protesters attempt to stop team bus from leaving Carrington",
+      "url": "https://www.skysports.com/football/video/13620237/protesters-attempt-to-stop-man-utd-team-bus-from-leaving-carrington",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
-      "excerpt": "The top stories and transfer rumours from Saturday's newspapers... PREMIER LEAGUE",
-      "published_label": "04 December 2026 · 23:00",
-      "published_iso": "2026-12-04T23:00:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "The top stories and transfer rumours from Saturday's newspapers... PREMIER LEAGUE",
-        "Real Madrid are amused by Manchester United's interest in Nico Paz. The Spanish champions hold a reported €80m (£66m) buy-back clause. - The Sun",
-        "Manchester United supporters are planning a protest against the club's proposed move away from Old Trafford ahead of Saturday's Premier League match against Coventry - The Guardian",
-        "Manchester City defender Rayan Ait-Nouri is among the fringe players who could seek a January move away from the club - The Guardian Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW"
-      ]
-    },
-    {
-      "slug": "13620137",
-      "title": "Controversial incidents dominate as Sheff Utd and West Ham share points",
-      "url": "https://www.skysports.com/football/video/13620137/sheffield-united-1-1-west-ham-championship-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-efl_7424647.jpg?20261204221344",
-      "excerpt": "Highlights of Sheffield United against West Ham in the Sky Bet Championship.",
-      "published_label": "04 December 2026 · 22:11",
-      "published_iso": "2026-12-04T22:11:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-utd-football_7424874.jpg?20261205124701",
+      "excerpt": "A group of protesters have gathered outside the club's Carrington training ground in an attempt to prevent a bus from leaving ahead of Saturday's Premier League match against Coventry.",
+      "published_label": "05 December 2026 · 12:45",
+      "published_iso": "2026-12-05T12:45:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Highlights of Sheffield United against West Ham in the Sky Bet Championship."
+        "A group of protesters have gathered outside the club's Carrington training ground in an attempt to prevent a bus from leaving ahead of Saturday's Premier League match against Coventry."
       ]
     },
     {
-      "slug": "13620134",
-      "title": "'We're super good friends' - Donnarumma on how Man City GK union push him to improve",
-      "url": "https://www.skysports.com/football/video/13620134/gianluigi-donnarumma-on-how-man-city-goalkeeper-group-helps-him-to-improve",
+      "slug": "13620230",
+      "title": "'Right out of the blue!' - Brewster scores to put Derby in the lead vs Boro",
+      "url": "https://www.skysports.com/football/video/13620230/middlesbrough-vs-derby-rhian-brewster-gets-derby-off-to-a-brilliant-start-with-a-goal",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-city-football_7424660.jpg?20261204222813",
-      "excerpt": "Speaking to Sam Blitz, Gianluigi Donnarumma talks about how Man City's goalkeeping group of himself, Marcus Bettinelli and Geronimo Rulli push him to improve.",
-      "published_label": "04 December 2026 · 22:07",
-      "published_iso": "2026-12-04T22:07:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-efl_7424863.jpg?20261205124045",
+      "excerpt": "Rhian Brewster scores an early goal for Derby against Middlesbrough in the Sky Bet Championship.",
+      "published_label": "05 December 2026 · 12:38",
+      "published_iso": "2026-12-05T12:38:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Speaking to Sam Blitz, Gianluigi Donnarumma talks about how Man City's goalkeeping group of himself, Marcus Bettinelli and Geronimo Rulli push him to improve."
+        "Rhian Brewster scores an early goal for Derby against Middlesbrough in the Sky Bet Championship."
       ]
     },
     {
-      "slug": "13612822",
-      "title": "Controversial goals and sending off as West Ham draw at Sheff Utd",
-      "url": "https://www.skysports.com/football/news/13612822/sheffield-united-1-1-west-ham",
+      "slug": "13620190",
+      "title": "All you need to know about the Euro 2028 qualifying draw in Belfast",
+      "url": "https://www.skysports.com/football/news/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-konstantinos-mavropanos_7424633.jpg?20261204215317",
-      "excerpt": "West Ham failed to win for the seventh time in eight Sky Bet Championship games after a 1-1 draw against 10-man Sheffield United.",
-      "published_label": "04 December 2026 · 22:00",
-      "published_iso": "2026-12-04T22:00:00+00:00",
-      "byline": "Dan Long",
+      "image": "https://e0.365dm.com/23/10/2048x1152/skysports-euro-2028-uk_6315624.png?20231009162109",
+      "excerpt": "The draw for the 2028 European Championship qualifying campaign takes place at the International Convention Centre in Belfast, on December 6.",
+      "published_label": "05 December 2026 · 11:05",
+      "published_iso": "2026-12-05T11:05:00+00:00",
+      "byline": "Sky Sports",
       "body": [
-        "West Ham failed to win for the seventh time in eight Sky Bet Championship games after a 1-1 draw against 10-man Sheffield United.",
-        "For the first time since January 26 2025, the Hammers were unable to call upon Jarrod Bowen for a league match, owing to the injury that will keep him out for the rest of the year.",
-        "And it was abundantly clear they missed him and his influence. Watch FREE Championship highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺",
-        "The Hammers created just 0.12 xG in the first half, and went in behind at the break. Patrick Bamford looked to be in an offside position when he nudged Ben Brereton Diaz's pass over the line, but with no VAR in the Championship, the goal stood."
+        "The draw for the 2028 European Championship qualifying campaign takes place at the International Convention Centre in Belfast, on December 6.",
+        "The next European Championship is being held in England, Ireland, Scotland and Wales from June 9 to July 9, 2028 and the teams eyeing qualification are set to find out their respective groups. Euro 2028 dates, venues, host cities, format and schedule for UK and Republic of Ireland tournament",
+        "Here we explain all you need to know about the process and how to follow it... How will it work?",
+        "All 54 participating associations will enter the European Qualifiers group stage, including all four of the final tournament hosts - England, Republic of Ireland, Scotland and Wales."
       ]
     },
     {
-      "slug": "13620117",
-      "title": "STRAIGHT RED CARD! Sheff Utd's Tanganga sent off against West Ham!",
-      "url": "https://www.skysports.com/football/video/13620117/sheffield-united-vs-west-ham-japhet-tanganga-shown-red-card-for-violent-conduct-against-valentin-castellanos",
+      "slug": "13620203",
+      "title": "Sherwood STUNS O'Hara with claim Man Utd SHOULDN'T spend in January!",
+      "url": "https://www.skysports.com/football/video/13620203/tim-sherwood-stuns-jamie-o-hara-with-claim-manchester-united-shouldn-t-spend-in-january",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-efl_7424636.jpg?20261204220059",
-      "excerpt": "Japhet Tanganga was sent off for violent conduct in Sheffield United's clash with West Ham in the Championship.",
-      "published_label": "04 December 2026 · 21:35",
-      "published_iso": "2026-12-04T21:35:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/sky-sports-fooball-man-utd_7424793.jpg?20261205102713",
+      "excerpt": "Tim Sherwood stunned Jamie O’Hara with the claim that Manchester United shouldn't spend in the January transfer window.",
+      "published_label": "05 December 2026 · 10:16",
+      "published_iso": "2026-12-05T10:16:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Japhet Tanganga was sent off for violent conduct in Sheffield United's clash with West Ham in the Championship."
+        "Tim Sherwood stunned Jamie O’Hara with the claim that Manchester United shouldn't spend in the January transfer window."
       ]
     },
     {
-      "slug": "13620109",
-      "title": "Soucek equalisers for the Hammers... but controversy strikes again!",
-      "url": "https://www.skysports.com/football/video/13620109/sheffield-united-vs-west-ham-tomas-soucek-equalises-for-west-ham-but-should-the-goal-have-stood",
+      "slug": "13620201",
+      "title": "Would Richarlison be a hit at Old Trafford?",
+      "url": "https://www.skysports.com/football/video/13620201/would-richarlison-be-a-hit-at-manchester-united",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-efl_7424601.jpg?20261204212329",
-      "excerpt": "Tomas Soucek levels the score for West Ham against Sheffield United.",
-      "published_label": "04 December 2026 · 21:20",
-      "published_iso": "2026-12-04T21:20:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-richarlison-man-utd_7424796.jpg?20261205103006",
+      "excerpt": "The Saturday Social panel discusses if Richarlison would be a hit or miss at Manchester United.",
+      "published_label": "05 December 2026 · 10:10",
+      "published_iso": "2026-12-05T10:10:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Tomas Soucek levels the score for West Ham against Sheffield United."
+        "The Saturday Social panel discusses if Richarlison would be a hit or miss at Manchester United."
       ]
     },
     {
-      "slug": "13620075",
-      "title": "Bronze's journey to 150th cap for England EXPLAINED",
-      "url": "https://www.skysports.com/football/video/13620075/lucy-bronzes-journey-to-150th-cap-for-england-explained",
+      "slug": "13620194",
+      "title": "‘Don’t know where the game’s going’ – Wilder and Parker react to controversial night",
+      "url": "https://www.skysports.com/football/video/13620194/chris-wilder-and-scott-parker-reflect-on-controversial-moments-between-sheffield-utd-and-west-ham",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-bronze-football_7424561.jpg?20261204202629",
-      "excerpt": "Lucy Bronze's journey to 150th cap for England explained.",
-      "published_label": "04 December 2026 · 19:22",
-      "published_iso": "2026-12-04T19:22:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-wilder-parker_7424771.jpg?20261205093648",
+      "excerpt": "Chris Wilder and Scott Parker reflect on the controversial moments between Sheffield Utd and West Ham.",
+      "published_label": "05 December 2026 · 09:34",
+      "published_iso": "2026-12-05T09:34:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Lucy Bronze's journey to 150th cap for England explained."
+        "Chris Wilder and Scott Parker reflect on the controversial moments between Sheffield Utd and West Ham."
+      ]
+    },
+    {
+      "slug": "13618717",
+      "title": "Hellberg on his roller-coaster year at Boro & form of Lankshear",
+      "url": "https://www.skysports.com/football/news/13618717/kim-hellberg-interview-middlesbrough-boss-on-his-year-at-the-riverside-and-will-lankshear",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/11/768x432/skysports-efl-championship_7409677.jpg?20261118150101",
+      "excerpt": "It may not have been the way Kim Hellberg would have wanted to mark his year in charge at Middlesbrough, with defeat at Southampton.",
+      "published_label": "01 December 2026 · 12:00",
+      "published_iso": "2026-12-01T12:00:00+00:00",
+      "byline": "Simeon Gholam",
+      "body": [
+        "It may not have been the way Kim Hellberg would have wanted to mark his year in charge at Middlesbrough, with defeat at Southampton.",
+        "Overall, however, there is no doubt that Boro are in a stronger position now than they were just over 12 months ago when he took over.",
+        "\"I think we're in a good place,\" Hellberg tells Sky Sports after winning Sky Bet Championship Manager of the Month for October .",
+        "\"I'm very happy with how we have started the season, considering everything that happened over the summer, with all the good players who left for other clubs and a lot of new players coming in quite late."
       ]
     }
   ]
