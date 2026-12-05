@@ -1,10 +1,44 @@
 {
-  "synced_at": "2026-12-04T19:04:19+00:00",
+  "synced_at": "2026-12-05T02:27:07+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13620095",
+      "title": "Bamford gives Blades the lead vs West Ham... but was it offside?",
+      "url": "https://www.skysports.com/football/video/13620095/sheffield-united-vs-west-ham-patrick-bamford-puts-sheffield-united-in-the-lead-against-west-ham",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13620070",
+      "title": "Pochettino warns Fernandes to improve his 'manners' with referees",
+      "url": "https://www.skysports.com/football/news/13620070/bruno-fernandes-mauricio-pochettino-tells-man-utd-captain-to-improve-his-manners-with-referees",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13619894",
+      "title": "Andrews: How fearless Brentford are disrupting the elite",
+      "url": "https://www.skysports.com/football/news/13619894/keith-andrews-exclusive-interview-how-fearless-brentford-are-disrupting-the-premier-leagues-elite",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
     {
       "slug": "13619962",
       "title": "'You need to earn luck!' - Pochettino determined to 'be positive'",
@@ -461,163 +495,127 @@
       "byline": ""
     },
     {
-      "slug": "13617148",
-      "title": "'No chance he leaves' - Arbeloa shuts down Bassey to Man Utd links",
-      "url": "https://www.skysports.com/football/video/13617148/calvin-bassey-fulham-boss-alvaro-arbeloa-responds-to-nigerian-defender-transfer-rumours",
+      "slug": "13620151",
+      "title": "Bayern Munich 0-1 SC Paderborn",
+      "url": "https://www.skysports.com/football/video/13620151/bayern-munich-0-1-sc-paderborn-bundesliga-highlights",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13617138",
-      "title": "McInnes dismisses 'anxiety' talk as Rangers bid to leapfrog Celtic",
-      "url": "https://www.skysports.com/football/video/13617138/rangers-derek-mcinnes-dismisses-anxiety-talk-as-ibrox-side-bid-to-leapfrog-celtic-with-falkirk-victory",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13617120",
-      "title": "Chaos as referee PUNCHES player in face after Bolivian Cup final!",
-      "url": "https://www.skysports.com/football/video/13617120/jordy-aleman-referee-punches-player-in-the-face-after-bolivian-cup-final-between-always-ready-and-real-potosi",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13620033",
-      "title": "De Zerbi: We need to compete at top of table, we aren't a small club",
-      "url": "https://www.skysports.com/football/video/13620033/roberto-de-zerbi-tottenham-need-to-compete-at-top-of-table-we-arent-a-small-club",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/8e62f791f830ff8a925c10023fdb82e13ec52b9fd999433d19ad610573d8c650_7424413.jpg?20261204173910",
-      "excerpt": "Roberto De Zerbi says Tottenham need to compete at the top of Premier League table because they aren't a small club.",
-      "published_label": "04 December 2026 · 17:35",
-      "published_iso": "2026-12-04T17:35:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-bayern-munich_7424690.jpg?20261204235133",
+      "excerpt": "Highlights of the Bundesliga match between Bayern Munich and SC Paderborn.",
+      "published_label": "04 December 2026 · 23:49",
+      "published_iso": "2026-12-04T23:49:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Roberto De Zerbi says Tottenham need to compete at the top of Premier League table because they aren't a small club."
+        "Highlights of the Bundesliga match between Bayern Munich and SC Paderborn."
       ]
     },
     {
-      "slug": "13620012",
-      "title": "De Zerbi: I was at Spurs' last win over Arsenal - and I want to repeat it",
-      "url": "https://www.skysports.com/football/news/13620012/tottenham-vs-arsenal-roberto-de-zerbi-aiming-to-earn-spurs-first-win-over-north-london-rivals-in-four-years",
+      "slug": "13620148",
+      "title": "Papers: Real Madrid amused by Man Utd pursuit of highly-touted starlet",
+      "url": "https://www.skysports.com/football/transfer-paper-talk/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-roberto-de-zerbi_7424337.jpg?20261204154535",
-      "excerpt": "It has been over four years since Tottenham last beat Arsenal.",
-      "published_label": "04 December 2026 · 17:00",
-      "published_iso": "2026-12-04T17:00:00+00:00",
-      "byline": "Interview: Michael Bridge | Words: Declan Olley",
+      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
+      "excerpt": "The top stories and transfer rumours from Saturday's newspapers... PREMIER LEAGUE",
+      "published_label": "04 December 2026 · 23:00",
+      "published_iso": "2026-12-04T23:00:00+00:00",
+      "byline": "Sky Sports",
       "body": [
-        "It has been over four years since Tottenham last beat Arsenal.",
-        "That 3-0 win at the Tottenham Hotspur Stadium in May 2022 proved to be the catalyst for Spurs to finish above their bitter rivals to qualify for the Champions League.",
-        "It was a north London derby current Spurs boss Roberto De Zerbi remembers fondly - because he was there.",
-        "Transfer Centre LIVE! | Tottenham news & transfers ⚪ Spurs fixtures & scores | FREE Spurs highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺"
+        "The top stories and transfer rumours from Saturday's newspapers... PREMIER LEAGUE",
+        "Real Madrid are amused by Manchester United's interest in Nico Paz. The Spanish champions hold a reported €80m (£66m) buy-back clause. - The Sun",
+        "Manchester United supporters are planning a protest against the club's proposed move away from Old Trafford ahead of Saturday's Premier League match against Coventry - The Guardian",
+        "Manchester City defender Rayan Ait-Nouri is among the fringe players who could seek a January move away from the club - The Guardian Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW"
       ]
     },
     {
-      "slug": "13619996",
-      "title": "Why Lionesses beating Ukraine for second time could provide major World Cup boost",
-      "url": "https://www.skysports.com/football/video/13619996/explained-why-lionesses-beating-ukraine-for-second-time-could-provide-major-world-cup-boost",
+      "slug": "13620137",
+      "title": "Controversial incidents dominate as Sheff Utd and West Ham share points",
+      "url": "https://www.skysports.com/football/video/13620137/sheffield-united-1-1-west-ham-championship-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-england_7424340.jpg?20261204155009",
-      "excerpt": "Anton Toloui explains the importance of England defeating Ukraine for a second time and the major boost this could give them for the World Cup.",
-      "published_label": "04 December 2026 · 15:32",
-      "published_iso": "2026-12-04T15:32:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-efl_7424647.jpg?20261204221344",
+      "excerpt": "Highlights of Sheffield United against West Ham in the Sky Bet Championship.",
+      "published_label": "04 December 2026 · 22:11",
+      "published_iso": "2026-12-04T22:11:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Anton Toloui explains the importance of England defeating Ukraine for a second time and the major boost this could give them for the World Cup."
+        "Highlights of Sheffield United against West Ham in the Sky Bet Championship."
       ]
     },
     {
-      "slug": "13619986",
-      "title": "Southgate brilliantly breaks down Man Utd midfield issues on The Football Dugout",
-      "url": "https://www.skysports.com/football/video/13619986/gareth-southgate-brilliantly-breaks-down-man-utd-midfield-issues-in-the-football-dugout",
+      "slug": "13620134",
+      "title": "'We're super good friends' - Donnarumma on how Man City GK union push him to improve",
+      "url": "https://www.skysports.com/football/video/13620134/gianluigi-donnarumma-on-how-man-city-goalkeeper-group-helps-him-to-improve",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-gareth-southgate_7424328.jpg?20261204153131",
-      "excerpt": "Speaking on The Football Dugout, Gareth Southgate breaks down why Manchester United are having issues in midfield despite investment in that area over the summer transfer window.",
-      "published_label": "04 December 2026 · 15:15",
-      "published_iso": "2026-12-04T15:15:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-city-football_7424660.jpg?20261204222813",
+      "excerpt": "Speaking to Sam Blitz, Gianluigi Donnarumma talks about how Man City's goalkeeping group of himself, Marcus Bettinelli and Geronimo Rulli push him to improve.",
+      "published_label": "04 December 2026 · 22:07",
+      "published_iso": "2026-12-04T22:07:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Speaking on The Football Dugout, Gareth Southgate breaks down why Manchester United are having issues in midfield despite investment in that area over the summer transfer window."
+        "Speaking to Sam Blitz, Gianluigi Donnarumma talks about how Man City's goalkeeping group of himself, Marcus Bettinelli and Geronimo Rulli push him to improve."
       ]
     },
     {
-      "slug": "13619979",
-      "title": "Bronze: World Cup qualification a higher priority than 150th England cap",
-      "url": "https://www.skysports.com/football/news/13619979/lucy-bronze-world-cup-qualification-a-higher-priority-than-150th-england-cap",
+      "slug": "13612822",
+      "title": "Controversial goals and sending off as West Ham draw at Sheff Utd",
+      "url": "https://www.skysports.com/football/news/13612822/sheffield-united-1-1-west-ham",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-lucy-bronze-england_7424280.jpg?20261204143850",
-      "excerpt": "Lucy Bronze is laser-focused on World Cup qualification and glory in Brazil next summer rather than Saturday's 150th appearance for England.",
-      "published_label": "04 December 2026 · 14:45",
-      "published_iso": "2026-12-04T14:45:00+00:00",
-      "byline": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-konstantinos-mavropanos_7424633.jpg?20261204215317",
+      "excerpt": "West Ham failed to win for the seventh time in eight Sky Bet Championship games after a 1-1 draw against 10-man Sheffield United.",
+      "published_label": "04 December 2026 · 22:00",
+      "published_iso": "2026-12-04T22:00:00+00:00",
+      "byline": "Dan Long",
       "body": [
-        "Lucy Bronze is laser-focused on World Cup qualification and glory in Brazil next summer rather than Saturday's 150th appearance for England.",
-        "Bronze will bring up another milestone at Wembley in the World Cup qualifier second leg against Ukraine and even though Sarina Wiegman's team are 4-0 up after Tuesday's first meeting, the 35-year-old was eager to sidestep the limelight on Friday.",
-        "Double European Championship winner Bronze did acknowledge this type of achievement was far from her mind after an injury-hit start to her career before an international debut in 2013 against Japan. Women's World Cup qualifying fixtures Got Sky? Watch WSL games on your phone Not got Sky? Stream WSL games with no contract",
-        "\"Yeah, (it's) a little bit surreal,\" Bronze told a press conference."
+        "West Ham failed to win for the seventh time in eight Sky Bet Championship games after a 1-1 draw against 10-man Sheffield United.",
+        "For the first time since January 26 2025, the Hammers were unable to call upon Jarrod Bowen for a league match, owing to the injury that will keep him out for the rest of the year.",
+        "And it was abundantly clear they missed him and his influence. Watch FREE Championship highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺",
+        "The Hammers created just 0.12 xG in the first half, and went in behind at the break. Patrick Bamford looked to be in an offside position when he nudged Ben Brereton Diaz's pass over the line, but with no VAR in the Championship, the goal stood."
       ]
     },
     {
-      "slug": "13619972",
-      "title": "'Paper talk, rather than real talk' - Alonso responds to job security rumours",
-      "url": "https://www.skysports.com/football/video/13619972/chelsea-xabi-alonso-responds-to-job-security-rumours-that-is-just-paper-talk",
+      "slug": "13620117",
+      "title": "STRAIGHT RED CARD! Sheff Utd's Tanganga sent off against West Ham!",
+      "url": "https://www.skysports.com/football/video/13620117/sheffield-united-vs-west-ham-japhet-tanganga-shown-red-card-for-violent-conduct-against-valentin-castellanos",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-alonso-chelsea-football_7424281.jpg?20261204143856",
-      "excerpt": "Xabi Alonso responds to questions on support from the Chelsea sporting directors and job security rumours, insisting he feels safe in his role.",
-      "published_label": "04 December 2026 · 14:29",
-      "published_iso": "2026-12-04T14:29:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Xabi Alonso responds to questions on support from the Chelsea sporting directors and job security rumours, insisting he feels safe in his role."
-      ]
-    },
-    {
-      "slug": "13619965",
-      "title": "O'Neill: We will look to improve squad in January",
-      "url": "https://www.skysports.com/football/video/13619965/celtic-january-transfers-plans-revealed-by-martin-oneill-as-callum-osmand-to-have-surgery-on-hamstring-injury",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-martin-oneill-celtic_7424267.jpg?20261204142658",
-      "excerpt": "Celtic manager Martin O'Neill reveals Callum Osmand will undergo surgery on a hamstring injury and faces around 12 weeks out as he discusses plans to strengthen his squad in the January transfer window.",
-      "published_label": "04 December 2026 · 14:14",
-      "published_iso": "2026-12-04T14:14:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-efl_7424636.jpg?20261204220059",
+      "excerpt": "Japhet Tanganga was sent off for violent conduct in Sheffield United's clash with West Ham in the Championship.",
+      "published_label": "04 December 2026 · 21:35",
+      "published_iso": "2026-12-04T21:35:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Celtic manager Martin O'Neill reveals Callum Osmand will undergo surgery on a hamstring injury and faces around 12 weeks out as he discusses plans to strengthen his squad in the January transfer window."
+        "Japhet Tanganga was sent off for violent conduct in Sheffield United's clash with West Ham in the Championship."
       ]
     },
     {
-      "slug": "13619959",
-      "title": "Reedijk 'confident' as Hibs face Rangers double-header",
-      "url": "https://www.skysports.com/football/video/13619959/hibernian-vs-rangers-marink-reedijk-confident-his-side-can-get-a-result-in-premiership-and-league-cup-final-double-header",
+      "slug": "13620109",
+      "title": "Soucek equalisers for the Hammers... but controversy strikes again!",
+      "url": "https://www.skysports.com/football/video/13620109/sheffield-united-vs-west-ham-tomas-soucek-equalises-for-west-ham-but-should-the-goal-have-stood",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-marink-reedijk-hibernian_7424279.jpg?20261204143739",
-      "excerpt": "Hibernian head coach Marink Reedijk looks ahead to facing Rangers twice in the space of a week, starting with Monday's Premiership clash - live on Sky Sports.",
-      "published_label": "04 December 2026 · 14:07",
-      "published_iso": "2026-12-04T14:07:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-efl_7424601.jpg?20261204212329",
+      "excerpt": "Tomas Soucek levels the score for West Ham against Sheffield United.",
+      "published_label": "04 December 2026 · 21:20",
+      "published_iso": "2026-12-04T21:20:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Hibernian head coach Marink Reedijk looks ahead to facing Rangers twice in the space of a week, starting with Monday's Premiership clash - live on Sky Sports."
+        "Tomas Soucek levels the score for West Ham against Sheffield United."
+      ]
+    },
+    {
+      "slug": "13620075",
+      "title": "Bronze's journey to 150th cap for England EXPLAINED",
+      "url": "https://www.skysports.com/football/video/13620075/lucy-bronzes-journey-to-150th-cap-for-england-explained",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-bronze-football_7424561.jpg?20261204202629",
+      "excerpt": "Lucy Bronze's journey to 150th cap for England explained.",
+      "published_label": "04 December 2026 · 19:22",
+      "published_iso": "2026-12-04T19:22:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Lucy Bronze's journey to 150th cap for England explained."
       ]
     }
   ]
