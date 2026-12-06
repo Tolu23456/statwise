@@ -1,21 +1,10 @@
 {
-  "synced_at": "2026-12-06T03:15:38+00:00",
+  "synced_at": "2026-12-06T13:30:30+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
-    {
-      "slug": "13618458",
-      "title": "Hearts stretch winning run with rampant win at St Mirren",
-      "url": "https://www.skysports.com/football/news/13618458/st-mirren-0-5-hearts-rampant-jambos-hammer-buddies-to-clinch-fourth-straight-scottish-premiership-win",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
     {
       "slug": "13620207",
       "title": "Hits and misses: Caicedo energises Chelsea while Liverpool's progress stalls",
@@ -458,6 +447,111 @@
       "kind": "video"
     },
     {
+      "slug": "13620732",
+      "title": "Hatate's deft flick breaks the deadlock against Preston!",
+      "url": "https://www.skysports.com/football/video/13620732/reo-hatate-deft-flick-gives-burnley-the-lead-against-preston",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-goal-burnley_7425979.jpg?20261206123531",
+      "excerpt": "Reo Hatate deft flick gives Burnley the lead against Preston.",
+      "published_label": "06 December 2026 · 12:28",
+      "published_iso": "2026-12-06T12:28:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Reo Hatate deft flick gives Burnley the lead against Preston."
+      ]
+    },
+    {
+      "slug": "13620695",
+      "title": "Lionesses confirm World Cup spot! Three key learnings from automatic qualification!",
+      "url": "https://www.skysports.com/football/video/13620695/lionesses-confirm-world-cup-spot-three-key-learnings-from-automatic-qualification",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-england-lionesses_7425883.jpg?20261206101512",
+      "excerpt": "Sky Sports' Anton Toloui takes a look at the three key learnings from automatic qualification following their win over Ukraine.",
+      "published_label": "06 December 2026 · 10:02",
+      "published_iso": "2026-12-06T10:02:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Sky Sports' Anton Toloui takes a look at the three key learnings from automatic qualification following their win over Ukraine."
+      ]
+    },
+    {
+      "slug": "13620661",
+      "title": "Papers: Foden could leave Man City in January",
+      "url": "https://www.skysports.com/football/news/13620661/xxxx-paper-talk",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
+      "excerpt": "The top stories and transfer rumours from Sunday's newspapers... PREMIER LEAGUE",
+      "published_label": "06 December 2026 · 09:35",
+      "published_iso": "2026-12-06T09:35:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "The top stories and transfer rumours from Sunday's newspapers... PREMIER LEAGUE",
+        "Phil Foden is facing a fresh fight for his future at Manchester City and could leave in January - The Sun on Sunday",
+        "Mikel Arteta warned Arsenal's Premier League rivals they are ready to splash the cash during next month's transfer window - The Sun on Sunday Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW",
+        "Arteta's path to dominating north London derbies began when he was given a crash course in what to expect from Arsenal's legendary kitman - The Sun on Sunday"
+      ]
+    },
+    {
+      "slug": "13620677",
+      "title": "Glazer: Man Utd fans are frustrated, I don't blame them",
+      "url": "https://www.skysports.com/football/video/13620677/manchester-united-co-chairman-avram-glazer-disappointed-by-protests-ahead-of-coventry-match-on-saturday",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-premier-league_7425854.jpg?20261206085919",
+      "excerpt": "Manchester United co-chairman Avram Glazer, speaking to Sky News, says he was disappointed by the protests that delayed kick-off ahead of the win over Coventry.",
+      "published_label": "06 December 2026 · 08:32",
+      "published_iso": "2026-12-06T08:32:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Manchester United co-chairman Avram Glazer, speaking to Sky News, says he was disappointed by the protests that delayed kick-off ahead of the win over Coventry."
+      ]
+    },
+    {
+      "slug": "13619524",
+      "title": "Inside the Man Utd protests: What happened at Carrington?",
+      "url": "https://www.skysports.com/football/news/13619524/inside-the-manchester-united-protests-what-really-happened-at-carrington-training-ground-to-force-the-delay-to-the-coventry-game",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-manchester-united_7425850.png?20261206085530",
+      "excerpt": "The stated aim of the protesters was to force the postponement of Manchester United's Premier League game against Coventry City . But the real motivation was to make the world take notice of their frustrations. In that sense at least, this…",
+      "published_label": "06 December 2026 · 08:00",
+      "published_iso": "2026-12-06T08:00:00+00:00",
+      "byline": "Adam Bate",
+      "body": [
+        "The stated aim of the protesters was to force the postponement of Manchester United's Premier League game against Coventry City . But the real motivation was to make the world take notice of their frustrations. In that sense at least, this protest worked.",
+        "There was the extraordinary sight of Mauricio Pochettino, just two-and-a-half weeks into his job as head coach, having a six-minute long exchange of views with a nominated protestor at the gates.",
+        "Having spent three-and-a-half hours in transit, Pochettino will be in no doubt now about the strength of feeling around a club called United yet anything but. The banners in the Stretford End can be overlooked, the chanting of the crowd ignored, but there is no missing a 95-minute delay to kick-off. Transfer Centre LIVE! | Man Utd news & transfers 🔴 Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 No Sky? Latest Sky Sports deals or stream with no contract 📺",
+        "Perhaps you will have seen the footage of these protesters, wearing predominantly black and obscuring their faces with hoods and masks, and draw the conclusion that there was something deeply sinister about the protests outside Manchester United's training ground."
+      ]
+    },
+    {
+      "slug": "13620656",
+      "title": "'Laughing stock of football' - Redknapp reacts to Man Utd protests",
+      "url": "https://www.skysports.com/football/video/13620656/premier-league-jamie-redknapp-rips-into-current-manchester-united-ownership-after-protests-delay-game-vs-coventry",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-premier-league_7425803.jpg?20261206073053",
+      "excerpt": "Sky Sports' Jamie Redknapp believes Manchester United are the 'laughing stock of football' after protests delayed kick-off for their win over Coventry.",
+      "published_label": "06 December 2026 · 07:25",
+      "published_iso": "2026-12-06T07:25:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Sky Sports' Jamie Redknapp believes Manchester United are the 'laughing stock of football' after protests delayed kick-off for their win over Coventry."
+      ]
+    },
+    {
+      "slug": "tottenham-vs-arsenal-north-london-derby-2026",
+      "title": "Tottenham vs Arsenal: Gunners Look to Halt Three-Match Wobble in North",
+      "url": "https://www.sportytrader.com/en/news/tottenham-vs-arsenal-north-london-derby-2026/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/football/england_women_1.webp",
+      "excerpt": "The Premier League title race could take another twist this evening as Arsenal look to capitalise on Manchester City and Liverpool dropping points on Saturday. The Gunner",
+      "published_label": "6 December 2026 · 05:00",
+      "published_iso": "2026-12-06T05:00:00+00:00",
+      "byline": "Devesh Jaganath"
+    },
+    {
       "slug": "13620631",
       "title": "Gordon scores beauty in convincing Barca win!",
       "url": "https://www.skysports.com/football/video/13620631/barcelona-4-1-celta-vigo-la-liga-highlights",
@@ -505,125 +599,37 @@
       ]
     },
     {
-      "slug": "13620614",
-      "title": "LATE DRAMA! Thiago gifted 88th-minute tap-in after Guehi-Dias blunder to equalise!",
-      "url": "https://www.skysports.com/football/video/13620614/goal-i-thiago-88-brentford-1-1-manchester-city",
+      "slug": "13618458",
+      "title": "Hearts stretch winning run with rampant win at St Mirren",
+      "url": "https://www.skysports.com/football/news/13618458/st-mirren-0-5-hearts-rampant-jambos-hammer-buddies-to-clinch-fourth-straight-scottish-premiership-win",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-goal-pl_7425705.jpg?20261205215806",
-      "excerpt": "Thiago gifted an 88th-minute tap-in after Guehi-Dias blunder to equalise!",
-      "published_label": "05 December 2026 · 21:58",
-      "published_iso": "2026-12-05T21:58:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-hearts-josh-mcpake_7425546.jpg?20261205192522",
+      "excerpt": "Hearts continued their superb scoring form to stay in the Scottish Premiership title hunt with a 5-0 thrashing of St Mirren.",
+      "published_label": "05 December 2026 · 20:00",
+      "published_iso": "2026-12-05T20:00:00+00:00",
       "byline": "Sky Sports",
-      "kind": "video",
       "body": [
-        "Thiago gifted an 88th-minute tap-in after Guehi-Dias blunder to equalise!"
+        "Hearts continued their superb scoring form to stay in the Scottish Premiership title hunt with a 5-0 thrashing of St Mirren.",
+        "Wouter Vrancken's team won for the fourth league game in a row and have netted 24 goals in their last six outings.",
+        "With a game in hand, they sit eight points behind leaders Celtic and in menacing fettle. Teams | Stats Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract",
+        "A Calvin Ramsay own goal sent them on their way late in the first period before Pierre Landry Kabore's fifth goal in five made it two shortly after the break."
       ]
     },
     {
-      "slug": "13620610",
-      "title": "Protests, kick-off delay and Poch's first win: How Man Utd's chaotic day unfolded",
-      "url": "https://www.skysports.com/football/video/13620610/how-manchester-uniteds-chaotic-day-played-out-ahead-of-their-match-against-coventry-city",
+      "slug": "13619635",
+      "title": "PL Predictions: Sunderland can stall Newcastle's revenge mission",
+      "url": "https://www.skysports.com/football/news/13619635/premier-league-predictions-and-jones-knows-best-bets-newcastle-vs-sunderland-tottenham-vs-arsenal-and-more",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-manchester-united_7425711.jpg?20261205220647",
-      "excerpt": "Watch how the events of Manchester United's day unfolded, from protests at Carrington to Mauricio Pochettino's first win as boss.",
-      "published_label": "05 December 2026 · 21:49",
-      "published_iso": "2026-12-05T21:49:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
+      "image": "https://e0.365dm.com/26/10/2048x1152/skysports-premier-league-predictions_7385438.jpg?20261024123906",
+      "excerpt": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no con…",
+      "published_label": "03 December 2026 · 21:55",
+      "published_iso": "2026-12-03T21:55:00+00:00",
+      "byline": "Lewis Jones",
       "body": [
-        "Watch how the events of Manchester United's day unfolded, from protests at Carrington to Mauricio Pochettino's first win as boss."
-      ]
-    },
-    {
-      "slug": "13620606",
-      "title": "St Mirren 0-5 Hearts",
-      "url": "https://www.skysports.com/football/video/13620606/st-mirren-0-5-hearts-scottish-premiership-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/image_7425688.jpg?20261205214543",
-      "excerpt": "Watch highlights from Scottish Premiership match between St Mirren and Hearts.",
-      "published_label": "05 December 2026 · 21:45",
-      "published_iso": "2026-12-05T21:45:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Watch highlights from Scottish Premiership match between St Mirren and Hearts."
-      ]
-    },
-    {
-      "slug": "13620590",
-      "title": "Explained: Why did Manchester United fans protest at Carrington?",
-      "url": "https://www.skysports.com/football/video/13620590/explained-why-did-manchester-united-fans-protest-at-carrington",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-manchester-united_7425642.jpg?20261205210757",
-      "excerpt": "Kaveh Solhekol explains why Manchester United fans protested at Carrington, causing a delay to the match against Coventry City.",
-      "published_label": "05 December 2026 · 21:02",
-      "published_iso": "2026-12-05T21:02:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Kaveh Solhekol explains why Manchester United fans protested at Carrington, causing a delay to the match against Coventry City."
-      ]
-    },
-    {
-      "slug": "13620586",
-      "title": "Haaland nets penalty to give Man City lead at Brentford",
-      "url": "https://www.skysports.com/football/video/13620586/goal-e-haaland-pen-brentford-0-1-manchester-city",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-city-goal_7425631.jpg?20261205205315",
-      "excerpt": "Haaland nets penalty to give Man City lead at Brentford.",
-      "published_label": "05 December 2026 · 20:51",
-      "published_iso": "2026-12-05T20:51:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Haaland nets penalty to give Man City lead at Brentford."
-      ]
-    },
-    {
-      "slug": "13620579",
-      "title": "Kelleher denies quadruple Man City chance to keep score level",
-      "url": "https://www.skysports.com/football/video/13620579/save-c-kelleher-6-brentford-0-0-manchester-city",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-chance-pl_7425607.jpg?20261205201832",
-      "excerpt": "Kelleher denies quadruple Man City chance to keep score level.",
-      "published_label": "05 December 2026 · 20:15",
-      "published_iso": "2026-12-05T20:15:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Kelleher denies quadruple Man City chance to keep score level."
-      ]
-    },
-    {
-      "slug": "13619847",
-      "title": "200 days until Women's World Cup 2027: What shape are England in?",
-      "url": "https://www.skysports.com/football/news/13619847/england-verdict-200-days-until-the-start-of-world-cup-2027-in-brazil-how-are-the-lionesses-shaping-up",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-sarina-wiegman-england-women_7425598.jpg?20261205200852",
-      "excerpt": "England have secured their place at World Cup 2027. With 200 days until the tournament starts in Brazil, what shape is Sarina Wiegman's squad in and are they well-placed to go deep in the competition? The scenic route...",
-      "published_label": "05 December 2026 · 20:10",
-      "published_iso": "2026-12-05T20:10:00+00:00",
-      "byline": "Laura Hunter",
-      "body": [
-        "England have secured their place at World Cup 2027. With 200 days until the tournament starts in Brazil, what shape is Sarina Wiegman's squad in and are they well-placed to go deep in the competition? The scenic route...",
-        "Having to go through an elongated qualifying campaign was not ideal on the surface, but the upshot was that Wiegman had the opportunity to experiment in four games with jeopardy, against opponents that England were never likely to lose against.",
-        "Each play-off leg was must-win, and yet the pressure of a boom-or-bust outcome felt relatively low. The top-seeded Lionesses sailed through, only conceding once across 360 minutes of football. Dominance was expected and England delivered.",
-        "Performances were not always as convincing as the scoreline suggested, however. Against significantly weaker opposition in Greece and Ukraine, England only played well in patches, albeit certain individuals showed character in less familiar positions; Georgia Stanway proved her adaptability and goal threat in a higher midfield role. England 3-0 Ukraine (agg: 7-0) - Match report"
-      ]
-    },
-    {
-      "slug": "13620575",
-      "title": "Poch blames short prep time for Yoro injury after protestor delay",
-      "url": "https://www.skysports.com/football/video/13620575/poch-on-yoro",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-yoro-manchester-united_7425597.jpg?20261205200803",
-      "excerpt": "Mauricio Pochettino blames short prep time for Yoro injury after protestor delay in Manchester United's victory over Coventry.",
-      "published_label": "05 December 2026 · 20:01",
-      "published_iso": "2026-12-05T20:01:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Mauricio Pochettino blames short prep time for Yoro injury after protestor delay in Manchester United's victory over Coventry."
+        "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺 Play our NEW Premier League predictor! Everton vs Fulham, Sunday 2pm, live on Sky Sports",
+        "Kiernan Dewsbury-Hall remains a player whose importance to Everton's attacking process isn't quite reflected in his prices across the player performance markets.",
+        "So much of what Everton do in the final third goes through him in that pocket behind the striker. When assessing the percentage of a team's shots a player is directly involved in, either as the creator or the man pulling the trigger, Dewsbury-Hall ranks very highly.",
+        "He's got a lovely knack of arriving in dangerous areas, too."
       ]
     }
   ]
