@@ -1,16 +1,16 @@
 {
-  "version": 19,
-  "trained_at": "2026-11-30T23:13:56.201801Z",
-  "git_sha": "cd2f76246237",
+  "version": 20,
+  "trained_at": "2026-12-07T12:25:36.873351Z",
+  "git_sha": "2735e74c87b3",
   "total_matches": 331949,
-  "duration_seconds": 239.9,
+  "duration_seconds": 293.6,
   "previous": {
-    "version": 18,
-    "trained_at": "2026-11-30T12:41:27.947926Z",
-    "git_sha": "a90c32710eca"
+    "version": 19,
+    "trained_at": "2026-11-30T23:13:56.201801Z",
+    "git_sha": "cd2f76246237"
   },
   "baseline_comparison": {
-    "baseline_version": 18,
+    "baseline_version": 19,
     "baseline_eval_log_loss": 1.0035,
     "new_eval_log_loss": 1.0035,
     "tolerance": 0.0005,
@@ -245,6 +245,16 @@
       "holdout_days": 180,
       "split_at": "2026-04-21",
       "git_sha": "cd2f76246237"
+    },
+    {
+      "version": 20,
+      "trained_at": "2026-12-07T12:25:36.873351Z",
+      "mode": "single",
+      "eval_log_loss": 1.0035,
+      "accuracy": 0.5036,
+      "holdout_days": 180,
+      "split_at": "2026-04-21",
+      "git_sha": "2735e74c87b3"
     }
   ]
 }
