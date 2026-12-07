@@ -1,10 +1,69 @@
 {
-  "synced_at": "2026-12-07T03:30:46+00:00",
+  "synced_at": "2026-12-07T15:23:06+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13621143",
+      "title": "What actually happened at Man Utd protest? Sky journalist who was there reveals all...",
+      "url": "https://www.skysports.com/football/video/13621143/man-utd-protest-unseen-footage-of-carrington-protest-that-delayed-man-utd-kick-off",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13621139",
+      "title": "Ref Watch: Premier League crackdown on balls kicked off cones - 'I don't like it'",
+      "url": "https://www.skysports.com/football/video/13621139/ref-watch-premier-league-crackdown-on-kicking-ball-off-cones-analysed",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13621134",
+      "title": "'I'm surprised!' - Were Chelsea correctly denied two penalties vs Liverpool?",
+      "url": "https://www.skysports.com/football/video/13621134/ref-watch-were-chelsea-correctly-denied-two-penalties-during-clash-against-liverpool",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13621118",
+      "title": "Merson: I can't believe Coventry played the game at Man Utd",
+      "url": "https://www.skysports.com/football/news/13621118/man-utd-protests-paul-merson-says-he-cannot-believe-frank-lampard-and-coventry-played-at-old-trafford-after-delays",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13621106",
+      "title": "'UNBELIEVABLE!' - Hannover goalkeeper scores stoppage time equaliser vs Hertha",
+      "url": "https://www.skysports.com/football/video/13621106/unbelievable-hannover-goalkeeper-scores-stoppage-time-equaliser-vs-hertha-berlin",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
     {
       "slug": "13620919",
       "title": "Kinsky denies Gyokeres strike as Arsenal search for equaliser",
@@ -400,6 +459,143 @@
       "byline": ""
     },
     {
+      "slug": "13621218",
+      "title": "Maresca denies knowledge of Man City's draft guilty verdict in July",
+      "url": "https://www.skysports.com/football/news/13621218/man-city-charges-enzo-maresca-denies-knowledge-of-draft-guilty-verdict-in-july-after-premier-league-publish-written-reasons",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/10/2048x1152/skysports-enzo-maresca-man-city_7371895.jpg?20261009101900",
+      "excerpt": "Enzo Maresca says he was not aware of the independent commission's draft guilty verdict sent to Manchester City on July 20 - weeks after he was named as the club's new manager.",
+      "published_label": "07 December 2026 · 15:05",
+      "published_iso": "2026-12-07T15:05:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Enzo Maresca says he was not aware of the independent commission's draft guilty verdict sent to Manchester City on July 20 - weeks after he was named as the club's new manager.",
+        "On Sunday, the independent commission published its full written reasons for charging the club with serious breaches of Premier League financial rules. The charges were brought in September , and Man City denied all wrongdoing and appealed the ruling.",
+        "Among the 958-page unredacted document, it said a draft of the verdict was sent to the club on July 20 - three weeks after Maresca had been unveiled as Pep Guardiola's replacement. Premier League releases full judgement behind Man City guilty verdict",
+        "When asked if he knew about it, Maresca said in a pre-Champions League press conference on Monday: \"Me? No. But I said on day one, and I repeat today, the reason I'm here and decided to join this club is because I fully trust Khaldoon [Al Mubarak], Ferran [Soriano], Hugo [Viana], the people in charge of the club... Nothing has changed from my point of view.\""
+      ]
+    },
+    {
+      "slug": "13621243",
+      "title": "Player v Gaffer! Dylan Jones takes on Darrell Clarke!",
+      "url": "https://www.skysports.com/football/video/13621243/player-v-gaffer-dylan-jones-takes-on-darrell-clarke",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-player-v-gaffer-football_7427176.jpg?20261207151552",
+      "excerpt": "Tranmere's Dylan Jones takes on Darrell Clarke in this week's edition of Player v Gaffer.",
+      "published_label": "07 December 2026 · 15:03",
+      "published_iso": "2026-12-07T15:03:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Tranmere's Dylan Jones takes on Darrell Clarke in this week's edition of Player v Gaffer."
+      ]
+    },
+    {
+      "slug": "13621221",
+      "title": "'What was the rush?' - Poch 'sad' over lack of preparation time as Yoro injury confirmed",
+      "url": "https://www.skysports.com/football/video/13621221/pochettino-disappointed-over-lack-of-preparation-time-as-leny-yoro-injury-confirmed",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-utd-pochettino_7427121.jpg?20261207142543",
+      "excerpt": "Man Utd boss Mauricio Pochettino says he is 'so disappointed' about the injury of Leny Yoro, and believes lack of preparation was to blame.",
+      "published_label": "07 December 2026 · 14:22",
+      "published_iso": "2026-12-07T14:22:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Man Utd boss Mauricio Pochettino says he is 'so disappointed' about the injury of Leny Yoro, and believes lack of preparation was to blame."
+      ]
+    },
+    {
+      "slug": "13621219",
+      "title": "Pochettino 'disappointed with Premier League' over Yoro injury",
+      "url": "https://www.skysports.com/football/news/13621219/man-utd-boss-mauricio-pochettino-believes-premier-league-handling-of-coventry-delay-to-blame-for-leny-yoro-muscular-injury",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-leny-yoro-manchester-united_7425281.jpg?20261205164541",
+      "excerpt": "Manchester United defender Leny Yoro believes a lack of preparation time following Saturday's delayed kick-off against Coventry contributed to the muscle injury that will keep him sidelined for a number of weeks.",
+      "published_label": "07 December 2026 · 14:15",
+      "published_iso": "2026-12-07T14:15:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Manchester United defender Leny Yoro believes a lack of preparation time following Saturday's delayed kick-off against Coventry contributed to the muscle injury that will keep him sidelined for a number of weeks.",
+        "United boss Mauricio Pochettino has criticised the Premier League for its handling of the situation, questioning why his players were not given additional time to prepare following protests that disrupted the team's journey to Old Trafford.",
+        "Yoro was forced off just four minutes into Saturday's game, suffering the first muscle injury of his career.",
+        "Club sources have told Sky Sports News they believe the injury was caused by insufficient preparation time before kick-off. Transfer Centre LIVE! | Man Utd news & transfers 🔴 Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺"
+      ]
+    },
+    {
+      "slug": "13621209",
+      "title": "SCENES! Hojbjerg scores SENSATIONAL 94th-min winner as GK checks on injured team-mate",
+      "url": "https://www.skysports.com/football/video/13621209/former-spurs-and-southampton-midfielder-pierre-emile-hojbjerg-slammed-in-a-sensational-late-winner-marseilles-1-0-win-over-nice",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-marsielle-hojberg_7427104.jpg?20261207135659",
+      "excerpt": "Former Spurs and Southampton midfielder Pierre-Emile Hojbjerg slammed in a sensational late winner in Marseille's 1-0 win over Nice!",
+      "published_label": "07 December 2026 · 13:47",
+      "published_iso": "2026-12-07T13:47:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Former Spurs and Southampton midfielder Pierre-Emile Hojbjerg slammed in a sensational late winner in Marseille's 1-0 win over Nice!"
+      ]
+    },
+    {
+      "slug": "13621190",
+      "title": "Liverpool's Bezos deal: All the key questions answered",
+      "url": "https://www.skysports.com/football/news/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-liverpool-jeff-bezos_7321790.png?20260814175005",
+      "excerpt": "A consortium including the world's third richest person, Amazon founder Jeff Bezos, has been approved by regulators to buy close to 40 per cent of Liverpool from owners Fenway Sports Group [FSG] - Sky Sports News chief correspondent Kaveh S…",
+      "published_label": "07 December 2026 · 12:51",
+      "published_iso": "2026-12-07T12:51:00+00:00",
+      "byline": "Kaveh Solhekol",
+      "body": [
+        "A consortium including the world's third richest person, Amazon founder Jeff Bezos, has been approved by regulators to buy close to 40 per cent of Liverpool from owners Fenway Sports Group [FSG] - Sky Sports News chief correspondent Kaveh Solhekol dissects the latest development.",
+        "The consortium is led by former QPR chairman Amit Bhatia and also includes billionaire Facebook co-founder Eduardo Saverin, with Bhatia stating that \"receiving these approvals is an important milestone and we are delighted to be taking this next step in our partnership with Liverpool Football Club.\" Liverpool takeover Q&A: What do we know about Bezos' consortium? Transfer Centre LIVE! | Liverpool news & transfers 🔴 Got Sky? Watch Liverpool games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺 Choose the Sky Sports push notifications you want! 🔔",
+        "Bezos, Bhatia and Saverin have an option to buy a majority stake in Liverpool in the next 12 months.",
+        "We take a look at some of the key questions surrounding the takeover, including how this development may impact Liverpool's spending power going forward. What do we know about this deal?"
+      ]
+    },
+    {
+      "slug": "13621151",
+      "title": "Ref Watch: Was Mykolenko lucky to avoid a red card for his challenge on King?",
+      "url": "https://www.skysports.com/football/video/13621151/ref-watch-was-vitalii-mykolenko-lucky-to-avoid-sending-off-for-challenge-on-josh-king",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-fulham-everton_7426994.jpg?20261207115627",
+      "excerpt": "Ref Watch analyse Vitalii Mykolenko's challenge on Josh King.",
+      "published_label": "07 December 2026 · 11:50",
+      "published_iso": "2026-12-07T11:50:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Ref Watch analyse Vitalii Mykolenko's challenge on Josh King."
+      ]
+    },
+    {
+      "slug": "13621149",
+      "title": "Ref Watch verdict: Did the ball go out before Sunderland winner vs Newcastle?",
+      "url": "https://www.skysports.com/football/video/13621149/ref-watch-did-the-ball-go-out-of-play-in-build-up-to-sunderland-pen-vs-newcastle",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-ref-watch-football_7427000.jpg?20261207115937",
+      "excerpt": "The Ref Watch panel discuss whether or not the ball went out of play in the build-up to Sunderland being awarded a penalty in their 1-0 Tyne–Wear derby victory over Newcastle.",
+      "published_label": "07 December 2026 · 11:47",
+      "published_iso": "2026-12-07T11:47:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "The Ref Watch panel discuss whether or not the ball went out of play in the build-up to Sunderland being awarded a penalty in their 1-0 Tyne–Wear derby victory over Newcastle."
+      ]
+    },
+    {
+      "slug": "sa-vs-ban-3rd-odi-series-whitewash",
+      "title": "SA vs BAN 3rd ODI: Proteas Hunt 3-0 Whitewash in Newlands Series Final",
+      "url": "https://www.sportytrader.com/en-za/news/sa-vs-ban-3rd-odi-series-whitewash/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/football/2027/spurs-vs-arsenal-md14.webp",
+      "excerpt": "The Proteas are just one win away from completing a dominant ODI series against Bangladesh. After securing a clean sweep in the two-Test series and recording convincing v",
+      "published_label": "6 December 2026 · 23:00",
+      "published_iso": "2026-12-06T23:00:00+00:00",
+      "byline": "Devesh Jaganath"
+    },
+    {
       "slug": "13621001",
       "title": "10-man Real salvage point in tough draw against Athletic Club",
       "url": "https://www.skysports.com/football/video/13621001/athletic-club-1-1-real-madrid-la-liga-highlights",
@@ -429,224 +625,6 @@
         "Mohammed Kudus put Spurs ahead with an audacious scissor-kick volley eight minutes prior to the interval, and the hosts had chances to extend their advantage against Arteta's out-of-sorts side.",
         "Gabriel provided Arsenal with a lifeline when he converted Declan Rice's free-kick in the 74th minute, but Spurs could have taken all three points only for Pedro Porro's strike to hit a post and his follow-up clip the crossbar, with just 12 minutes left. Tottenham 1-1 Arsenal - Match report and highlights Latest news and rumours: Arsenal Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream Premier League games with no contract 📺",
         "The point means Arsenal failed to capitalise on a weekend where rivals Manchester City drew and Liverpool lost, as Ian Wright called on his former side to make signings in January in order to add a new spark into the team."
-      ]
-    },
-    {
-      "slug": "13620985",
-      "title": "'I don't have any problem' - Mancini quizzed on full Man City judgement",
-      "url": "https://www.skysports.com/football/video/13620985/former-man-city-manager-roberto-mancini-responds-to-independent-premier-league-commissions-full-judgement-i-dont-have-any-problem",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-mancini-city_7426600.jpg?20261206203312",
-      "excerpt": "Former Man City manager Roberto Mancini responds to the independent commission's full judgement relating to the club's breaches of financial regulations. Credit: Sky News",
-      "published_label": "06 December 2026 · 20:30",
-      "published_iso": "2026-12-06T20:30:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Former Man City manager Roberto Mancini responds to the independent commission's full judgement relating to the club's breaches of financial regulations. Credit: Sky News"
-      ]
-    },
-    {
-      "slug": "13620978",
-      "title": "'How many teams in Europe have done that!?' - Arteta defends winless run",
-      "url": "https://www.skysports.com/football/video/13620978/mikel-arteta-defends-winless-run-after-arsenals-1-1-with-tottenham",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-arsenal-football_7426590.jpg?20261206200811",
-      "excerpt": "Mikel Arteta defends Arsenal's five-match winless run in all competitions.",
-      "published_label": "06 December 2026 · 20:04",
-      "published_iso": "2026-12-06T20:04:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Mikel Arteta defends Arsenal's five-match winless run in all competitions."
-      ]
-    },
-    {
-      "slug": "13620960",
-      "title": "Redknapp: Spurs starting to behave like a big club",
-      "url": "https://www.skysports.com/football/news/13620960/spurs-1-1-arsenal-jamie-redknapp-says-tottenham-behaving-like-a-big-club-as-roberto-de-zerbi-sees-signs-of-a-top-team",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-tottenham-spurs-james-maddison_7426569.jpg?20261206194041",
-      "excerpt": "Jamie Redknapp says Tottenham are \"starting to behave like a big club\" after their 1-1 draw against Arsenal in the north London derby.",
-      "published_label": "06 December 2026 · 19:50",
-      "published_iso": "2026-12-06T19:50:00+00:00",
-      "byline": "Jamie Redknapp",
-      "body": [
-        "Jamie Redknapp says Tottenham are \"starting to behave like a big club\" after their 1-1 draw against Arsenal in the north London derby.",
-        "Spurs led for a large spell of the game after Mohammed Kudus' stunning first-half goal which was eventually cancelled out by Gabriel's header.",
-        "The draw extends Tottenham's unbeaten run to four games as they show vast improvement from the form that saw them without a win in their opening six Premier League matches. It is the first time Spurs have taken a point from the north London derby since September 2023. Tottenham 1-1 Arsenal - Match report and highlights Latest news and rumours: Tottenham | Arsenal Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream Premier League games with no contract 📺",
-        "On Super Sunday , Redknapp said: \"Without a doubt [the gap between the two clubs] is getting smaller. I think they showed it today. Last year and even in previous years, Arsenal have just been so far ahead in every aspect of the game: better players, better belief. Every time Arsenal came here, there was a feeling they were going to win the game comfortably."
-      ]
-    },
-    {
-      "slug": "13620972",
-      "title": "'They look bored!' - Why is it not clicking for Arsenal?",
-      "url": "https://www.skysports.com/football/video/13620972/gary-neville-podcast-why-is-it-not-clicking-for-arsenal-going-forward",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-arsenal-neville_7426575.jpg?20261206195337",
-      "excerpt": "Gary Neville discusses Arsenal's struggles going forward after they drew their fifth straight game in the North London Derby.",
-      "published_label": "06 December 2026 · 19:39",
-      "published_iso": "2026-12-06T19:39:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Gary Neville discusses Arsenal's struggles going forward after they drew their fifth straight game in the North London Derby."
-      ]
-    },
-    {
-      "slug": "13620963",
-      "title": "'He will be top class' - Redknapp backs 'fearless' Williams-Barnett to play more",
-      "url": "https://www.skysports.com/football/video/13620963/jamie-redknapp-backs-fearless-williams-barnett-to-play-more-for-tottenham",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-redknapp-tottenham_7426584.jpg?20261206200452",
-      "excerpt": "Jamie Redknapp backs 'fearless' Luca Williams-Barnett to play more for Tottenham.",
-      "published_label": "06 December 2026 · 19:21",
-      "published_iso": "2026-12-06T19:21:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Jamie Redknapp backs 'fearless' Luca Williams-Barnett to play more for Tottenham."
-      ]
-    },
-    {
-      "slug": "13620961",
-      "title": "'We're stuck!' - Wright believes Arsenal must 'take a chance' in January window",
-      "url": "https://www.skysports.com/football/video/13620961/ian-wright-pleads-for-new-arsenal-signings-in-january-transfer-window",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-arsenal-premier-league_7426556.jpg?20261206192821",
-      "excerpt": "Ian Wright pleads for new Arsenal signings in the January transfer window to give the Gunners a boost in pursuit of back-to-back Premier League titles.",
-      "published_label": "06 December 2026 · 19:18",
-      "published_iso": "2026-12-06T19:18:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Ian Wright pleads for new Arsenal signings in the January transfer window to give the Gunners a boost in pursuit of back-to-back Premier League titles."
-      ]
-    },
-    {
-      "slug": "13620953",
-      "title": "Gary Neville reacts to Man Utd protests",
-      "url": "https://www.skysports.com/football/video/13620953/gary-neville-reacts-to-the-manchester-united-protests-outside-carrington",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-u-pod_7426538.jpg?20261206191121",
-      "excerpt": "Gary Neville reacts to the Manchester United protests outside Carrington",
-      "published_label": "06 December 2026 · 19:04",
-      "published_iso": "2026-12-06T19:04:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Gary Neville reacts to the Manchester United protests outside Carrington"
-      ]
-    },
-    {
-      "slug": "13620946",
-      "title": "Gary Neville on Man Utd fan protest",
-      "url": "https://www.skysports.com/football/news/13620946/gary-neville-says-man-utd-fan-protest-will-go-down-in-history-and-must-have-had-an-impact-on-owners",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-u-pod_7426538.jpg?20261206191121",
-      "excerpt": "Gary Neville says the Manchester United supporters' protest \"must matter\" to the club's hierarchy and believes the scenes at Carrington will \"go down in folklore\".",
-      "published_label": "06 December 2026 · 18:45",
-      "published_iso": "2026-12-06T18:45:00+00:00",
-      "byline": "Gary Neville",
-      "body": [
-        "Gary Neville says the Manchester United supporters' protest \"must matter\" to the club's hierarchy and believes the scenes at Carrington will \"go down in folklore\".",
-        "A protest led by fan group Retro Reds 1878 saw supporters stop the team bus from leaving the Carrington training complex, causing a 95-minute delay to kick-off for their clash with Coventry City on Saturday.",
-        "The team attempted to leave on three separate occasions, with head coach Mauricio Pochettino speaking directly to protesters as part of his self-proclaimed responsibility to 'build bridges' between the club and supporters. Inside the Man Utd protests: What happened at Carrington? Transfer Centre LIVE! | Man Utd news & transfers 🔴 Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
-        "Speaking on the Gary Neville Podcast , the former United captain said the demonstration will be remembered in 100 years' time, but added the day cannot be remembered fondly despite their victory at Old Trafford."
-      ]
-    },
-    {
-      "slug": "13620944",
-      "title": "A north London derby CLASSIC! Best angles of Kudus' stunning strike!",
-      "url": "https://www.skysports.com/football/video/13620944/best-angles-of-mohammed-kudus-stunning-strike-in-north-london-derby",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-kudus-goal_7426525.jpg?20261206190126",
-      "excerpt": "Best angles of Mohammed Kudus' stunning strike in North London derby 1-1 draw against Arsenal.",
-      "published_label": "06 December 2026 · 18:43",
-      "published_iso": "2026-12-06T18:43:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Best angles of Mohammed Kudus' stunning strike in North London derby 1-1 draw against Arsenal."
-      ]
-    },
-    {
-      "slug": "13620940",
-      "title": "Gabriel cancels out Kudus wonder strike in dramatic derby draw",
-      "url": "https://www.skysports.com/football/video/13620940/spurs-1-1-arsenal-premier-league-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-spurs-arsenal_7426503.jpg?20261206184053",
-      "excerpt": "FREE TO WATCH: Highlights from Spurs’ match against Arsenal in the Premier League.",
-      "published_label": "06 December 2026 · 18:37",
-      "published_iso": "2026-12-06T18:37:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "FREE TO WATCH: Highlights from Spurs’ match against Arsenal in the Premier League."
-      ]
-    },
-    {
-      "slug": "13619707",
-      "title": "Gabriel header denies Spurs north London derby win",
-      "url": "https://www.skysports.com/football/news/13619707/spurs-1-1-arsenal-gabriels-header-cancels-out-mohammed-kudus-stunner-in-north-london-derby-draw",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-gabriel-arsenal-premier-league_7426470.jpg?20261206181357",
-      "excerpt": "Arsenal denied Tottenham a first north London derby win in four years as Gabriel cancelled out a superb overhead kick from Mohammed Kudus in a 1-1 draw at the Tottenham Hotspur Stadium.",
-      "published_label": "06 December 2026 · 18:30",
-      "published_iso": "2026-12-06T18:30:00+00:00",
-      "byline": "Nick Wright",
-      "body": [
-        "Arsenal denied Tottenham a first north London derby win in four years as Gabriel cancelled out a superb overhead kick from Mohammed Kudus in a 1-1 draw at the Tottenham Hotspur Stadium.",
-        "Kudus broke the deadlock in sensational style during a cagey first half as he acrobatically dispatched Andrew Robertson's left-wing cross from 10 yards out for his first goal of the season.",
-        "Arsenal struggled to create clear chances for long periods of the game but found the leveller from a set-piece when Declan Rice's free-kick was headed beyond Antonin Kinsky by Gabriel.",
-        "Arsenal pushed for a winner in the closing stages but it was Spurs who went closest when Pedro Porro first struck the post then the crossbar in quick succession with shots from outside the box. As it happened | Teams | Stats | Watch FREE PL highlights Latest news and rumours: Tottenham | Arsenal Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream Premier League games with no contract 📺"
-      ]
-    },
-    {
-      "slug": "13620922",
-      "title": "'He plays a one-two off the post!' - Porro strikes the woodwork TWICE!",
-      "url": "https://www.skysports.com/football/video/13620922/post-p-porro-78-tottenham-hotspur-1-1-arsenal",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-spurs-chance_7426478.jpg?20261206181715",
-      "excerpt": "Porro strikes the woodwork twice against Arsenal in back-to-back shots.",
-      "published_label": "06 December 2026 · 18:09",
-      "published_iso": "2026-12-06T18:09:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Porro strikes the woodwork twice against Arsenal in back-to-back shots."
-      ]
-    },
-    {
-      "slug": "13620920",
-      "title": "Gabriel heads home Rice free-kick to equalise!",
-      "url": "https://www.skysports.com/football/video/13620920/goal-gabriel-74-tottenham-hotspur-1-1-arsenal",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/goal-gabriel-arsnela_7426465.jpg?20261206181054",
-      "excerpt": "Spurs vs Arsenal: Gabriel heads home Rice free-kick to equalise!",
-      "published_label": "06 December 2026 · 18:06",
-      "published_iso": "2026-12-06T18:06:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Spurs vs Arsenal: Gabriel heads home Rice free-kick to equalise!"
-      ]
-    },
-    {
-      "slug": "13620212",
-      "title": "Home nations and ROI discover Euro 2028 qualifying opponents",
-      "url": "https://www.skysports.com/football/news/13620212/euro-2028-qualifying-draw-england-scotland-wales-northern-ireland-and-republic-of-ireland-discover-opponents",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/23/10/2048x1152/skysports-euro-2028-uk_6315624.png?20231009162109",
-      "excerpt": "England, Scotland, Wales, Northern Ireland and the Republic of Ireland have been drawn in their Euro 2028 qualifying groups.",
-      "published_label": "06 December 2026 · 18:05",
-      "published_iso": "2026-12-06T18:05:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "England, Scotland, Wales, Northern Ireland and the Republic of Ireland have been drawn in their Euro 2028 qualifying groups.",
-        "The draw was made in Belfast on Sunday, although Northern Ireland are not official co-hosts for the tournament. The remainder of the home nations and the Republic of Ireland are, but do not automatically qualify.",
-        "They will aim to finish as one of the 12 group winners or eight best runners-up. If any of them fail though, two host country places are being held in reserve. Euro 2028 dates, venues, host cities, format and schedule for UK and Republic of Ireland tournament",
-        "Euro 2024 finalists England could go into two possible groups, dependent on their result in the Nations League quarter-final against Norway in March."
       ]
     }
   ]
