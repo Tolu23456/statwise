@@ -1,104 +1,10 @@
 {
-  "synced_at": "2026-12-06T21:53:25+00:00",
+  "synced_at": "2026-12-07T03:30:46+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
-    {
-      "slug": "13620961",
-      "title": "'We're stuck!' - Wright believes Arsenal must 'take a chance' in January window",
-      "url": "https://www.skysports.com/football/video/13620961/ian-wright-pleads-for-new-arsenal-signings-in-january-transfer-window",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13620953",
-      "title": "Gary Neville reacts to Man Utd protests",
-      "url": "https://www.skysports.com/football/video/13620953/gary-neville-reacts-to-the-manchester-united-protests-outside-carrington",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13620944",
-      "title": "A north London derby CLASSIC! Best angles of Kudus' stunning strike!",
-      "url": "https://www.skysports.com/football/video/13620944/best-angles-of-mohammed-kudus-stunning-strike-in-north-london-derby",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13620940",
-      "title": "Gabriel cancels out Kudus wonder strike in dramatic derby draw",
-      "url": "https://www.skysports.com/football/video/13620940/spurs-1-1-arsenal-premier-league-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13619707",
-      "title": "Gabriel header denies Spurs north London derby win",
-      "url": "https://www.skysports.com/football/news/13619707/spurs-1-1-arsenal-gabriels-header-cancels-out-mohammed-kudus-stunner-in-north-london-derby-draw",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13620212",
-      "title": "Home nations and ROI discover Euro 2028 qualifying opponents",
-      "url": "https://www.skysports.com/football/news/13620212/euro-2028-qualifying-draw-england-scotland-wales-northern-ireland-and-republic-of-ireland-discover-opponents",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13620922",
-      "title": "'He plays a one-two off the post!' - Porro strikes the woodwork TWICE!",
-      "url": "https://www.skysports.com/football/video/13620922/post-p-porro-78-tottenham-hotspur-1-1-arsenal",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13620920",
-      "title": "Gabriel heads home Rice free-kick to equalise!",
-      "url": "https://www.skysports.com/football/video/13620920/goal-gabriel-74-tottenham-hotspur-1-1-arsenal",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
     {
       "slug": "13620919",
       "title": "Kinsky denies Gyokeres strike as Arsenal search for equaliser",
@@ -603,6 +509,36 @@
       ]
     },
     {
+      "slug": "13620961",
+      "title": "'We're stuck!' - Wright believes Arsenal must 'take a chance' in January window",
+      "url": "https://www.skysports.com/football/video/13620961/ian-wright-pleads-for-new-arsenal-signings-in-january-transfer-window",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-arsenal-premier-league_7426556.jpg?20261206192821",
+      "excerpt": "Ian Wright pleads for new Arsenal signings in the January transfer window to give the Gunners a boost in pursuit of back-to-back Premier League titles.",
+      "published_label": "06 December 2026 · 19:18",
+      "published_iso": "2026-12-06T19:18:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Ian Wright pleads for new Arsenal signings in the January transfer window to give the Gunners a boost in pursuit of back-to-back Premier League titles."
+      ]
+    },
+    {
+      "slug": "13620953",
+      "title": "Gary Neville reacts to Man Utd protests",
+      "url": "https://www.skysports.com/football/video/13620953/gary-neville-reacts-to-the-manchester-united-protests-outside-carrington",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-u-pod_7426538.jpg?20261206191121",
+      "excerpt": "Gary Neville reacts to the Manchester United protests outside Carrington",
+      "published_label": "06 December 2026 · 19:04",
+      "published_iso": "2026-12-06T19:04:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Gary Neville reacts to the Manchester United protests outside Carrington"
+      ]
+    },
+    {
       "slug": "13620946",
       "title": "Gary Neville on Man Utd fan protest",
       "url": "https://www.skysports.com/football/news/13620946/gary-neville-says-man-utd-fan-protest-will-go-down-in-history-and-must-have-had-an-impact-on-owners",
@@ -617,6 +553,100 @@
         "A protest led by fan group Retro Reds 1878 saw supporters stop the team bus from leaving the Carrington training complex, causing a 95-minute delay to kick-off for their clash with Coventry City on Saturday.",
         "The team attempted to leave on three separate occasions, with head coach Mauricio Pochettino speaking directly to protesters as part of his self-proclaimed responsibility to 'build bridges' between the club and supporters. Inside the Man Utd protests: What happened at Carrington? Transfer Centre LIVE! | Man Utd news & transfers 🔴 Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
         "Speaking on the Gary Neville Podcast , the former United captain said the demonstration will be remembered in 100 years' time, but added the day cannot be remembered fondly despite their victory at Old Trafford."
+      ]
+    },
+    {
+      "slug": "13620944",
+      "title": "A north London derby CLASSIC! Best angles of Kudus' stunning strike!",
+      "url": "https://www.skysports.com/football/video/13620944/best-angles-of-mohammed-kudus-stunning-strike-in-north-london-derby",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-kudus-goal_7426525.jpg?20261206190126",
+      "excerpt": "Best angles of Mohammed Kudus' stunning strike in North London derby 1-1 draw against Arsenal.",
+      "published_label": "06 December 2026 · 18:43",
+      "published_iso": "2026-12-06T18:43:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Best angles of Mohammed Kudus' stunning strike in North London derby 1-1 draw against Arsenal."
+      ]
+    },
+    {
+      "slug": "13620940",
+      "title": "Gabriel cancels out Kudus wonder strike in dramatic derby draw",
+      "url": "https://www.skysports.com/football/video/13620940/spurs-1-1-arsenal-premier-league-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-spurs-arsenal_7426503.jpg?20261206184053",
+      "excerpt": "FREE TO WATCH: Highlights from Spurs’ match against Arsenal in the Premier League.",
+      "published_label": "06 December 2026 · 18:37",
+      "published_iso": "2026-12-06T18:37:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "FREE TO WATCH: Highlights from Spurs’ match against Arsenal in the Premier League."
+      ]
+    },
+    {
+      "slug": "13619707",
+      "title": "Gabriel header denies Spurs north London derby win",
+      "url": "https://www.skysports.com/football/news/13619707/spurs-1-1-arsenal-gabriels-header-cancels-out-mohammed-kudus-stunner-in-north-london-derby-draw",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-gabriel-arsenal-premier-league_7426470.jpg?20261206181357",
+      "excerpt": "Arsenal denied Tottenham a first north London derby win in four years as Gabriel cancelled out a superb overhead kick from Mohammed Kudus in a 1-1 draw at the Tottenham Hotspur Stadium.",
+      "published_label": "06 December 2026 · 18:30",
+      "published_iso": "2026-12-06T18:30:00+00:00",
+      "byline": "Nick Wright",
+      "body": [
+        "Arsenal denied Tottenham a first north London derby win in four years as Gabriel cancelled out a superb overhead kick from Mohammed Kudus in a 1-1 draw at the Tottenham Hotspur Stadium.",
+        "Kudus broke the deadlock in sensational style during a cagey first half as he acrobatically dispatched Andrew Robertson's left-wing cross from 10 yards out for his first goal of the season.",
+        "Arsenal struggled to create clear chances for long periods of the game but found the leveller from a set-piece when Declan Rice's free-kick was headed beyond Antonin Kinsky by Gabriel.",
+        "Arsenal pushed for a winner in the closing stages but it was Spurs who went closest when Pedro Porro first struck the post then the crossbar in quick succession with shots from outside the box. As it happened | Teams | Stats | Watch FREE PL highlights Latest news and rumours: Tottenham | Arsenal Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream Premier League games with no contract 📺"
+      ]
+    },
+    {
+      "slug": "13620922",
+      "title": "'He plays a one-two off the post!' - Porro strikes the woodwork TWICE!",
+      "url": "https://www.skysports.com/football/video/13620922/post-p-porro-78-tottenham-hotspur-1-1-arsenal",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-spurs-chance_7426478.jpg?20261206181715",
+      "excerpt": "Porro strikes the woodwork twice against Arsenal in back-to-back shots.",
+      "published_label": "06 December 2026 · 18:09",
+      "published_iso": "2026-12-06T18:09:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Porro strikes the woodwork twice against Arsenal in back-to-back shots."
+      ]
+    },
+    {
+      "slug": "13620920",
+      "title": "Gabriel heads home Rice free-kick to equalise!",
+      "url": "https://www.skysports.com/football/video/13620920/goal-gabriel-74-tottenham-hotspur-1-1-arsenal",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/goal-gabriel-arsnela_7426465.jpg?20261206181054",
+      "excerpt": "Spurs vs Arsenal: Gabriel heads home Rice free-kick to equalise!",
+      "published_label": "06 December 2026 · 18:06",
+      "published_iso": "2026-12-06T18:06:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Spurs vs Arsenal: Gabriel heads home Rice free-kick to equalise!"
+      ]
+    },
+    {
+      "slug": "13620212",
+      "title": "Home nations and ROI discover Euro 2028 qualifying opponents",
+      "url": "https://www.skysports.com/football/news/13620212/euro-2028-qualifying-draw-england-scotland-wales-northern-ireland-and-republic-of-ireland-discover-opponents",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/23/10/2048x1152/skysports-euro-2028-uk_6315624.png?20231009162109",
+      "excerpt": "England, Scotland, Wales, Northern Ireland and the Republic of Ireland have been drawn in their Euro 2028 qualifying groups.",
+      "published_label": "06 December 2026 · 18:05",
+      "published_iso": "2026-12-06T18:05:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "England, Scotland, Wales, Northern Ireland and the Republic of Ireland have been drawn in their Euro 2028 qualifying groups.",
+        "The draw was made in Belfast on Sunday, although Northern Ireland are not official co-hosts for the tournament. The remainder of the home nations and the Republic of Ireland are, but do not automatically qualify.",
+        "They will aim to finish as one of the 12 group winners or eight best runners-up. If any of them fail though, two host country places are being held in reserve. Euro 2028 dates, venues, host cities, format and schedule for UK and Republic of Ireland tournament",
+        "Euro 2024 finalists England could go into two possible groups, dependent on their result in the Nations League quarter-final against Norway in March."
       ]
     }
   ]
