@@ -1,10 +1,21 @@
 {
-  "synced_at": "2026-12-09T04:47:56+00:00",
+  "synced_at": "2026-12-09T21:00:27+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13621154",
+      "title": "CL talking points: Lewis-Skelly must play for Arsenal, can Barcola make amends?",
+      "url": "https://www.skysports.com/football/news/13621154/champions-league-talking-points-arsenal-must-turn-to-myles-lewis-skelly-and-can-liverpools-bradley-barcola-make-amends-for-his-chelsea-red",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
     {
       "slug": "13621576",
       "title": "Moylan scores again as Cardiff hold West Brom",
@@ -487,147 +498,127 @@
       "kind": "video"
     },
     {
-      "slug": "13618908",
-      "title": "Ireland win but Wales and Scotland beaten in World Cup qualifying play-offs",
-      "url": "https://www.skysports.com/football/news/13618908/womens-world-cup-qualifying-play-offs-wales-and-scotland-beaten-but-republic-of-ireland-win-in-poland",
+      "slug": "13622086",
+      "title": "BONKERS FIRST HALF at the Emirates: Michael Dawson reacts!",
+      "url": "https://www.skysports.com/football/video/13622086/bonkers-first-half-at-the-emirates-michael-dawson-reacts",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-norway-womens-world-cup_7421994.jpg?20261201234119",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-champions-league_7429193.jpg?20261209205734",
+      "excerpt": "Michael Dawson reacts to a BONKERS first half at the Emirates!",
+      "published_label": "09 December 2026 · 20:54",
+      "published_iso": "2026-12-09T20:54:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Michael Dawson reacts to a BONKERS first half at the Emirates!"
+      ]
+    },
+    {
+      "slug": "13622084",
+      "title": "'That is exquisite!' - Draper scores INCREDIBLE volley for Lincoln",
+      "url": "https://www.skysports.com/football/video/13622084/lincoln-vs-stoke-freddie-draper-scores-an-incredible-volley-to-double-lincolns-lead-over-stoke",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-efl_7429185.jpg?20261209204324",
+      "excerpt": "Freddie Draper scores a wonderful volley for Lincoln City in their Championship clash with Stoke City.",
+      "published_label": "09 December 2026 · 20:36",
+      "published_iso": "2026-12-09T20:36:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Freddie Draper scores a wonderful volley for Lincoln City in their Championship clash with Stoke City."
+      ]
+    },
+    {
+      "slug": "13622020",
+      "title": "Explained: Man Utd's share price spike - and could Glazers sell to Saudis?",
+      "url": "https://www.skysports.com/football/video/13622020/manchester-united-what-impact-has-saudi-arabia-interest-had",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-manchester-united_7429052.jpg?20261209180750",
+      "excerpt": "Sky Sports chief correspondent Kaveh Solhekol discusses the impact that Saudi Arabia interest has had on Manchester United.",
+      "published_label": "09 December 2026 · 17:40",
+      "published_iso": "2026-12-09T17:40:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Sky Sports chief correspondent Kaveh Solhekol discusses the impact that Saudi Arabia interest has had on Manchester United."
+      ]
+    },
+    {
+      "slug": "13622008",
+      "title": "Norwich head coach Clement diagnosed with pancreatic cancer",
+      "url": "https://www.skysports.com/football/news/13622008/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/768x432/skysports-philippe-clement_7426874.jpg?20261207095629",
+      "excerpt": "Norwich City head coach Philippe Clement has been diagnosed with pancreatic cancer.",
+      "published_label": "09 December 2026 · 17:10",
+      "published_iso": "2026-12-09T17:10:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Norwich City head coach Philippe Clement has been diagnosed with pancreatic cancer.",
+        "The 52-year-old, who was absent for Norwich's last two matches and had travelled back to Belgium, is set for an extended period of medical leave, say the Championship club.",
+        "In a message posted on social media, Clement said he will have chemotherapy followed by surgery in the coming months.",
+        "\"It has been an incredibly challenging and emotional few days, but we finally have clarity on what lies ahead,\" said the former Rangers boss."
+      ]
+    },
+    {
+      "slug": "13621941",
+      "title": "Former Liverpool director makes Glazer Man Utd sale prediction as share prices increase",
+      "url": "https://www.skysports.com/football/news/13621941/former-liverpool-chief-christian-purslow-believes-the-glazer-family-want-to-sell-man-utd-in-2027",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/25/06/2048x1152/skysports-omar-berrada-avram-glazer_6944165.jpg?20250617102937",
+      "excerpt": "Former Liverpool managing director Christian Purslow believes the Glazer family will want to sell Manchester United in 2027 after takeover speculation from Saudi Arabia caused the club's share price to increase.",
+      "published_label": "09 December 2026 · 16:50",
+      "published_iso": "2026-12-09T16:50:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Former Liverpool managing director Christian Purslow believes the Glazer family will want to sell Manchester United in 2027 after takeover speculation from Saudi Arabia caused the club's share price to increase.",
+        "The relationship between the owners and fanbase reached a fresh boiling point on Sunday when supporters caused a 95-minute delay to kick-off against Coventry by blocking the team bus at Carrington .",
+        "United fans made their feelings about the Glazer family and Sir Jim Ratcliffe clear and demanded the club be sold, while also calling for chief executive Omar Berrada to leave his role and for new stadium plans to be shelved. Inside the Man Utd protests: What happened at Carrington? Transfer Centre LIVE! | Man Utd news & transfers 🔴 Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
+        "In the aftermath of those protests, reports have emerged regarding a potential takeover bid from Saudi Arabia, with the club valued at up to £7.7bn."
+      ]
+    },
+    {
+      "slug": "13621865",
+      "title": "Who O'Hara would sign for Man Utd in January",
+      "url": "https://www.skysports.com/football/video/13621865/who-jamie-o-hara-would-sign-for-manchester-united-in-january",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-premier-league_7428661.jpg?20261209113759",
+      "excerpt": "Jamie O'Hara gives his top four signings he would make for Manchester United in the January transfer window.",
+      "published_label": "09 December 2026 · 11:36",
+      "published_iso": "2026-12-09T11:36:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Jamie O'Hara gives his top four signings he would make for Manchester United in the January transfer window."
+      ]
+    },
+    {
+      "slug": "13616419",
+      "title": "How Bellingham has improved under Mourinho",
+      "url": "https://www.skysports.com/football/news/13616419/jude-bellingham-under-jose-mourinho-real-madrid-star-has-improved-under-the-legendary-portuguese-coach-but-why",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-jude-bellingham-real-madrid_7427877.jpg?20261208131946",
+      "excerpt": "Jude Bellingham has already won the Champions League with Real Madrid and established himself as one of the outstanding players in world football. But some believe that he is improving. Bellingham's own explanation? \"Mourinho. Full stop.\"",
+      "published_label": "08 December 2026 · 19:00",
+      "published_iso": "2026-12-08T19:00:00+00:00",
+      "byline": "Adam Bate",
+      "body": [
+        "Jude Bellingham has already won the Champions League with Real Madrid and established himself as one of the outstanding players in world football. But some believe that he is improving. Bellingham's own explanation? \"Mourinho. Full stop.\"",
+        "Jose Mourinho returned to Real Madrid in the summer and made Bellingham central to his plans - but in a new role. \"Now I am a bit more free, with the freedom to move further up, and drop deep if we need it. I am enjoying it a lot. That is why I am playing well.\"",
+        "Emphatic, then. But surprising to some given that Mourinho has a reputation for being a disciplined coach, compact rather than expansive in his approach. His thinking on Bellingham appears to stem from his experience coaching against him last season.",
+        "It was Benfica's night but that astonishing 4-2 win over Real Madrid in January has shaped the future of their opponents more than their own. At the time, it was all about Benfica goalkeeper Anatoliy Trubin scoring to keep his team in the Champions League ."
+      ]
+    },
+    {
+      "slug": "13566290",
+      "title": "Live Champions League table - latest standings",
+      "url": "https://www.skysports.com/football/news/13566290/live-champions-league-table-2026-27-season-standings",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/25/06/768x432/skysports-champions-league_6939847.jpg?20250612085212",
       "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13621591",
-      "title": "Alarming stats highlight Man Utd's need for defensive signings in January",
-      "url": "https://www.skysports.com/football/news/13621591/man-utd-1-1-rb-leipzig-alarming-defensive-stats-highlight-mauricio-pochettinos-need-for-signings-in-january-transfer-window",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-ayden-heaven-man-utd_7428296.jpg?20261208221413",
-      "excerpt": "Manchester United's urgent need for defensive reinforcements in the January transfer window was laid bare in the 1-1 Champions League draw with RB Leipzig.",
-      "published_label": "08 December 2026 · 23:51",
-      "published_iso": "2026-12-08T23:51:00+00:00",
+      "published_label": "23 July 2026 · 13:00",
+      "published_iso": "2026-07-23T13:00:00+00:00",
       "byline": "Sky Sports",
-      "body": [
-        "Manchester United's urgent need for defensive reinforcements in the January transfer window was laid bare in the 1-1 Champions League draw with RB Leipzig.",
-        "Mauricio Pochettino's side faced 28 shots at Old Trafford, their joint-most in a Champions League match since those records began in 2003/04, and most at home in that timeframe.",
-        "Leipzig had 46 touches in United's box, the most of any side in the competition since 2014 when David Moyes was manager for a quarter-final tie against Bayern Munich. Report: Man Utd 1-1 RB Leipzig | As it happened | Teams | Match stats Champions League fixtures and results | Table | Latest: Man Utd",
-        "Remarkably, Leipzig, who hit the frame of the goal twice, only managed to score one goal. That goal from Ridle Baku, which cancelled out Mason Mount's opener, extended United's run of games without a clean sheet to 17."
-      ]
-    },
-    {
-      "slug": "13621755",
-      "title": "Mourinho jokes Silva 'can give me his medal' if Man City are stripped of 2018 PL title",
-      "url": "https://www.skysports.com/football/video/13621755/jose-mourinho-jokes-bernardo-silva-can-give-me-his-medal-if-man-city-are-stripped-of-2018-pl-title",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-jose_7428391.jpg?20261208232146",
-      "excerpt": "Former Manchester United boss Jose Mourinho said Bernardo Silva can give him 'his medal in the dressing room', if Manchester City are stripped of their 2018 Premier League title.",
-      "published_label": "08 December 2026 · 23:16",
-      "published_iso": "2026-12-08T23:16:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Former Manchester United boss Jose Mourinho said Bernardo Silva can give him 'his medal in the dressing room', if Manchester City are stripped of their 2018 Premier League title."
-      ]
-    },
-    {
-      "slug": "13621743",
-      "title": "Man Utd held by Leipzig - What did we learn from Poch's side?",
-      "url": "https://www.skysports.com/football/video/13621743/man-utd-held-to-a-draw-by-rb-leipzig-what-did-we-learn-from-mauricio-pochettinos-side",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-man-utd_7428360.jpg?20261208225449",
-      "excerpt": "Sky Sports' Danyal Khan reports from Old Trafford on the Man Utd vs RB Leipzig match.",
-      "published_label": "08 December 2026 · 22:48",
-      "published_iso": "2026-12-08T22:48:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Sky Sports' Danyal Khan reports from Old Trafford on the Man Utd vs RB Leipzig match."
-      ]
-    },
-    {
-      "slug": "13621472",
-      "title": "Man Utd battle to valiant draw with RB Leipzig despite conceding 28 shots",
-      "url": "https://www.skysports.com/football/news/13621472/man-utd-1-1-rb-leipzig-mason-mount-scores-in-battling-champions-league-draw-as-mauricio-pochettinos-side-show-fight-in-wake-of-protests",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-utd-bruno-fernandes_7428207.jpg?20261208204557",
-      "excerpt": "Manchester United battled to a valiant 1-1 draw with RB Leipzig in the Champions League despite spending the majority of the game under immense pressure and conceding a total of 28 shots.",
-      "published_label": "08 December 2026 · 22:00",
-      "published_iso": "2026-12-08T22:00:00+00:00",
-      "byline": "Laura Hunter",
-      "body": [
-        "Manchester United battled to a valiant 1-1 draw with RB Leipzig in the Champions League despite spending the majority of the game under immense pressure and conceding a total of 28 shots.",
-        "In stark contrast to the wild build-up to Saturday's game at Old Trafford, Tuesday's preparations went off without a hitch. United arrived at the ground early despite Mauricio Pochettino suggesting otherwise in his pre-match press conference and his side played much more like a collective with fighting spirit.",
-        "Pochettino himself is coming out of this crisis with plenty of credit. His composure and calm leadership has clearly installed confidence in a squad whose morale was previously on the floor. However temporary, a league win over Coventry City and a battling draw with Leipzig offer reprieve from the chaos that preceded those two results.",
-        "Fan protests against the ownership may well resurface at some point, but for now, United's players, many scorned by heavy criticism themselves this season, appear motivated to change their fortunes on the pitch. As it happened | Teams | Match stats Champions League fixtures and results | Table | Latest: Man Utd"
-      ]
-    },
-    {
-      "slug": "13621569",
-      "title": "Leaders Wolves edge win at QPR",
-      "url": "https://www.skysports.com/football/news/13621569/qpr-0-1-wolves-ladislav-krejci-seals-narrow-late-win",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-krejci-wolves_7428254.jpg?20261208213801",
-      "excerpt": "Ladislav Krejci's late goal gave Championship leaders Wolves a 1-0 victory at QPR.",
-      "published_label": "08 December 2026 · 21:30",
-      "published_iso": "2026-12-08T21:30:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Ladislav Krejci's late goal gave Championship leaders Wolves a 1-0 victory at QPR.",
-        "Cesar Peixoto's side are now unbeaten in 11 matches - a run that has included eight wins - but they were second best for large spells of the game at Loftus Road.",
-        "The hosts, though, failed to take their chances - and were punished when Krejci sneaked between R's defenders Liam Morrison and Boy Kemper at the far post to head home Kieran Trippier's 81st-minute corner.",
-        "Injury-hit Rangers produced a spirited performance, having been dealt a triple blow on the eve of the game."
-      ]
-    },
-    {
-      "slug": "13621579",
-      "title": "Watford hit back to hold Birmingham in six-goal thriller",
-      "url": "https://www.skysports.com/football/news/13621579/birmingham-3-3-watford-hornets-hit-back-to-earn-point-in-six-goal-thriller",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-watford-fc_7428268.jpg?20261208215422",
-      "excerpt": "Birmingham were left counting the cost of missing a stack of gilt-edged chances after drawing 3-3 against Watford in the Championship at St. Andrew's.",
-      "published_label": "08 December 2026 · 21:30",
-      "published_iso": "2026-12-08T21:30:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Birmingham were left counting the cost of missing a stack of gilt-edged chances after drawing 3-3 against Watford in the Championship at St. Andrew's.",
-        "They were 2-0 up at half-time and cruising before the visitors pegged them back and then forced a second equaliser through substitute Luca Kjerrumgaard with 11 minutes to go after Liam Millar had made it 3-2.",
-        "The Blues, seeking to snap a poor run of three defeats in four matches, got a dream start after just five minutes when the recalled Max Bird intercepted a short pass in midfield and strode forward.",
-        "He weighted the perfect ball behind the last line of defence for August Priske to run onto and finish with aplomb, planting a whipped sidefooter past Federico Ravaglia and inside the right-hand post from the edge of the area. Watch FREE Championship highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺"
-      ]
-    },
-    {
-      "slug": "13621580",
-      "title": "Lankshear nets free-kick as Boro win at struggling West Ham",
-      "url": "https://www.skysports.com/football/news/13621580/west-ham-0-2-middlesbrough-will-lankshear-nets-free-kick-in-boro-win",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-will-lankshear-middlesbrough_7428214.jpg?20261208205509",
-      "excerpt": "Will Lankshear's delightful free-kick helped to lift Middlesbrough into second place in the Championship table with a 2-0 victory over West Ham which deepened the growing dissatisfaction at the London Stadium.",
-      "published_label": "08 December 2026 · 21:30",
-      "published_iso": "2026-12-08T21:30:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Will Lankshear's delightful free-kick helped to lift Middlesbrough into second place in the Championship table with a 2-0 victory over West Ham which deepened the growing dissatisfaction at the London Stadium.",
-        "Manager Scott Parker was greeted by the home faithful as a former West Ham favourite in his playing days, yet just one win and six points from his first seven games in charge is already giving way to anger in the East End.",
-        "By the final whistle, there were barely enough West Ham fans left to raise a chorus of boos.",
-        "By contrast, Middlesbrough maintained their impressive record of not having gone more than two Championship games this season without a victory. Watch FREE Championship highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺"
-      ]
-    },
-    {
-      "slug": "13621684",
-      "title": "Jose's medal joke with Bernardo Silva over 2018 Premier League title",
-      "url": "https://www.skysports.com/football/news/13621684/man-city-verdicts-jose-mourinho-jokes-bernardo-silva-can-give-me-his-medal-if-club-stripped-of-2018-premier-league-title",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-jose-mourinho-real-madrid_7428367.jpg?20261208225644",
-      "excerpt": "Jose Mourinho has told Bernardo Silva that \"he can give me his medal in the dressing room\" if Manchester City are stripped of their 2018 Premier League title.",
-      "published_label": "08 December 2026 · 21:10",
-      "published_iso": "2026-12-08T21:10:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Jose Mourinho has told Bernardo Silva that \"he can give me his medal in the dressing room\" if Manchester City are stripped of their 2018 Premier League title.",
-        "An independent commission, comprised following a Premier League investigation into the club, found City guilty of more than 100 charges in September and ruled the club arranged \"sham\" contracts with a number of their commercial partners.",
-        "This operated as part of a \"disguised funding scheme\" to artificially inflate the club's revenues by £830m across a nine-year period from 2009 to 2018. Premier League releases full judgment behind Man City guilty verdict The emails that first revealed how Man City planned to falsify their accounts",
-        "The verdict was released on September 29, but significant details were redacted from the findings. However, the commission and an independent appeal board confirmed the full judgment on Sunday - bar small sections redacted for legal reasons - should be published in a 958-page document, which can be viewed here ."
-      ]
+      "body": []
     }
   ]
 }
