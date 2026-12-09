@@ -1,10 +1,55 @@
 {
-  "synced_at": "2026-12-08T18:28:09+00:00",
+  "synced_at": "2026-12-09T04:47:56+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13621576",
+      "title": "Moylan scores again as Cardiff hold West Brom",
+      "url": "https://www.skysports.com/football/news/13621576/west-brom-1-1-cardiff-jack-moylan-scores-again-as-bluebirds-hold-baggies",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13621751",
+      "title": "'We were so good' - Poch talks approach against RB Leipzig",
+      "url": "https://www.skysports.com/football/video/13621751/man-utds-head-coach-mauricio-pochettino-talks-approach-against-rb-leipzig-we-were-so-good",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13621568",
+      "title": "Sheff Utd late show denies Millwall",
+      "url": "https://www.skysports.com/football/news/13621568/millwall-2-2-sheffield-united-ollie-arblaster-and-japhet-tanganga-net-as-blades-battle-back-for-a-point",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13621468",
+      "title": "Late PSG leveller denies Villa memorable win",
+      "url": "https://www.skysports.com/football/news/13621468/aston-villa-1-1-psg-willian-pacho-denies-villa-win-late-on-as-champions-league-holders-rescue-a-point-at-villa-park",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/768x432/skysports-psg-villa_7428282.jpg?20261208220438",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
     {
       "slug": "13621553",
       "title": "December 8th - Open door eight of the Sky Sports Advent Calendar",
@@ -453,175 +498,135 @@
       "byline": ""
     },
     {
-      "slug": "13618823",
-      "title": "Papers: Garnacho offered Aston Villa exit by LaLiga club",
-      "url": "https://www.skysports.com/football/transfer-paper-talk/13618823/aston-villa-transfer-news-alejandro-garnacho-offered-way-out-of-villa-park-by-spanish-side-getafe-paper-talk",
+      "slug": "13621591",
+      "title": "Alarming stats highlight Man Utd's need for defensive signings in January",
+      "url": "https://www.skysports.com/football/news/13621591/man-utd-1-1-rb-leipzig-alarming-defensive-stats-highlight-mauricio-pochettinos-need-for-signings-in-january-transfer-window",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13612756",
-      "title": "Reading 1-2 Doncaster",
-      "url": "https://www.skysports.com/football/news/13612756/reading-vs-doncaster",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13612741",
-      "title": "Barnsley 2-2 Wycombe",
-      "url": "https://www.skysports.com/football/news/13612741/barnsley-vs-wycombe",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13612802",
-      "title": "Northampton 0-1 Fleetwood",
-      "url": "https://www.skysports.com/football/news/13612802/northampton-vs-fleetwood",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13621618",
-      "title": "Explained: How will Man City approach the appeal?",
-      "url": "https://www.skysports.com/football/video/13621618/how-will-manchester-city-approach-the-appeal-kaveh-solhekol-disects-all",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-man-city_7428101.jpg?20261208172141",
-      "excerpt": "Sky Sports chief correspondent Kaveh Solhekol explains how Manchester City hope to approach their appeal in the coming days.",
-      "published_label": "08 December 2026 · 17:18",
-      "published_iso": "2026-12-08T17:18:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-ayden-heaven-man-utd_7428296.jpg?20261208221413",
+      "excerpt": "Manchester United's urgent need for defensive reinforcements in the January transfer window was laid bare in the 1-1 Champions League draw with RB Leipzig.",
+      "published_label": "08 December 2026 · 23:51",
+      "published_iso": "2026-12-08T23:51:00+00:00",
       "byline": "Sky Sports",
-      "kind": "video",
       "body": [
-        "Sky Sports chief correspondent Kaveh Solhekol explains how Manchester City hope to approach their appeal in the coming days."
+        "Manchester United's urgent need for defensive reinforcements in the January transfer window was laid bare in the 1-1 Champions League draw with RB Leipzig.",
+        "Mauricio Pochettino's side faced 28 shots at Old Trafford, their joint-most in a Champions League match since those records began in 2003/04, and most at home in that timeframe.",
+        "Leipzig had 46 touches in United's box, the most of any side in the competition since 2014 when David Moyes was manager for a quarter-final tie against Bayern Munich. Report: Man Utd 1-1 RB Leipzig | As it happened | Teams | Match stats Champions League fixtures and results | Table | Latest: Man Utd",
+        "Remarkably, Leipzig, who hit the frame of the goal twice, only managed to score one goal. That goal from Ridle Baku, which cancelled out Mason Mount's opener, extended United's run of games without a clean sheet to 17."
       ]
     },
     {
-      "slug": "13621616",
-      "title": "How Man City plan to appeal verdicts",
-      "url": "https://www.skysports.com/football/news/13621616/man-city-findings-premier-league-club-set-to-argue-they-should-be-cleared-of-all-financial-charges",
+      "slug": "13621755",
+      "title": "Mourinho jokes Silva 'can give me his medal' if Man City are stripped of 2018 PL title",
+      "url": "https://www.skysports.com/football/video/13621755/jose-mourinho-jokes-bernardo-silva-can-give-me-his-medal-if-man-city-are-stripped-of-2018-pl-title",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-machester-city-man-city_7428113.png?20261208173354",
-      "excerpt": "Manchester City's appeal will be heard before Christmas and during the hearing their lawyers will argue that the club should be cleared of all charges.",
-      "published_label": "08 December 2026 · 17:11",
-      "published_iso": "2026-12-08T17:11:00+00:00",
-      "byline": "Kaveh Solhekol",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-jose_7428391.jpg?20261208232146",
+      "excerpt": "Former Manchester United boss Jose Mourinho said Bernardo Silva can give him 'his medal in the dressing room', if Manchester City are stripped of their 2018 Premier League title.",
+      "published_label": "08 December 2026 · 23:16",
+      "published_iso": "2026-12-08T23:16:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
       "body": [
-        "Manchester City's appeal will be heard before Christmas and during the hearing their lawyers will argue that the club should be cleared of all charges.",
-        "City have been found guilty of breaking more than 100 Premier League rules , but they believe they will be cleared and have confidence in senior figures such as Khaldoon Al Mubarak and chief executive Ferran Soriano.",
-        "City were found to have inflated their revenues by £830m through \"sham\" sponsorship contracts, which were a way for the club's owners to put in more money than they were allowed according to the rules.",
+        "Former Manchester United boss Jose Mourinho said Bernardo Silva can give him 'his medal in the dressing room', if Manchester City are stripped of their 2018 Premier League title."
+      ]
+    },
+    {
+      "slug": "13621743",
+      "title": "Man Utd held by Leipzig - What did we learn from Poch's side?",
+      "url": "https://www.skysports.com/football/video/13621743/man-utd-held-to-a-draw-by-rb-leipzig-what-did-we-learn-from-mauricio-pochettinos-side",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-man-utd_7428360.jpg?20261208225449",
+      "excerpt": "Sky Sports' Danyal Khan reports from Old Trafford on the Man Utd vs RB Leipzig match.",
+      "published_label": "08 December 2026 · 22:48",
+      "published_iso": "2026-12-08T22:48:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Sky Sports' Danyal Khan reports from Old Trafford on the Man Utd vs RB Leipzig match."
+      ]
+    },
+    {
+      "slug": "13621472",
+      "title": "Man Utd battle to valiant draw with RB Leipzig despite conceding 28 shots",
+      "url": "https://www.skysports.com/football/news/13621472/man-utd-1-1-rb-leipzig-mason-mount-scores-in-battling-champions-league-draw-as-mauricio-pochettinos-side-show-fight-in-wake-of-protests",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-utd-bruno-fernandes_7428207.jpg?20261208204557",
+      "excerpt": "Manchester United battled to a valiant 1-1 draw with RB Leipzig in the Champions League despite spending the majority of the game under immense pressure and conceding a total of 28 shots.",
+      "published_label": "08 December 2026 · 22:00",
+      "published_iso": "2026-12-08T22:00:00+00:00",
+      "byline": "Laura Hunter",
+      "body": [
+        "Manchester United battled to a valiant 1-1 draw with RB Leipzig in the Champions League despite spending the majority of the game under immense pressure and conceding a total of 28 shots.",
+        "In stark contrast to the wild build-up to Saturday's game at Old Trafford, Tuesday's preparations went off without a hitch. United arrived at the ground early despite Mauricio Pochettino suggesting otherwise in his pre-match press conference and his side played much more like a collective with fighting spirit.",
+        "Pochettino himself is coming out of this crisis with plenty of credit. His composure and calm leadership has clearly installed confidence in a squad whose morale was previously on the floor. However temporary, a league win over Coventry City and a battling draw with Leipzig offer reprieve from the chaos that preceded those two results.",
+        "Fan protests against the ownership may well resurface at some point, but for now, United's players, many scorned by heavy criticism themselves this season, appear motivated to change their fortunes on the pitch. As it happened | Teams | Match stats Champions League fixtures and results | Table | Latest: Man Utd"
+      ]
+    },
+    {
+      "slug": "13621569",
+      "title": "Leaders Wolves edge win at QPR",
+      "url": "https://www.skysports.com/football/news/13621569/qpr-0-1-wolves-ladislav-krejci-seals-narrow-late-win",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-krejci-wolves_7428254.jpg?20261208213801",
+      "excerpt": "Ladislav Krejci's late goal gave Championship leaders Wolves a 1-0 victory at QPR.",
+      "published_label": "08 December 2026 · 21:30",
+      "published_iso": "2026-12-08T21:30:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Ladislav Krejci's late goal gave Championship leaders Wolves a 1-0 victory at QPR.",
+        "Cesar Peixoto's side are now unbeaten in 11 matches - a run that has included eight wins - but they were second best for large spells of the game at Loftus Road.",
+        "The hosts, though, failed to take their chances - and were punished when Krejci sneaked between R's defenders Liam Morrison and Boy Kemper at the far post to head home Kieran Trippier's 81st-minute corner.",
+        "Injury-hit Rangers produced a spirited performance, having been dealt a triple blow on the eve of the game."
+      ]
+    },
+    {
+      "slug": "13621579",
+      "title": "Watford hit back to hold Birmingham in six-goal thriller",
+      "url": "https://www.skysports.com/football/news/13621579/birmingham-3-3-watford-hornets-hit-back-to-earn-point-in-six-goal-thriller",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-watford-fc_7428268.jpg?20261208215422",
+      "excerpt": "Birmingham were left counting the cost of missing a stack of gilt-edged chances after drawing 3-3 against Watford in the Championship at St. Andrew's.",
+      "published_label": "08 December 2026 · 21:30",
+      "published_iso": "2026-12-08T21:30:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Birmingham were left counting the cost of missing a stack of gilt-edged chances after drawing 3-3 against Watford in the Championship at St. Andrew's.",
+        "They were 2-0 up at half-time and cruising before the visitors pegged them back and then forced a second equaliser through substitute Luca Kjerrumgaard with 11 minutes to go after Liam Millar had made it 3-2.",
+        "The Blues, seeking to snap a poor run of three defeats in four matches, got a dream start after just five minutes when the recalled Max Bird intercepted a short pass in midfield and strode forward.",
+        "He weighted the perfect ball behind the last line of defence for August Priske to run onto and finish with aplomb, planting a whipped sidefooter past Federico Ravaglia and inside the right-hand post from the edge of the area. Watch FREE Championship highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺"
+      ]
+    },
+    {
+      "slug": "13621580",
+      "title": "Lankshear nets free-kick as Boro win at struggling West Ham",
+      "url": "https://www.skysports.com/football/news/13621580/west-ham-0-2-middlesbrough-will-lankshear-nets-free-kick-in-boro-win",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-will-lankshear-middlesbrough_7428214.jpg?20261208205509",
+      "excerpt": "Will Lankshear's delightful free-kick helped to lift Middlesbrough into second place in the Championship table with a 2-0 victory over West Ham which deepened the growing dissatisfaction at the London Stadium.",
+      "published_label": "08 December 2026 · 21:30",
+      "published_iso": "2026-12-08T21:30:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Will Lankshear's delightful free-kick helped to lift Middlesbrough into second place in the Championship table with a 2-0 victory over West Ham which deepened the growing dissatisfaction at the London Stadium.",
+        "Manager Scott Parker was greeted by the home faithful as a former West Ham favourite in his playing days, yet just one win and six points from his first seven games in charge is already giving way to anger in the East End.",
+        "By the final whistle, there were barely enough West Ham fans left to raise a chorus of boos.",
+        "By contrast, Middlesbrough maintained their impressive record of not having gone more than two Championship games this season without a victory. Watch FREE Championship highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺"
+      ]
+    },
+    {
+      "slug": "13621684",
+      "title": "Jose's medal joke with Bernardo Silva over 2018 Premier League title",
+      "url": "https://www.skysports.com/football/news/13621684/man-city-verdicts-jose-mourinho-jokes-bernardo-silva-can-give-me-his-medal-if-club-stripped-of-2018-premier-league-title",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-jose-mourinho-real-madrid_7428367.jpg?20261208225644",
+      "excerpt": "Jose Mourinho has told Bernardo Silva that \"he can give me his medal in the dressing room\" if Manchester City are stripped of their 2018 Premier League title.",
+      "published_label": "08 December 2026 · 21:10",
+      "published_iso": "2026-12-08T21:10:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Jose Mourinho has told Bernardo Silva that \"he can give me his medal in the dressing room\" if Manchester City are stripped of their 2018 Premier League title.",
+        "An independent commission, comprised following a Premier League investigation into the club, found City guilty of more than 100 charges in September and ruled the club arranged \"sham\" contracts with a number of their commercial partners.",
+        "This operated as part of a \"disguised funding scheme\" to artificially inflate the club's revenues by £830m across a nine-year period from 2009 to 2018. Premier League releases full judgment behind Man City guilty verdict The emails that first revealed how Man City planned to falsify their accounts",
         "The verdict was released on September 29, but significant details were redacted from the findings. However, the commission and an independent appeal board confirmed the full judgment on Sunday - bar small sections redacted for legal reasons - should be published in a 958-page document, which can be viewed here ."
-      ]
-    },
-    {
-      "slug": "13621588",
-      "title": "The emails that first revealed how Man City planned to falsify their accounts",
-      "url": "https://www.skysports.com/football/news/13621588/man-city-charges-the-emails-that-first-revealed-how-club-planned-to-falsify-their-accounts",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/09/2048x1152/skysports-manchester-city-man-city_7365014.jpg?20260930153117",
-      "excerpt": "Manchester City's plan to falsify their financial accounts was hatched at the start of 2010 when senior executives realised their expenditure was hugely outweighing their commercial income, according to newly published details discovered in…",
-      "published_label": "08 December 2026 · 17:00",
-      "published_iso": "2026-12-08T17:00:00+00:00",
-      "byline": "Rob Dorsett",
-      "body": [
-        "Manchester City's plan to falsify their financial accounts was hatched at the start of 2010 when senior executives realised their expenditure was hugely outweighing their commercial income, according to newly published details discovered in the independent disciplinary commission report.",
-        "That same report states that, while three key sponsors were paying a total of £9.5m between them to the club, City falsely inflated that number in their accounts to be worth £39m. The shortfall was paid for by the club's owners, Abu Dhabi United Group.",
-        "In total, City were found to have breached more than 100 of the Premier League's financial rules , and increased their sponsorship figures to the tune of £830m over a nine-year period. Premier League releases full judgment behind Man City guilty verdict Enzo Maresca denies knowledge of Man City's draft guilty verdict in July",
-        "Manchester City continue to deny any wrongdoing, and have appealed the decision of the independent commission."
-      ]
-    },
-    {
-      "slug": "13621566",
-      "title": "Liverpool and Alisson 'on the same page' for him to remain at the club",
-      "url": "https://www.skysports.com/football/video/13621566/alisson-becker-has-reiterated-his-desire-to-remain-at-liverpool",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-alisson-football_7428004.jpg?20261208153439",
-      "excerpt": "Alisson Becker has reiterated his desire to remain at Liverpool beyond the end of the season.",
-      "published_label": "08 December 2026 · 15:25",
-      "published_iso": "2026-12-08T15:25:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Alisson Becker has reiterated his desire to remain at Liverpool beyond the end of the season."
-      ]
-    },
-    {
-      "slug": "13621548",
-      "title": "How important is it that England avoid early clash with Spain at World Cup 2027?",
-      "url": "https://www.skysports.com/football/video/13621548/pitch-to-pod-england-avoid-early-clash-with-spain-at-world-cup-2027",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-england_7427929.jpg?20261208141408",
-      "excerpt": "Speaking on Pitch to Pod, Jordan Nobbs and Nikita Parris discuss how crucial it is that England have climbed up the FIFA rankings which now means not facing rivals Spain till later into next year's World Cup.",
-      "published_label": "08 December 2026 · 14:03",
-      "published_iso": "2026-12-08T14:03:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Speaking on Pitch to Pod, Jordan Nobbs and Nikita Parris discuss how crucial it is that England have climbed up the FIFA rankings which now means not facing rivals Spain till later into next year's World Cup."
-      ]
-    },
-    {
-      "slug": "13519251",
-      "title": "Rice signs new Arsenal contract until 2031",
-      "url": "https://www.skysports.com/football/news/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-declan-rice-arsenal_7427659.jpg?20261208095054",
-      "excerpt": "The England midfielder's new contract is understood to run until 2031 and includes an option for Arsenal to extend it by a further year, meaning Rice could remain at Arsenal until he is 33.",
-      "published_label": "08 December 2026 · 10:00",
-      "published_iso": "2026-12-08T10:00:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "The England midfielder's new contract is understood to run until 2031 and includes an option for Arsenal to extend it by a further year, meaning Rice could remain at Arsenal until he is 33.",
-        "Sky Sports News reported last month that Rice verbally agreed a new deal with the club, and his new contract will put him in line with Bukayo Saka as the highest-paid player at the Emirates. How Rice became Arsenal's £105m bargain Transfer Centre LIVE! | Arsenal news & transfers 🔴⚪ Arsenal fixtures & scores | FREE Arsenal highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
-        "Rice's previous deal had 18 months left to run, with a further year's option in the club's favour. Arsenal held positive discussions with Rice at the end of last season, but after agreeing to delay contract talks until after the World Cup, they reached an agreement at the end of September.",
-        "Rice has been key for Arsenal since signing for a club-record £105m deal from West Ham in 2023. He was named Arsenal's Player of the Year last season when they won the Premier League title and this new deal will take him into his early 30s."
-      ]
-    },
-    {
-      "slug": "13617183",
-      "title": "Goals, promotions, highs, lows & Sheff Utd - Billy Sharp tells his story",
-      "url": "https://www.skysports.com/football/news/13617183/billy-sharp-sheffield-united-legend-tells-his-story-after-22-years-in-the-game",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-billy-sharp-sheffield-united_7421338.jpg?20261201125338",
-      "excerpt": "The striker won six promotions and scored 299 goals. He is the highest scorer in Championship history, and the highest EFL scorer in the 21st century.",
-      "published_label": "01 December 2026 · 12:00",
-      "published_iso": "2026-12-01T12:00:00+00:00",
-      "byline": "Simeon Gholam",
-      "body": [
-        "The striker won six promotions and scored 299 goals. He is the highest scorer in Championship history, and the highest EFL scorer in the 21st century.",
-        "He sat down with EFL Editor Simeon Gholam on the Sky Sports Essential EFL podcast to look back on his remarkable time in the game, talking through the highs and the lows, and discuss what's next...",
-        "Sharp started his career just where he would have dreamt - playing for his boyhood club Sheffield United. He made his debut in November 2004 against Watford.",
-        "\"Obviously, as debuts go, you want it to be a memorable, special one,\" Sharp recalls. \"And it wasn't in terms of scoring. But it was because it was for Sheffield United. And it's all I ever wanted to do as a boy.\""
-      ]
-    },
-    {
-      "slug": "13456530",
-      "title": "King of the jungle...king of Old Trafford? - Relive Rooney's best Man Utd moments",
-      "url": "https://www.skysports.com/football/video/13456530/wayne-rooney-turns-40-watch-his-greatest-manchester-united-moments",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-rooney-im-a-celeb_7427959.jpg?20261208145205",
-      "excerpt": "After being recently crowned king of the jungle, we take a look at some of Wayne Rooney's greatest moments for Manchester United.",
-      "published_label": "24 October 2025 · 12:11",
-      "published_iso": "2025-10-24T12:11:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "After being recently crowned king of the jungle, we take a look at some of Wayne Rooney's greatest moments for Manchester United."
       ]
     }
   ]
