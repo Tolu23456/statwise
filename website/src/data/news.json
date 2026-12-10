@@ -1,10 +1,65 @@
 {
-  "synced_at": "2026-12-09T21:00:27+00:00",
+  "synced_at": "2026-12-10T10:25:10+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13621596",
+      "title": "Portsmouth nick late win at Preston",
+      "url": "https://www.skysports.com/football/news/13621596/preston-0-1-portsmouth-ryan-kavuma-mcqueen-nets-late-winner-for-pompey",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13550693",
+      "title": "How to watch EFL live on Sky Sports",
+      "url": "https://www.skysports.com/football/news/13550693/live-efl-2026-27-fixtures-on-sky-sports-championship-league-one-league-two-games-dates-kick-off-times",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13621598",
+      "title": "Burnley strike in stoppage-time to hold Southampton",
+      "url": "https://www.skysports.com/football/news/13621598/southampton-1-1-burnley-zeki-amdouni-earns-a-point-for-the-clarets-with-stoppage-time-strike",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13622130",
+      "title": "Papers: Man Utd not expecting director of football to be in place for January",
+      "url": "https://www.skysports.com/football/transfer-paper-talk/13622130/man-utd-not-expecting-director-of-football-to-be-in-place-for-january-transfer-window-paper-talk",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13621822",
+      "title": "Liverpool stunned at Anfield as Porto complete late comeback win",
+      "url": "https://www.skysports.com/football/news/13621822/liverpool-1-2-porto-borja-sainz-completes-late-comeback-as-reds-suffer-shock-champions-league-defeat",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/768x432/skysports-porto-liverpool-champions-league_7429245.jpg?20261209215933",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
     {
       "slug": "13621154",
       "title": "CL talking points: Lewis-Skelly must play for Arsenal, can Barcola make amends?",
@@ -439,186 +494,132 @@
       "kind": "video"
     },
     {
-      "slug": "13619738",
-      "title": "Awkward King effort bounces just over the crossbar",
-      "url": "https://www.skysports.com/football/video/13619738/shot-j-king-8-tottenham-hotspur-0-0-fulham",
+      "slug": "13621880",
+      "title": "Morrison on two decades at West Brom: 'It just shows you how quickly time flies'",
+      "url": "https://www.skysports.com/football/news/13621880/james-morrison-interview-west-brom-boss-on-his-near-20-years-at-the-club-and-their-upturn-this-season",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-james-morrison-west-brom_7428697.jpg?20261209122549",
+      "excerpt": "James Morrison laughs when asked whether he still expected to be at West Brom nearly two decades later, when he first signed as a player in the summer of 2007.",
+      "published_label": "10 December 2026 · 10:00",
+      "published_iso": "2026-12-10T10:00:00+00:00",
+      "byline": "Simeon Gholam",
+      "body": [
+        "James Morrison laughs when asked whether he still expected to be at West Brom nearly two decades later, when he first signed as a player in the summer of 2007.",
+        "\"I think it's my 20th anniversary next summer, so I look forward to that, but I'll keep working hard,\" he tells Sky Sports .",
+        "Morrison made more than 300 appearances as a player over 12 years for the Baggies, before stepping into an academy coaching role when he retired in 2019. Transfer Centre LIVE! | Latest EFL news and rumours Got Sky? Watch EFL games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺",
+        "He was caretaker manager twice in 2025 and earlier this year, before being handed the interim role in February of this year."
+      ]
     },
     {
-      "slug": "13619727",
-      "title": "Pro Ref admits mistake in Liverpool opener vs Sunderland",
-      "url": "https://www.skysports.com/football/news/13619727/sunderland-say-pro-ref-chief-howard-webb-acknowledged-mistake-in-build-up-to-florian-wirtzs-opener-for-liverpool",
+      "slug": "13622217",
+      "title": "What did we learn from Liverpool's defeat to Porto?",
+      "url": "https://www.skysports.com/football/video/13622217/liverpool-vs-porto-what-did-we-learn-from-liverpools-defeat-to-porto",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13619542",
-      "title": "Ref Watch: Did the ball go out? - Liverpool's opener against Sunderland analysed",
-      "url": "https://www.skysports.com/football/video/13619542/ref-watch-did-the-ball-go-out-liverpools-opener-against-sunderland-analysed",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13619535",
-      "title": "Pro Ref admit error over Gyokeres handball - but why no apology to Man City?",
-      "url": "https://www.skysports.com/football/video/13619535/ref-watch-proref-admit-error-over-viktor-gyokeres-handball-but-why-no-apology-to-manchester-city",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13619532",
-      "title": "Merse: Should Man Utd recruit for a relegation battle rather than the future?",
-      "url": "https://www.skysports.com/football/video/13619532/paul-merson-manchester-united-will-struggle-to-bring-players-in-and-what-type-will-they-be",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13622086",
-      "title": "BONKERS FIRST HALF at the Emirates: Michael Dawson reacts!",
-      "url": "https://www.skysports.com/football/video/13622086/bonkers-first-half-at-the-emirates-michael-dawson-reacts",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-champions-league_7429193.jpg?20261209205734",
-      "excerpt": "Michael Dawson reacts to a BONKERS first half at the Emirates!",
-      "published_label": "09 December 2026 · 20:54",
-      "published_iso": "2026-12-09T20:54:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-liverpool_7429459.jpg?20261210095442",
+      "excerpt": "Sky Sports' Vinny O'Connor takes a look at the three things we have learnt from Liverpool's defeat to Porto in the Champions League.",
+      "published_label": "10 December 2026 · 09:48",
+      "published_iso": "2026-12-10T09:48:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Michael Dawson reacts to a BONKERS first half at the Emirates!"
+        "Sky Sports' Vinny O'Connor takes a look at the three things we have learnt from Liverpool's defeat to Porto in the Champions League."
       ]
     },
     {
-      "slug": "13622084",
-      "title": "'That is exquisite!' - Draper scores INCREDIBLE volley for Lincoln",
-      "url": "https://www.skysports.com/football/video/13622084/lincoln-vs-stoke-freddie-draper-scores-an-incredible-volley-to-double-lincolns-lead-over-stoke",
+      "slug": "13622196",
+      "title": "What did Arsenal get so wrong vs Real Madrid? The Verdict",
+      "url": "https://www.skysports.com/football/video/13622196/arsenal-2-4-real-madrid-what-did-arsenal-get-so-wrong-the-verdict",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-efl_7429185.jpg?20261209204324",
-      "excerpt": "Freddie Draper scores a wonderful volley for Lincoln City in their Championship clash with Stoke City.",
-      "published_label": "09 December 2026 · 20:36",
-      "published_iso": "2026-12-09T20:36:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-arsenal-verdict-arteta_7429421.jpg?20261210090511",
+      "excerpt": "Sky Sports' Gary Cotterill, Nick Wright and Sam Blitz dissect Arsenal's 4-2 defeat at the hands of Jose Mourinho's Real Madrid in the Champions League.",
+      "published_label": "10 December 2026 · 09:00",
+      "published_iso": "2026-12-10T09:00:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Freddie Draper scores a wonderful volley for Lincoln City in their Championship clash with Stoke City."
+        "Sky Sports' Gary Cotterill, Nick Wright and Sam Blitz dissect Arsenal's 4-2 defeat at the hands of Jose Mourinho's Real Madrid in the Champions League."
       ]
     },
     {
-      "slug": "13622020",
-      "title": "Explained: Man Utd's share price spike - and could Glazers sell to Saudis?",
-      "url": "https://www.skysports.com/football/video/13622020/manchester-united-what-impact-has-saudi-arabia-interest-had",
+      "slug": "13621929",
+      "title": "CL: Who makes the top eight? Premier League clubs' route to the last 16",
+      "url": "https://www.skysports.com/football/news/13621929/champions-league-last-16-qualification-and-play-offs-what-arsenal-liverpool-villa-man-city-and-man-utd-need",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-manchester-united_7429052.jpg?20261209180750",
-      "excerpt": "Sky Sports chief correspondent Kaveh Solhekol discusses the impact that Saudi Arabia interest has had on Manchester United.",
-      "published_label": "09 December 2026 · 17:40",
-      "published_iso": "2026-12-09T17:40:00+00:00",
+      "image": "https://e0.365dm.com/26/12/768x432/skysports-champions-league_7428930.jpg?20261209160955",
+      "excerpt": "None of the Premier League teams won in matchweek six of the Champions League which leaves Liverpool as the only English side in the top eight with two matches to play.",
+      "published_label": "10 December 2026 · 08:00",
+      "published_iso": "2026-12-10T08:00:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "None of the Premier League teams won in matchweek six of the Champions League which leaves Liverpool as the only English side in the top eight with two matches to play.",
+        "Arsenal , Aston Villa and Manchester City sit just below the direct cut-off to the last 16 and are well-placed to still break into the top eight.",
+        "Manchester United could still mathematically reach those heights but are closer to being eliminated from the competition entirely in 20th, with two games to go - with both of the remaining match weeks taking place in January.",
+        "Liverpool are seventh despite their shock defeat to Porto, while Arsenal's humbling loss to Real Madrid has seen them fall to ninth with Aston Villa and Manchester City in 10th and 11th respectively."
+      ]
+    },
+    {
+      "slug": "13622178",
+      "title": "Jose delighted with Arsenal win as he gifts shirt to SSN reporter!",
+      "url": "https://www.skysports.com/football/video/13622178/jose-mourinho-im-really-pleased-how-we-controlled-arsenal-match",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-jose-real-madrid_7429383.jpg?20261210073926",
+      "excerpt": "Jose Mourinho says he's really pleased with how Real Madrid controlled the match against Arsenal at the Emirates.",
+      "published_label": "10 December 2026 · 07:12",
+      "published_iso": "2026-12-10T07:12:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Sky Sports chief correspondent Kaveh Solhekol discusses the impact that Saudi Arabia interest has had on Manchester United."
+        "Jose Mourinho says he's really pleased with how Real Madrid controlled the match against Arsenal at the Emirates."
       ]
     },
     {
-      "slug": "13622008",
-      "title": "Norwich head coach Clement diagnosed with pancreatic cancer",
-      "url": "https://www.skysports.com/football/news/13622008/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer",
+      "slug": "13622179",
+      "title": "Bellingham: Jose's praise means a lot!",
+      "url": "https://www.skysports.com/football/video/13622179/jude-bellingham-jose-mourinhos-praise-means-a-lot",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-philippe-clement_7426874.jpg?20261207095629",
-      "excerpt": "Norwich City head coach Philippe Clement has been diagnosed with pancreatic cancer.",
-      "published_label": "09 December 2026 · 17:10",
-      "published_iso": "2026-12-09T17:10:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Norwich City head coach Philippe Clement has been diagnosed with pancreatic cancer.",
-        "The 52-year-old, who was absent for Norwich's last two matches and had travelled back to Belgium, is set for an extended period of medical leave, say the Championship club.",
-        "In a message posted on social media, Clement said he will have chemotherapy followed by surgery in the coming months.",
-        "\"It has been an incredibly challenging and emotional few days, but we finally have clarity on what lies ahead,\" said the former Rangers boss."
-      ]
-    },
-    {
-      "slug": "13621941",
-      "title": "Former Liverpool director makes Glazer Man Utd sale prediction as share prices increase",
-      "url": "https://www.skysports.com/football/news/13621941/former-liverpool-chief-christian-purslow-believes-the-glazer-family-want-to-sell-man-utd-in-2027",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/25/06/2048x1152/skysports-omar-berrada-avram-glazer_6944165.jpg?20250617102937",
-      "excerpt": "Former Liverpool managing director Christian Purslow believes the Glazer family will want to sell Manchester United in 2027 after takeover speculation from Saudi Arabia caused the club's share price to increase.",
-      "published_label": "09 December 2026 · 16:50",
-      "published_iso": "2026-12-09T16:50:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Former Liverpool managing director Christian Purslow believes the Glazer family will want to sell Manchester United in 2027 after takeover speculation from Saudi Arabia caused the club's share price to increase.",
-        "The relationship between the owners and fanbase reached a fresh boiling point on Sunday when supporters caused a 95-minute delay to kick-off against Coventry by blocking the team bus at Carrington .",
-        "United fans made their feelings about the Glazer family and Sir Jim Ratcliffe clear and demanded the club be sold, while also calling for chief executive Omar Berrada to leave his role and for new stadium plans to be shelved. Inside the Man Utd protests: What happened at Carrington? Transfer Centre LIVE! | Man Utd news & transfers 🔴 Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
-        "In the aftermath of those protests, reports have emerged regarding a potential takeover bid from Saudi Arabia, with the club valued at up to £7.7bn."
-      ]
-    },
-    {
-      "slug": "13621865",
-      "title": "Who O'Hara would sign for Man Utd in January",
-      "url": "https://www.skysports.com/football/video/13621865/who-jamie-o-hara-would-sign-for-manchester-united-in-january",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-premier-league_7428661.jpg?20261209113759",
-      "excerpt": "Jamie O'Hara gives his top four signings he would make for Manchester United in the January transfer window.",
-      "published_label": "09 December 2026 · 11:36",
-      "published_iso": "2026-12-09T11:36:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-bellingham-football_7429438.jpg?20261210092421",
+      "excerpt": "Jude Bellingham says Jose Mourinho's praise, calling him the best midfielder in the world, means a lot.",
+      "published_label": "10 December 2026 · 07:12",
+      "published_iso": "2026-12-10T07:12:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Jamie O'Hara gives his top four signings he would make for Manchester United in the January transfer window."
+        "Jude Bellingham says Jose Mourinho's praise, calling him the best midfielder in the world, means a lot."
       ]
     },
     {
-      "slug": "13616419",
-      "title": "How Bellingham has improved under Mourinho",
-      "url": "https://www.skysports.com/football/news/13616419/jude-bellingham-under-jose-mourinho-real-madrid-star-has-improved-under-the-legendary-portuguese-coach-but-why",
+      "slug": "13622142",
+      "title": "Mourinho says 'we exploited Arsenal's DNA' as Jude praises Jose masterclass",
+      "url": "https://www.skysports.com/football/news/13622142/arsenal-2-4-real-madrid-jose-mourinho-says-his-team-exploited-arsenals-dna-as-jude-bellingham-praises-manager-masterclass",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-jude-bellingham-real-madrid_7427877.jpg?20261208131946",
-      "excerpt": "Jude Bellingham has already won the Champions League with Real Madrid and established himself as one of the outstanding players in world football. But some believe that he is improving. Bellingham's own explanation? \"Mourinho. Full stop.\"",
-      "published_label": "08 December 2026 · 19:00",
-      "published_iso": "2026-12-08T19:00:00+00:00",
-      "byline": "Adam Bate",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-mourinho-arsenal_7429301.jpg?20261209231726",
+      "excerpt": "Jose Mourinho revealed his Real Madrid team \"exploited Arsenal's DNA\" after the Spanish giants hammered the Gunners 4-2 in the Champions League.",
+      "published_label": "09 December 2026 · 23:02",
+      "published_iso": "2026-12-09T23:02:00+00:00",
+      "byline": "Sam Blitz and Nick Wright",
       "body": [
-        "Jude Bellingham has already won the Champions League with Real Madrid and established himself as one of the outstanding players in world football. But some believe that he is improving. Bellingham's own explanation? \"Mourinho. Full stop.\"",
-        "Jose Mourinho returned to Real Madrid in the summer and made Bellingham central to his plans - but in a new role. \"Now I am a bit more free, with the freedom to move further up, and drop deep if we need it. I am enjoying it a lot. That is why I am playing well.\"",
-        "Emphatic, then. But surprising to some given that Mourinho has a reputation for being a disciplined coach, compact rather than expansive in his approach. His thinking on Bellingham appears to stem from his experience coaching against him last season.",
-        "It was Benfica's night but that astonishing 4-2 win over Real Madrid in January has shaped the future of their opponents more than their own. At the time, it was all about Benfica goalkeeper Anatoliy Trubin scoring to keep his team in the Champions League ."
+        "Jose Mourinho revealed his Real Madrid team \"exploited Arsenal's DNA\" after the Spanish giants hammered the Gunners 4-2 in the Champions League.",
+        "Arsenal were blown away by Real early on, falling 2-0 down inside the first five minutes thanks to goals from Kylian Mbappe and Yan Diomande - and then were 4-2 down at half-time as Mbappe and Jude Bellingham struck.",
+        "Real's second and third goals had huge similarities between them through use of long balls to beat Arsenal's man-to-man press. The second goal saw Eduardo Camavinga latch onto a long ball over the top before squaring to Diomande to tap home - but it was the third goal that made this match a Mourinho masterclass. Arsenal 2-4 Real Madrid - Match report As it happened | Teams | Match stats Champions League fixtures and results | Table | Latest: Arsenal",
+        "Another long ball left Mbappe one on one with Ezri Konsa, who then beat the Arsenal defender with blistering pace. It was part of Mourinho's plan."
       ]
     },
     {
-      "slug": "13566290",
-      "title": "Live Champions League table - latest standings",
-      "url": "https://www.skysports.com/football/news/13566290/live-champions-league-table-2026-27-season-standings",
+      "slug": "13621823",
+      "title": "Arsenal handed Champions League lesson by rampant Real Madrid",
+      "url": "https://www.skysports.com/football/news/13621823/arsenal-2-4-real-madrid-kylian-mbappe-stars-as-jose-mourinhos-side-give-gunners-champions-league-lesson",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/25/06/768x432/skysports-champions-league_6939847.jpg?20250612085212",
-      "excerpt": "",
-      "published_label": "23 July 2026 · 13:00",
-      "published_iso": "2026-07-23T13:00:00+00:00",
-      "byline": "Sky Sports",
-      "body": []
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-kylian-mbappe-arsenal_7429238.jpg?20261209215429",
+      "excerpt": "Arsenal were given a Champions League reality check by Real Madrid as Jose Mourinho's side produced a rampant first-half performance to win 4-2 at the Emirates Stadium.",
+      "published_label": "09 December 2026 · 22:00",
+      "published_iso": "2026-12-09T22:00:00+00:00",
+      "byline": "Nick Wright",
+      "body": [
+        "Arsenal were given a Champions League reality check by Real Madrid as Jose Mourinho's side produced a rampant first-half performance to win 4-2 at the Emirates Stadium.",
+        "The Gunners became the first English side in the history of major European competition to concede four first-half goals in a home game as Champions League heavyweights Madrid, inspired by the two-goal Kylian Mbappe, punished shambolic defending.",
+        "The striker left the hosts reeling with a clinical opener after just 86 seconds and Real Madrid cut through Arsenal again two minutes later when Yan Diomande scored following a rapid counter.",
+        "Martin Odegaard pulled a goal back with a low finish but Mbappe silenced the stadium again with a sensational solo goal, sprinting away from Ezri Konsa on the break before cutting inside and scoring. Jose Mourinho: We exploited Arsenal's DNA As it happened | Teams | Match stats Champions League fixtures and results | Table | Latest: Arsenal"
+      ]
     }
   ]
 }
