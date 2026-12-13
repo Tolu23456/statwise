@@ -1,10 +1,79 @@
 {
-  "synced_at": "2026-12-12T14:49:07+00:00",
+  "synced_at": "2026-12-13T06:26:24+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13623209",
+      "title": "Kilmarnock 3-1 Dundee",
+      "url": "https://www.skysports.com/football/video/13623209/kilmarnock-3-1-dundee-scottish-premiership-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13618747",
+      "title": "Gray victorious in first game as Killie come from behind to beat Dundee",
+      "url": "https://www.skysports.com/football/news/13618747/kilmarnock-3-1-dundee-david-gray-secures-victory-in-first-game-in-charge-of-killie-to-move-off-bottom-spot",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13621543",
+      "title": "All you need to know: Hibs and Rangers meet AGAIN in League Cup final",
+      "url": "https://www.skysports.com/football/news/13621543/hibernian-vs-rangers-who-will-win-the-league-cup-final-at-hampden-park-as-first-silverware-of-season-up-for-grabs",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13623208",
+      "title": "Former PL stars Raphinha and Jesus on target as Barca thrash Malaga",
+      "url": "https://www.skysports.com/football/video/13623208/malaga-0-6-barcelona-la-liga-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13623204",
+      "title": "Falkirk 0-0 Aberdeen",
+      "url": "https://www.skysports.com/football/video/13623204/falkirk-0-0-aberdeen-scottish-premiership-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13618746",
+      "title": "Falkirk fail to win again in Aberdeen stalemate",
+      "url": "https://www.skysports.com/football/news/13618746/falkirk-0-0-aberdeen-stalemate-as-john-mcglynns-side-extend-winless-run-to-four-games",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
     {
       "slug": "13622969",
       "title": "Stoke hold off West Brom to rise above them in Championship table",
@@ -421,204 +490,131 @@
       "byline": ""
     },
     {
-      "slug": "13621106",
-      "title": "'UNBELIEVABLE!' - Hannover goalkeeper scores stoppage time equaliser vs Hertha",
-      "url": "https://www.skysports.com/football/video/13621106/unbelievable-hannover-goalkeeper-scores-stoppage-time-equaliser-vs-hertha-berlin",
+      "slug": "13623224",
+      "title": "Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table",
+      "url": "https://www.skysports.com/football/transfer-paper-talk/13623224/arsenal-transfer-news-real-madrid-star-vinicius-jr-off-the-table-as-club-draw-up-eight-man-january-shortlist-of-forward-targets-paper-talk",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
+      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
+      "excerpt": "The top stories and transfer rumours from Sunday's newspapers... PREMIER LEAGUE",
+      "published_label": "12 December 2026 · 22:10",
+      "published_iso": "2026-12-12T22:10:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "The top stories and transfer rumours from Sunday's newspapers... PREMIER LEAGUE",
+        "Arsenal have eight forwards on their January shortlist, including a £50m rated Morocco winger, and an AC Milan breakout star, but going back for Vinicius Junior is off the table - Mail on Sunday",
+        "There has been a breakthrough in a £1bn project to transform Elland Road - Mail on Sunday",
+        "Gary O'Neil's Ipswich future hangs by a thread after 3-0 defeat to Newcastle leaves the Tractor Boys in the bottom three - Mail on Sunday Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW"
+      ]
     },
     {
-      "slug": "13620919",
-      "title": "Kinsky denies Gyokeres strike as Arsenal search for equaliser",
-      "url": "https://www.skysports.com/football/video/13620919/save-a-kinsky-73-tottenham-hotspur-1-0-arsenal",
+      "slug": "13623223",
+      "title": "Gary Neville on Rogers and Palmer",
+      "url": "https://www.skysports.com/football/news/13623223/gary-neville-says-chelsea-duo-cole-palmer-and-morgan-rogers-must-build-on-man-city-goals-after-difficult-week",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-palmer-rogers_7431736.jpg?20261212213340",
+      "excerpt": "Gary Neville has described Cole Palmer and Morgan Rogers as \"special talents\" but believes the Chelsea pair must now build on their goals against Man City and put together a consistent run of attacking performances after a difficult week of…",
+      "published_label": "12 December 2026 · 21:49",
+      "published_iso": "2026-12-12T21:49:00+00:00",
+      "byline": "Gary Neville",
+      "body": [
+        "Gary Neville has described Cole Palmer and Morgan Rogers as \"special talents\" but believes the Chelsea pair must now build on their goals against Man City and put together a consistent run of attacking performances after a difficult week off the pitch.",
+        "Chelsea manager Xabi Alonso confirmed he spoke to Palmer and Rogers following reports they were part of a large group escorted out of a London hotel in the early hours of Monday morning.",
+        "The pair were on a day off, so no rules were broken and Chelsea did not take any internal action.",
+        "Palmer and Rogers then responded by both scoring in Chelsea's dramatic 3-3 draw at Manchester City. After Rogers' goal, the pair celebrated by appearing to mock their off-field troubles. Man City 3-3 Chelsea - report & highlights | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺"
+      ]
     },
     {
-      "slug": "13620918",
-      "title": "'They have to score' - Will Spurs regret Maddison and Williams-Barnett double chance miss?",
-      "url": "https://www.skysports.com/football/video/13620918/save-d-raya-67-tottenham-hotspur-1-0-arsenal",
+      "slug": "13623220",
+      "title": "'They now need to go on a run' - Gary Neville urges Palmer and Rogers to kick on",
+      "url": "https://www.skysports.com/football/video/13623220/gary-neville-discusses-cole-palmer-and-morgan-rogers-performance-after-off-field-troubles",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13620207",
-      "title": "Hits and misses: Caicedo energises Chelsea while Liverpool's progress stalls",
-      "url": "https://www.skysports.com/football/news/13620207/moises-caicedo-energises-chelsea-as-andoni-iraolas-liverpool-stall-amid-squad-depth-issues-premier-league-hits-and-misses",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13620559",
-      "title": "Poch explains his exchange with protestors at Carrington",
-      "url": "https://www.skysports.com/football/video/13620559/posh-on-protests",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13620557",
-      "title": "Poch hails Man Utd players' performance in 'difficult circumstances'",
-      "url": "https://www.skysports.com/football/video/13620557/manchester-united-mauricio-pochettino-explains-interaction-with-carrington-protestors",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13622977",
-      "title": "Boro put three past Preston to go top of Championship",
-      "url": "https://www.skysports.com/football/video/13622977/preston-1-3-middlesbrough-championship-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-preston-boro_7431198.jpg?20261212143946",
-      "excerpt": "Highlights of the Sky Bet Championship match between Preston and Middlesbrough.",
-      "published_label": "12 December 2026 · 14:36",
-      "published_iso": "2026-12-12T14:36:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-gary-neville-premier-league_7431732.jpg?20261212211854",
+      "excerpt": "Gary Neville discusses Cole Palmer and Morgan Rogers after Chelsea's thrilling 3-3 draw with Manchester City.",
+      "published_label": "12 December 2026 · 21:11",
+      "published_iso": "2026-12-12T21:11:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Highlights of the Sky Bet Championship match between Preston and Middlesbrough."
+        "Gary Neville discusses Cole Palmer and Morgan Rogers after Chelsea's thrilling 3-3 draw with Manchester City."
       ]
     },
     {
-      "slug": "13622979",
-      "title": "Stevenage rescue draw with late equaliser",
-      "url": "https://www.skysports.com/football/video/13622979/stevenage-1-1-stockport-league-one-highlights",
+      "slug": "13623211",
+      "title": "Rogers talks through celebration with Palmer",
+      "url": "https://www.skysports.com/football/video/13623211/morgan-rogers-reveals-reason-behind-celebration-with-cole-palmer",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/d76e092cda5b928ff09b4ba663d6f739dea813bfaf78d4a0b53741507e64f250_7431203.jpg?20261212144311",
-      "excerpt": "Highlights of Stevenage against Stockport in Sky Bet League One.",
-      "published_label": "12 December 2026 · 14:36",
-      "published_iso": "2026-12-12T14:36:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-rogers-palmer-celeb_7431709.jpg?20261212205450",
+      "excerpt": "Morgan Rogers explains his celebration with team-mate Cole Palmer after the recent headlines surrounding their off-field activities.",
+      "published_label": "12 December 2026 · 20:38",
+      "published_iso": "2026-12-12T20:38:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Highlights of Stevenage against Stockport in Sky Bet League One."
+        "Morgan Rogers explains his celebration with team-mate Cole Palmer after the recent headlines surrounding their off-field activities."
       ]
     },
     {
-      "slug": "13622976",
-      "title": "QPR find late winner to see off Watford",
-      "url": "https://www.skysports.com/football/video/13622976/qpr-3-2-watford-championship-highlights",
+      "slug": "13622319",
+      "title": "Man City and Chelsea share dramatic draw as VAR takes centre stage again",
+      "url": "https://www.skysports.com/football/news/13622319/man-city-3-3-chelsea-var-takes-centre-stage-in-chaotic-game-at-etihad-as-enzo-maresca-denied-victory-against-former-side",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/243d23f50f11ffd2597bac848cd187953c20f82821a064874d3df6fa6ef6dd34_7431199.jpg?20261212144008",
-      "excerpt": "Highlights of the Sky Bet Championship match between QPR and Watford.",
-      "published_label": "12 December 2026 · 14:34",
-      "published_iso": "2026-12-12T14:34:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-morgan-rogers-cole-palmer_7431618.jpg?20261212191250",
+      "excerpt": "Manchester City and Chelsea shared a remarkable 3-3 draw at the Etihad as Enzo Maresca was denied victory over the side he left just under a year ago.",
+      "published_label": "12 December 2026 · 20:00",
+      "published_iso": "2026-12-12T20:00:00+00:00",
+      "byline": "Laura Hunter",
+      "body": [
+        "Manchester City and Chelsea shared a remarkable 3-3 draw at the Etihad as Enzo Maresca was denied victory over the side he left just under a year ago.",
+        "The Italian's Chelsea exit was far from amicable in January and that narrative dominated the build-up to a game that felt multi-layered even before kick off. For much of it, Xabi Alonso had the tactical upperhand. But the flashpoints were plentiful as VAR once again took centre stage.",
+        "Levi Colwill scored the opener from a clever free-kick routine as City were outplayed in every phase of a first half dominated by the energy of the visitors. \"It's as good as it's been under Alonso in a 45 minutes of football,\" raved Sky Sports' Gary Neville at the break.",
+        "But when Maresca initiated Plan B, Chelsea briefly crumbled. City scored twice in 10 second-half minutes to turn the game on its head, Erling Haaland slamming home from Jeremy Doku's cross before Iliman Ndiaye, only introduced at half time, benefited from the genius of Elliot Anderson to grab his first goal for the club. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺"
+      ]
+    },
+    {
+      "slug": "13623065",
+      "title": "West Ham beat managerless Bristol City",
+      "url": "https://www.skysports.com/football/video/13623065/west-ham-2-0-bristol-city-championship-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-west-ham-bristol-city_7431434.jpg?20261212170244",
+      "excerpt": "Highlights of the Sky Bet Championship game between West Ham and Bristol City",
+      "published_label": "12 December 2026 · 17:15",
+      "published_iso": "2026-12-12T17:15:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Highlights of the Sky Bet Championship match between QPR and Watford."
+        "Highlights of the Sky Bet Championship game between West Ham and Bristol City"
       ]
     },
     {
-      "slug": "13616459",
-      "title": "Middlesbrough see off Preston",
-      "url": "https://www.skysports.com/football/news/13616459/preston-north-end-1-3-middlesbrough-leo-castledine-amario-cozier-duberry-and-ashley-phillips-net-in-boro-win",
+      "slug": "13622310",
+      "title": "Pochettino embracing Man Utd chaos as signs of progress emerge",
+      "url": "https://www.skysports.com/football/news/13622310/mauricio-pochettino-how-man-utd-boss-is-embracing-chaos-and-showing-signs-of-progress-amid-fan-unrest",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-middlesbrough-fc_7431146.jpg?20261212134122",
-      "excerpt": "Amario Cozier-Duberry inspired Middlesbrough to a 3-1 victory over Preston at Deepdale.",
-      "published_label": "12 December 2026 · 14:30",
-      "published_iso": "2026-12-12T14:30:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-reporter-notebook_7429586.jpg?20261210122016",
+      "excerpt": "At Manchester United, where chaos has become routine, Mauricio Pochettino is embracing the pressure.",
+      "published_label": "11 December 2026 · 12:00",
+      "published_iso": "2026-12-11T12:00:00+00:00",
+      "byline": "Danyal Khan",
+      "body": [
+        "At Manchester United, where chaos has become routine, Mauricio Pochettino is embracing the pressure.",
+        "His handling of last Saturday's protests, engaging directly with supporters demanding change before guiding United to an encouraging performance against Coventry, offered another glimpse of why he could be the right man to lead the club forward. Transfer Centre LIVE! | Man Utd news & transfers 🔴 Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
+        "Those inside Carrington have already been impressed by his leadership, both with the players and the wider staff.",
+        "Pochettino has spoken openly about the need to improve the atmosphere and culture around the training ground. Crucially, he appears determined to take responsibility for the challenges facing the club, both on and off the pitch."
+      ]
+    },
+    {
+      "slug": "13622403",
+      "title": "The top FIVE songs sung at the World Darts at Ally Pally!",
+      "url": "https://www.skysports.com/football/video/13622403/world-darts-top-five-songs-that-fans-sing-at-ally-pally",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/sky-sports-world-darts-songs_7429741.jpg?20261210150318",
+      "excerpt": "Sky Sports Johnny McCann takes us through the five songs that fans sing at the World Darts Championships at Alexandra Palace.",
+      "published_label": "10 December 2026 · 14:54",
+      "published_iso": "2026-12-10T14:54:00+00:00",
       "byline": "Sky Sports",
+      "kind": "video",
       "body": [
-        "Amario Cozier-Duberry inspired Middlesbrough to a 3-1 victory over Preston at Deepdale.",
-        "Leo Castledine had put the Teesiders ahead after 23 minutes from close range before Cozier-Duberry, on loan from Brighton, scored Boro's second from just outside the box in the 52nd minute.",
-        "Thierry Small then gave North End hope with a well-taken finish just before the hour but Cozier-Duberry then teed up Ashley Phillips, who came off the bench in the second half, with a clinical 80th-minute third.",
-        "After a cagey start, Preston could have opened the scoring in the 10th minute but Radek Vitek made an excellent reaction save to keep out Andrew Moran's powerful effort from inside the box following a barnstorming run and cross from Small."
-      ]
-    },
-    {
-      "slug": "13616506",
-      "title": "Burton Albion 2-5 Reading",
-      "url": "https://www.skysports.com/football/news/13616506/burton-albion-2-5-reading",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/23/01/768x432/skysports-efl-league-one-gholam_6025969.jpg?20230116150021",
-      "excerpt": "Reading produced another rampant away display, winning 5-2 winners at Burton.",
-      "published_label": "12 December 2026 · 14:30",
-      "published_iso": "2026-12-12T14:30:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Reading produced another rampant away display, winning 5-2 winners at Burton.",
-        "Kyreece Lisbie scored twice and Charlie Savage scored and assisted twice as Leam Richardson's Royals - who won 4-1 at Sheffield Wednesday in their last Sky Bet League One away game - ran amok.",
-        "The visitors raced into a two-goal lead inside eight minutes at the Pirelli Stadium, with Savage twice the architect with crosses from the left.",
-        "After teeing up Jack Marriott for his 10th goal of the season with a close-range header at the back post after just three minutes, Savage set up Lisbie from almost the same spot five minutes later."
-      ]
-    },
-    {
-      "slug": "13616461",
-      "title": "QPR strike in stoppage-time to see off Watford",
-      "url": "https://www.skysports.com/football/news/13616461/queens-park-rangers-3-2-watford-harvey-vale-scores-stoppage-time-winner-for-qpr",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-qpr-harvey-vale_7431172.jpg?20261212142545",
-      "excerpt": "Harvey Vale's superb stoppage-time strike earned QPR a 3-2 victory at home to Watford after the visitors had hit back from two goals down.",
-      "published_label": "12 December 2026 · 14:30",
-      "published_iso": "2026-12-12T14:30:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Harvey Vale's superb stoppage-time strike earned QPR a 3-2 victory at home to Watford after the visitors had hit back from two goals down.",
-        "Ilias Chair scored two first-half goals for Rangers, but Luca Kjerrumgaard netted just before the interval and Edoardo Bove equalised midway through the second half.",
-        "That looked like earning the relegation-threatened Hornets a point, but Vale dramatically snatched a first win in five matches for play-off-chasing QPR.",
-        "Watford are yet to win under new boss Edward Iordanescu, have won just one of their past 10 matches and are without an away win in 17. Watch FREE Championship highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺"
-      ]
-    },
-    {
-      "slug": "13622733",
-      "title": "Fernandez pays tribute to Maresca ahead of Chelsea reunion",
-      "url": "https://www.skysports.com/football/news/13622733/enzo-fernandez-praises-man-city-boss-enzo-maresca-ahead-of-their-reunion-with-former-club-chelsea",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-enzo-maresca-fernandez_7430597.jpg?20261211164539",
-      "excerpt": "Enzo Fernandez has paid tribute to Enzo Maresca as the Manchester City duo prepare to face their former club Chelsea on Saturday.",
-      "published_label": "11 December 2026 · 17:10",
-      "published_iso": "2026-12-11T17:10:00+00:00",
-      "byline": "Interview: Natalie Gedra | Words: Peter Smith",
-      "body": [
-        "Enzo Fernandez has paid tribute to Enzo Maresca as the Manchester City duo prepare to face their former club Chelsea on Saturday.",
-        "Fernandez has earned the reputation of being a Maresca favourite, starring for the head coach at Stamford Bridge and then joining him at Man City in a £125m transfer this summer.",
-        "Maresca laughed off comments from former City midfielder Samir Nasri , who described Fernandez as \"the coach's son\" when criticising the decision to start the Argentina international ahead of Rayan Cherki in the Champions League loss to Barcelona in midweek.",
-        "Maresca called Fernandez \"a winner\" and \"a leader\" in his pre-match press conference on Friday and the respect is mutual."
-      ]
-    },
-    {
-      "slug": "13621845",
-      "title": "How tactical change could help Palmer shine on Man City return",
-      "url": "https://www.skysports.com/football/news/13621845/chelseas-cole-palmer-is-benefitting-from-a-tactical-change-which-could-help-him-star-on-return-to-man-city",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-palmer-chelsea-rogers_7428682.jpg?20261209115459",
-      "excerpt": "There are plenty of storylines ahead of Chelsea's trip to Manchester City, live on Saturday Night Football on Sky Sports .",
-      "published_label": "09 December 2026 · 10:24",
-      "published_iso": "2026-12-09T10:24:00+00:00",
-      "byline": "James Savundra",
-      "body": [
-        "There are plenty of storylines ahead of Chelsea's trip to Manchester City, live on Saturday Night Football on Sky Sports .",
-        "The two Enzo's - Maresca and Fernandez - will be desperate to make it a miserable visit for their former employers after departing on unsavoury terms.",
-        "On the flip side, two former Manchester City academy graduates will be highly motivated to rediscover their goalscoring touch at the Etihad. Latest Chelsea news Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream Premier League games with no contract 📺 'There's brand new ways to stream Sky Sports on NOW' 'Stream the darts with a NOW Multi-Sport membership'",
-        "Morgan Rogers and Cole Palmer excited and delighted supporters in back-to-back Premier League wins at the start of the campaign."
+        "Sky Sports Johnny McCann takes us through the five songs that fans sing at the World Darts Championships at Alexandra Palace."
       ]
     }
   ]
