@@ -1,10 +1,55 @@
 {
-  "synced_at": "2026-12-13T06:26:24+00:00",
+  "synced_at": "2026-12-13T23:48:32+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13623290",
+      "title": "Burnham criticised PL rules two days after meeting Man City officials",
+      "url": "https://www.skysports.com/football/news/13623290/andy-burnham-criticised-premier-league-rules-two-days-after-meeting-man-city-officials",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/09/768x432/skysports-andy-burnham-pm-prime-minister_7365106.jpg?20261015100727",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13623526",
+      "title": "Man Utd woes worsen as Mateta double sees bottom side Palace win",
+      "url": "https://www.skysports.com/football/video/13623526/crystal-palace-2-1-manchester-united-premier-league-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13623414",
+      "title": "Arsenal lift the mood at the Emirates as Villa finally flex their muscles",
+      "url": "https://www.skysports.com/football/news/13623414/arsenal-lift-the-mood-at-the-emirates-as-aston-villa-finally-flex-their-muscles-premier-league-hits-and-misses",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13622350",
+      "title": "Man Utd sink deeper into trouble after defeat at bottom club Palace",
+      "url": "https://www.skysports.com/football/news/13622350/crystal-palace-2-1-man-utd-jean-philippe-mateta-double-condemns-pochettinos-side-to-defeat-as-palace-claim-vital-win",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
     {
       "slug": "13623209",
       "title": "Kilmarnock 3-1 Dundee",
@@ -443,178 +488,127 @@
       "kind": "video"
     },
     {
-      "slug": "13621143",
-      "title": "What actually happened at Man Utd protest? Sky journalist who was there reveals all...",
-      "url": "https://www.skysports.com/football/video/13621143/man-utd-protest-unseen-footage-of-carrington-protest-that-delayed-man-utd-kick-off",
+      "slug": "13623571",
+      "title": "Bellingham aids Real twice in their FIVE goal thriller!",
+      "url": "https://www.skysports.com/football/video/13623571/jude-bellingham-produces-two-perfect-assists-to-aid-real-madrid-in-their-five-goal-thriller",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-bellingham_7432582.jpg?20261213231217",
+      "excerpt": "Jude Bellingham sets up Arda Guler and Vinicius Jr. perfectly to produce two stunners in the Real Madrid match against Osasuna.",
+      "published_label": "13 December 2026 · 23:06",
+      "published_iso": "2026-12-13T23:06:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Jude Bellingham sets up Arda Guler and Vinicius Jr. perfectly to produce two stunners in the Real Madrid match against Osasuna."
+      ]
     },
     {
-      "slug": "13621139",
-      "title": "Ref Watch: Premier League crackdown on balls kicked off cones - 'I don't like it'",
-      "url": "https://www.skysports.com/football/video/13621139/ref-watch-premier-league-crackdown-on-kicking-ball-off-cones-analysed",
+      "slug": "13623564",
+      "title": "Real fire FIVE past Osasuna to claim La Liga win!",
+      "url": "https://www.skysports.com/football/video/13623564/real-madrid-5-0-osasuna-la-liga-highlights",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-real-madrid_7432565.jpg?20261213225211",
+      "excerpt": "Highlights of the La Liga match between Real Madrid and Osasuna.",
+      "published_label": "13 December 2026 · 23:00",
+      "published_iso": "2026-12-13T23:00:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the La Liga match between Real Madrid and Osasuna."
+      ]
     },
     {
-      "slug": "13621134",
-      "title": "'I'm surprised!' - Were Chelsea correctly denied two penalties vs Liverpool?",
-      "url": "https://www.skysports.com/football/video/13621134/ref-watch-were-chelsea-correctly-denied-two-penalties-during-clash-against-liverpool",
+      "slug": "13623567",
+      "title": "McTominay strike rescues Napoli a point against Milan",
+      "url": "https://www.skysports.com/football/video/13623567/napoli-1-1-ac-milan-serie-a-highlights",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-scott-mctominay_7432572.jpg?20261213225754",
+      "excerpt": "Highlights of the Serie A match between Napoli and AC Milan.",
+      "published_label": "13 December 2026 · 22:54",
+      "published_iso": "2026-12-13T22:54:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Serie A match between Napoli and AC Milan."
+      ]
     },
     {
-      "slug": "13621118",
-      "title": "Merson: I can't believe Coventry played the game at Man Utd",
-      "url": "https://www.skysports.com/football/news/13621118/man-utd-protests-paul-merson-says-he-cannot-believe-frank-lampard-and-coventry-played-at-old-trafford-after-delays",
+      "slug": "13623562",
+      "title": "Gouiri double seals Marseille win over Lyon",
+      "url": "https://www.skysports.com/football/video/13623562/lyon-1-2-marseille-ligue-1-highlights",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-marseille_7432560.jpg?20261213224232",
+      "excerpt": "Highlights of the Ligue 1 match between Lyon and Marseille.",
+      "published_label": "13 December 2026 · 22:36",
+      "published_iso": "2026-12-13T22:36:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Ligue 1 match between Lyon and Marseille."
+      ]
     },
     {
-      "slug": "13623224",
-      "title": "Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table",
-      "url": "https://www.skysports.com/football/transfer-paper-talk/13623224/arsenal-transfer-news-real-madrid-star-vinicius-jr-off-the-table-as-club-draw-up-eight-man-january-shortlist-of-forward-targets-paper-talk",
+      "slug": "13623511",
+      "title": "Poch: Man Utd 'good enough' to stay up despite dropping joint-bottom",
+      "url": "https://www.skysports.com/football/news/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-bruno-fernandes-manchester-united_7432458.jpg?20261213210402",
+      "excerpt": "Manchester United head coach Mauricio Pochettino was forced to insist his squad was \"good enough\" to stay up despite falling to joint-bottom of the Premier League following a 2-1 defeat at Crystal Palace.",
+      "published_label": "13 December 2026 · 22:36",
+      "published_iso": "2026-12-13T22:36:00+00:00",
+      "byline": "Ron Walker",
+      "body": [
+        "Manchester United head coach Mauricio Pochettino was forced to insist his squad was \"good enough\" to stay up despite falling to joint-bottom of the Premier League following a 2-1 defeat at Crystal Palace.",
+        "With their first defeat to a side bottom of the league in nearly six years and now enduring their worst season after 15 games in 86 years, Pochettino was defiant in his defence of his squad's quality.",
+        "Despite the number of chances they created, United could not take issue with handing Palace a first win in eight games and only a second at home all season, such was their wastefulness in front of goal and porousness defensively. Crystal Palace 2-1 Man Utd - Match report and highlights Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
+        "Despite his optimism, the beleaguered boss did admit, though, that reinforcements will be needed in January as his current side are \"not performing\" to help them stave off an unthinkable drop into the Championship."
+      ]
+    },
+    {
+      "slug": "13623559",
+      "title": "Bayern suffer first Bundesliga defeat at Hoffenheim!",
+      "url": "https://www.skysports.com/football/video/13623559/hoffenheim-3-1-bayern-munich-bundesliga-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-hoffenheim_7432556.jpg?20261213223016",
+      "excerpt": "Highlights of the Bundesliga game between Hoffenheim and Bayern Munich.",
+      "published_label": "13 December 2026 · 22:24",
+      "published_iso": "2026-12-13T22:24:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Bundesliga game between Hoffenheim and Bayern Munich."
+      ]
+    },
+    {
+      "slug": "13623556",
+      "title": "Poch: Playing for Man Utd is difficult...something needs to change",
+      "url": "https://www.skysports.com/football/video/13623556/mauricio-pochettino-playing-for-man-utd-is-difficult-something-needs-to-change",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-poch_7432545.jpg?20261213221657",
+      "excerpt": "Mauricio Pochettino reacts to Manchester United's Premier League loss to Crystal Palace, leaving them 19th in the table.",
+      "published_label": "13 December 2026 · 22:11",
+      "published_iso": "2026-12-13T22:11:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Mauricio Pochettino reacts to Manchester United's Premier League loss to Crystal Palace, leaving them 19th in the table."
+      ]
+    },
+    {
+      "slug": "13623544",
+      "title": "Papers: Man Utd legend says players are in a relegation dogfight",
+      "url": "https://www.skysports.com/football/transfer-paper-talk/13623544/manchester-united-legend-bryan-robson-says-the-players-are-in-a-relegation-dogfight-paper-talk",
       "source": "Sky Sports",
       "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
-      "excerpt": "The top stories and transfer rumours from Sunday's newspapers... PREMIER LEAGUE",
+      "excerpt": "The top stories and transfer rumours from Monday's newspapers... PREMIER LEAGUE",
       "published_label": "12 December 2026 · 22:10",
       "published_iso": "2026-12-12T22:10:00+00:00",
       "byline": "Sky Sports",
       "body": [
-        "The top stories and transfer rumours from Sunday's newspapers... PREMIER LEAGUE",
-        "Arsenal have eight forwards on their January shortlist, including a £50m rated Morocco winger, and an AC Milan breakout star, but going back for Vinicius Junior is off the table - Mail on Sunday",
-        "There has been a breakthrough in a £1bn project to transform Elland Road - Mail on Sunday",
-        "Gary O'Neil's Ipswich future hangs by a thread after 3-0 defeat to Newcastle leaves the Tractor Boys in the bottom three - Mail on Sunday Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW"
-      ]
-    },
-    {
-      "slug": "13623223",
-      "title": "Gary Neville on Rogers and Palmer",
-      "url": "https://www.skysports.com/football/news/13623223/gary-neville-says-chelsea-duo-cole-palmer-and-morgan-rogers-must-build-on-man-city-goals-after-difficult-week",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-palmer-rogers_7431736.jpg?20261212213340",
-      "excerpt": "Gary Neville has described Cole Palmer and Morgan Rogers as \"special talents\" but believes the Chelsea pair must now build on their goals against Man City and put together a consistent run of attacking performances after a difficult week of…",
-      "published_label": "12 December 2026 · 21:49",
-      "published_iso": "2026-12-12T21:49:00+00:00",
-      "byline": "Gary Neville",
-      "body": [
-        "Gary Neville has described Cole Palmer and Morgan Rogers as \"special talents\" but believes the Chelsea pair must now build on their goals against Man City and put together a consistent run of attacking performances after a difficult week off the pitch.",
-        "Chelsea manager Xabi Alonso confirmed he spoke to Palmer and Rogers following reports they were part of a large group escorted out of a London hotel in the early hours of Monday morning.",
-        "The pair were on a day off, so no rules were broken and Chelsea did not take any internal action.",
-        "Palmer and Rogers then responded by both scoring in Chelsea's dramatic 3-3 draw at Manchester City. After Rogers' goal, the pair celebrated by appearing to mock their off-field troubles. Man City 3-3 Chelsea - report & highlights | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺"
-      ]
-    },
-    {
-      "slug": "13623220",
-      "title": "'They now need to go on a run' - Gary Neville urges Palmer and Rogers to kick on",
-      "url": "https://www.skysports.com/football/video/13623220/gary-neville-discusses-cole-palmer-and-morgan-rogers-performance-after-off-field-troubles",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-gary-neville-premier-league_7431732.jpg?20261212211854",
-      "excerpt": "Gary Neville discusses Cole Palmer and Morgan Rogers after Chelsea's thrilling 3-3 draw with Manchester City.",
-      "published_label": "12 December 2026 · 21:11",
-      "published_iso": "2026-12-12T21:11:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Gary Neville discusses Cole Palmer and Morgan Rogers after Chelsea's thrilling 3-3 draw with Manchester City."
-      ]
-    },
-    {
-      "slug": "13623211",
-      "title": "Rogers talks through celebration with Palmer",
-      "url": "https://www.skysports.com/football/video/13623211/morgan-rogers-reveals-reason-behind-celebration-with-cole-palmer",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-rogers-palmer-celeb_7431709.jpg?20261212205450",
-      "excerpt": "Morgan Rogers explains his celebration with team-mate Cole Palmer after the recent headlines surrounding their off-field activities.",
-      "published_label": "12 December 2026 · 20:38",
-      "published_iso": "2026-12-12T20:38:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Morgan Rogers explains his celebration with team-mate Cole Palmer after the recent headlines surrounding their off-field activities."
-      ]
-    },
-    {
-      "slug": "13622319",
-      "title": "Man City and Chelsea share dramatic draw as VAR takes centre stage again",
-      "url": "https://www.skysports.com/football/news/13622319/man-city-3-3-chelsea-var-takes-centre-stage-in-chaotic-game-at-etihad-as-enzo-maresca-denied-victory-against-former-side",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-morgan-rogers-cole-palmer_7431618.jpg?20261212191250",
-      "excerpt": "Manchester City and Chelsea shared a remarkable 3-3 draw at the Etihad as Enzo Maresca was denied victory over the side he left just under a year ago.",
-      "published_label": "12 December 2026 · 20:00",
-      "published_iso": "2026-12-12T20:00:00+00:00",
-      "byline": "Laura Hunter",
-      "body": [
-        "Manchester City and Chelsea shared a remarkable 3-3 draw at the Etihad as Enzo Maresca was denied victory over the side he left just under a year ago.",
-        "The Italian's Chelsea exit was far from amicable in January and that narrative dominated the build-up to a game that felt multi-layered even before kick off. For much of it, Xabi Alonso had the tactical upperhand. But the flashpoints were plentiful as VAR once again took centre stage.",
-        "Levi Colwill scored the opener from a clever free-kick routine as City were outplayed in every phase of a first half dominated by the energy of the visitors. \"It's as good as it's been under Alonso in a 45 minutes of football,\" raved Sky Sports' Gary Neville at the break.",
-        "But when Maresca initiated Plan B, Chelsea briefly crumbled. City scored twice in 10 second-half minutes to turn the game on its head, Erling Haaland slamming home from Jeremy Doku's cross before Iliman Ndiaye, only introduced at half time, benefited from the genius of Elliot Anderson to grab his first goal for the club. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺"
-      ]
-    },
-    {
-      "slug": "13623065",
-      "title": "West Ham beat managerless Bristol City",
-      "url": "https://www.skysports.com/football/video/13623065/west-ham-2-0-bristol-city-championship-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-west-ham-bristol-city_7431434.jpg?20261212170244",
-      "excerpt": "Highlights of the Sky Bet Championship game between West Ham and Bristol City",
-      "published_label": "12 December 2026 · 17:15",
-      "published_iso": "2026-12-12T17:15:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Highlights of the Sky Bet Championship game between West Ham and Bristol City"
-      ]
-    },
-    {
-      "slug": "13622310",
-      "title": "Pochettino embracing Man Utd chaos as signs of progress emerge",
-      "url": "https://www.skysports.com/football/news/13622310/mauricio-pochettino-how-man-utd-boss-is-embracing-chaos-and-showing-signs-of-progress-amid-fan-unrest",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-reporter-notebook_7429586.jpg?20261210122016",
-      "excerpt": "At Manchester United, where chaos has become routine, Mauricio Pochettino is embracing the pressure.",
-      "published_label": "11 December 2026 · 12:00",
-      "published_iso": "2026-12-11T12:00:00+00:00",
-      "byline": "Danyal Khan",
-      "body": [
-        "At Manchester United, where chaos has become routine, Mauricio Pochettino is embracing the pressure.",
-        "His handling of last Saturday's protests, engaging directly with supporters demanding change before guiding United to an encouraging performance against Coventry, offered another glimpse of why he could be the right man to lead the club forward. Transfer Centre LIVE! | Man Utd news & transfers 🔴 Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
-        "Those inside Carrington have already been impressed by his leadership, both with the players and the wider staff.",
-        "Pochettino has spoken openly about the need to improve the atmosphere and culture around the training ground. Crucially, he appears determined to take responsibility for the challenges facing the club, both on and off the pitch."
-      ]
-    },
-    {
-      "slug": "13622403",
-      "title": "The top FIVE songs sung at the World Darts at Ally Pally!",
-      "url": "https://www.skysports.com/football/video/13622403/world-darts-top-five-songs-that-fans-sing-at-ally-pally",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/sky-sports-world-darts-songs_7429741.jpg?20261210150318",
-      "excerpt": "Sky Sports Johnny McCann takes us through the five songs that fans sing at the World Darts Championships at Alexandra Palace.",
-      "published_label": "10 December 2026 · 14:54",
-      "published_iso": "2026-12-10T14:54:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Sky Sports Johnny McCann takes us through the five songs that fans sing at the World Darts Championships at Alexandra Palace."
+        "The top stories and transfer rumours from Monday's newspapers... PREMIER LEAGUE",
+        "Bryan Robson's has warned Man United's players that they are in a relegation dogfight - Daily Mail Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW",
+        "Dario Osorio's loan move to Crystal Palace is set to become permanent after a conditional obligation to buy in his deal was triggered - Evening Standard",
+        "Chelsea star Jordan Henderson has reportedly been fined for speeding on his way to a Premier League match last season - Daily Mail EFL"
       ]
     }
   ]
