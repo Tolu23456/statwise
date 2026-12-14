@@ -1,10 +1,68 @@
 {
-  "synced_at": "2026-12-13T23:48:32+00:00",
+  "synced_at": "2026-12-14T14:06:48+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13623721",
+      "title": "Should Everton have been awarded late penalty at Brighton?",
+      "url": "https://www.skysports.com/football/video/13623721/ref-watch-should-everton-have-been-awarded-a-late-penalty-at-brighton",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13623656",
+      "title": "'I don't think so' - Maresca says Man City charges NOT affecting players",
+      "url": "https://www.skysports.com/football/video/13623656/manchester-city-latest-enzo-maresca-says-charges-are-not-affecting-his-players",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13623706",
+      "title": "'It was a foul!' - Should Man City's equaliser vs Chelsea have stood?",
+      "url": "https://www.skysports.com/football/video/13623706/ref-watch-should-man-citys-equaliser-against-chelsea-have-stood",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13593377",
+      "title": "Man City guilty - what happens now and who decides?",
+      "url": "https://www.skysports.com/football/news/13593377/man-city-premier-league-charges-appeal-process-punishment-hearing-and-what-happens-now-after-guilty-verdict",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13622350",
+      "title": "Man Utd sink deeper into trouble after defeat at bottom club Palace",
+      "url": "https://www.skysports.com/football/news/13622350/crystal-palace-2-1-man-utd-jean-philippe-mateta-double-condemns-pochettinos-side-to-defeat-as-palace-claim-vital-win",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
     {
       "slug": "13623290",
       "title": "Burnham criticised PL rules two days after meeting Man City officials",
@@ -32,17 +90,6 @@
       "slug": "13623414",
       "title": "Arsenal lift the mood at the Emirates as Villa finally flex their muscles",
       "url": "https://www.skysports.com/football/news/13623414/arsenal-lift-the-mood-at-the-emirates-as-aston-villa-finally-flex-their-muscles-premier-league-hits-and-misses",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13622350",
-      "title": "Man Utd sink deeper into trouble after defeat at bottom club Palace",
-      "url": "https://www.skysports.com/football/news/13622350/crystal-palace-2-1-man-utd-jean-philippe-mateta-double-condemns-pochettinos-side-to-defeat-as-palace-claim-vital-win",
       "source": "Sky Sports",
       "image": "",
       "excerpt": "",
@@ -305,17 +352,6 @@
       "byline": ""
     },
     {
-      "slug": "13550693",
-      "title": "How to watch EFL live on Sky Sports",
-      "url": "https://www.skysports.com/football/news/13550693/live-efl-2026-27-fixtures-on-sky-sports-championship-league-one-league-two-games-dates-kick-off-times",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
       "slug": "13621598",
       "title": "Burnley strike in stoppage-time to hold Southampton",
       "url": "https://www.skysports.com/football/news/13621598/southampton-1-1-burnley-zeki-amdouni-earns-a-point-for-the-clarets-with-stoppage-time-strike",
@@ -453,162 +489,135 @@
       "kind": "video"
     },
     {
-      "slug": "13621093",
-      "title": "Man Utd face trip to Chelsea in FA Cup third round",
-      "url": "https://www.skysports.com/football/news/13621093/fa-cup-third-round-draw-man-utd-face-chelsea-liverpool-go-to-nottingham-forest-and-non-league-barrow-get-premier-league-opponents",
+      "slug": "13623659",
+      "title": "Is Rangers' Scottish League Cup triumph the start of a new era?",
+      "url": "https://www.skysports.com/football/news/13623659/rangers-end-wait-for-silverware-is-league-cup-final-glory-just-the-beginning-of-a-new-era-for-derek-mcinnes-side",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-rangers-minsu-kim_7432923.jpg?20261214120811",
+      "excerpt": "Rangers ended their three-year wait for silverware as they extended their unbeaten run to 18 games, but can they turn their current dominance into something special?",
+      "published_label": "14 December 2026 · 13:29",
+      "published_iso": "2026-12-14T13:29:00+00:00",
+      "byline": "Alison Conroy",
+      "body": [
+        "Rangers ended their three-year wait for silverware as they extended their unbeaten run to 18 games, but can they turn their current dominance into something special?",
+        "Goals from Djeidi Gassama, Minsu Kim and Ryan Naderi secured a 3-1 win over Hibernian at Hampden Park as Derek McInnes delivered silverware at the first time of asking, having succeeded Danny Röhl in the summer.",
+        "It is Rangers' first trophy since winning the same competition in the 2023-24 season and just their fourth piece of major silverware in the past 15 years. Rangers beat Hibs in League Cup final to end three-year trophy wait Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract",
+        "While McInnes insists they would be \"foolish\" to get carried away by one success, the manager does hope it is the \"start of an era\" for the Ibrox club."
+      ]
     },
     {
-      "slug": "13621277",
-      "title": "Who is in line to replace Jason Wilcox at Old Trafford?",
-      "url": "https://www.skysports.com/football/video/13621277/transfer-talk-podcast-who-is-in-line-to-replace-jason-wilcox-at-old-trafford",
+      "slug": "13623738",
+      "title": "Are Man Utd going backwards under Pochettino?",
+      "url": "https://www.skysports.com/football/video/13623738/analysis-are-manchester-utd-going-backwards-under-mauricio-pochettino",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13621271",
-      "title": "Could Arsenal add both Madrid's Endrick and Leipzig's Nusa in January?",
-      "url": "https://www.skysports.com/football/video/13621271/can-arsenal-attract-both-endrick-and-antonio-nusa-in-january",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13623571",
-      "title": "Bellingham aids Real twice in their FIVE goal thriller!",
-      "url": "https://www.skysports.com/football/video/13623571/jude-bellingham-produces-two-perfect-assists-to-aid-real-madrid-in-their-five-goal-thriller",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-bellingham_7432582.jpg?20261213231217",
-      "excerpt": "Jude Bellingham sets up Arda Guler and Vinicius Jr. perfectly to produce two stunners in the Real Madrid match against Osasuna.",
-      "published_label": "13 December 2026 · 23:06",
-      "published_iso": "2026-12-13T23:06:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-pochettino-mauricio_7432959.jpg?20261214123049",
+      "excerpt": "Sky Sports' senior football journalist Peter Smith take a closer look at the statistics that suggest Mauricio Pochettino still has much to do to turn around the fortunes of Manchester United.",
+      "published_label": "14 December 2026 · 12:20",
+      "published_iso": "2026-12-14T12:20:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Jude Bellingham sets up Arda Guler and Vinicius Jr. perfectly to produce two stunners in the Real Madrid match against Osasuna."
+        "Sky Sports' senior football journalist Peter Smith take a closer look at the statistics that suggest Mauricio Pochettino still has much to do to turn around the fortunes of Manchester United."
       ]
     },
     {
-      "slug": "13623564",
-      "title": "Real fire FIVE past Osasuna to claim La Liga win!",
-      "url": "https://www.skysports.com/football/video/13623564/real-madrid-5-0-osasuna-la-liga-highlights",
+      "slug": "13623707",
+      "title": "Merson: Keeping Man Utd up isn't hard - I could do it for free!",
+      "url": "https://www.skysports.com/football/news/13623707/keeping-man-utd-in-premier-league-isnt-as-hard-as-mauricio-pochettino-claims-says-paul-merson",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-real-madrid_7432565.jpg?20261213225211",
-      "excerpt": "Highlights of the La Liga match between Real Madrid and Osasuna.",
-      "published_label": "13 December 2026 · 23:00",
-      "published_iso": "2026-12-13T23:00:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-merson-says_7432937.jpg?20261214121312",
+      "excerpt": "Sky Sports' Paul Merson believes keeping Manchester United in the Premier League is not difficult and that he could guide them to safety.",
+      "published_label": "14 December 2026 · 12:15",
+      "published_iso": "2026-12-14T12:15:00+00:00",
+      "byline": "Paul Merson",
+      "body": [
+        "Sky Sports' Paul Merson believes keeping Manchester United in the Premier League is not difficult and that he could guide them to safety.",
+        "Mauricio Pochettino's early tenure took another major bump in the road with a defeat to 20th-placed Crystal Palace , meaning United sit level on points with them and risk being bottom on Christmas Day if they lose to Arsenal on Sunday, live on Sky Sports . Only four teams in Premier League history have ever stayed up in such a position.",
+        "Pochettino insisted after the defeat at Selhurst Park that his side were \"good enough\" to avoid relegation , but Merson says the comments try to change the narrative around survival to make it look like a greater achievement. Worse under Poch? Man Utd's stats declining as problems ramp up Man Utd news & transfers 🔴 | Man Utd fixtures & scores Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
+        "\"You're making out it's going to be a feat if you keep this team up. It isn't,\" said Merson."
+      ]
+    },
+    {
+      "slug": "13623699",
+      "title": "Earps always makes headlines - was this one justified?",
+      "url": "https://www.skysports.com/football/news/13623699/mary-earps-looked-unimpressed-by-london-city-lionesses-display-in-humbling-defeat-to-chelsea-she-had-a-point",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-mary-earps-london-city-lionesses_7432857.jpg?20261214111329",
+      "excerpt": "Sky Sports columnist Laura Hunter analyses the big talking points from the sixth round of Women's Super League matches, bringing you closer to the key stories at the heart of the women's game. Maestre must choose a No 1 and stick by his dec…",
+      "published_label": "14 December 2026 · 12:00",
+      "published_iso": "2026-12-14T12:00:00+00:00",
+      "byline": "Laura Hunter",
+      "body": [
+        "Sky Sports columnist Laura Hunter analyses the big talking points from the sixth round of Women's Super League matches, bringing you closer to the key stories at the heart of the women's game. Maestre must choose a No 1 and stick by his decision",
+        "The flashes of Mary Earps looking despondent on the London City Lionesses bench as her side shipped five goals in a humbling defeat to Chelsea at the weekend told the story. Her expressive disappointment was not hidden. Earps is not known for subtlety.",
+        "This is a goalkeeper whose success during her peak years with England was built on defiance. She consistently challenged narratives: assumptions about whether she was good enough or had the mentality to stick it out. Ultimately, she conquered those demons, helping England become European champions and making herself a much-celebrated household name.",
+        "Of course, the 33-year-old has made non-sporting headlines since, criticised for pulling out of England selection on the eve of a major tournament and then publishing a tell-all book a few months later that revealed what many believed were dressing-room secrets best kept in the dressing room."
+      ]
+    },
+    {
+      "slug": "13623724",
+      "title": "Inter willing to let Stones leave after just six months",
+      "url": "https://www.skysports.com/football/news/13623724/john-stones-transfer-news-inter-milan-willing-to-let-former-man-city-defender-leave-in-january-after-just-six-months",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/08/768x432/skysports-john-stones-inter_7328637.jpg?20260822194445",
+      "excerpt": "Inter Milan are willing to let John Stones leave in January, just six months after the England international joined the Italian club on a free transfer from Manchester City.",
+      "published_label": "14 December 2026 · 11:45",
+      "published_iso": "2026-12-14T11:45:00+00:00",
+      "byline": "Lyall Thomas and Rob Dorsett",
+      "body": [
+        "Inter Milan are willing to let John Stones leave in January, just six months after the England international joined the Italian club on a free transfer from Manchester City.",
+        "Sky Sports News understands the 32-year-old centre-back is being offered to Premier League clubs ahead of the winter transfer window.",
+        "It is not yet known which clubs are interested in Stones, although several Premier League sides are exploring options to strengthen their central defence next month. Transfer Centre LIVE! | Latest on YOUR PL club! Premier League fixtures & scores | FREE PL highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
+        "Stones has endured a difficult start to life in Italy, making just six Serie A appearances since joining Inter in July after his Manchester City contract expired."
+      ]
+    },
+    {
+      "slug": "13623711",
+      "title": "Should VAR have overturned Arsenal's first penalty against Bournemouth?",
+      "url": "https://www.skysports.com/football/video/13623711/ref-watch-should-var-have-overturned-arsenals-first-penalty-against-bournemouth",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-ref-watch-tzolis_7432879.jpg?20261214112921",
+      "excerpt": "The Ref Watch panel discuss whether VAR should have overturned Arsenal's first penalty against Bournemouth.",
+      "published_label": "14 December 2026 · 11:24",
+      "published_iso": "2026-12-14T11:24:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Highlights of the La Liga match between Real Madrid and Osasuna."
+        "The Ref Watch panel discuss whether VAR should have overturned Arsenal's first penalty against Bournemouth."
       ]
     },
     {
-      "slug": "13623567",
-      "title": "McTominay strike rescues Napoli a point against Milan",
-      "url": "https://www.skysports.com/football/video/13623567/napoli-1-1-ac-milan-serie-a-highlights",
+      "slug": "13623661",
+      "title": "Worse under Poch? Man Utd's stats are declining as problems ramp up",
+      "url": "https://www.skysports.com/football/news/13623661/manchester-united-worse-under-mauricio-pochettino-key-stats-declining-as-problems-ramp-up-after-crystal-palace-defeat",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-scott-mctominay_7432572.jpg?20261213225754",
-      "excerpt": "Highlights of the Serie A match between Napoli and AC Milan.",
-      "published_label": "13 December 2026 · 22:54",
-      "published_iso": "2026-12-13T22:54:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-utd-harry-maguire_7433006.jpg?20261214133627",
+      "excerpt": "New manager bounce? Man Utd have slumped to joint-bottom of the Premier League and have regressed in key stats at both ends of the pitch since Mauricio Pochettino's arrival.",
+      "published_label": "14 December 2026 · 09:46",
+      "published_iso": "2026-12-14T09:46:00+00:00",
+      "byline": "Peter Smith",
       "body": [
-        "Highlights of the Serie A match between Napoli and AC Milan."
+        "New manager bounce? Man Utd have slumped to joint-bottom of the Premier League and have regressed in key stats at both ends of the pitch since Mauricio Pochettino's arrival.",
+        "The Argentine has walked into a storm - but it's only got worse in the three weeks since his first game.",
+        "Jason Wilcox's exit as director of football and fan protests in that period reflect the wide-ranging problems at United. Pochettino has also understandably called for time and patience to turn the ship around, pointing to deeper changes he must implement.",
+        "Optimistic observers may have spotted some encouraging signs during the early days of his tenure. Crumbs of comfort to cling onto until the January transfer window."
       ]
     },
     {
-      "slug": "13623562",
-      "title": "Gouiri double seals Marseille win over Lyon",
-      "url": "https://www.skysports.com/football/video/13623562/lyon-1-2-marseille-ligue-1-highlights",
+      "slug": "13550693",
+      "title": "How to watch EFL live on Sky Sports",
+      "url": "https://www.skysports.com/football/news/13550693/live-efl-2026-27-fixtures-on-sky-sports-championship-league-one-league-two-games-dates-kick-off-times",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-marseille_7432560.jpg?20261213224232",
-      "excerpt": "Highlights of the Ligue 1 match between Lyon and Marseille.",
-      "published_label": "13 December 2026 · 22:36",
-      "published_iso": "2026-12-13T22:36:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Highlights of the Ligue 1 match between Lyon and Marseille."
-      ]
-    },
-    {
-      "slug": "13623511",
-      "title": "Poch: Man Utd 'good enough' to stay up despite dropping joint-bottom",
-      "url": "https://www.skysports.com/football/news/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-bruno-fernandes-manchester-united_7432458.jpg?20261213210402",
-      "excerpt": "Manchester United head coach Mauricio Pochettino was forced to insist his squad was \"good enough\" to stay up despite falling to joint-bottom of the Premier League following a 2-1 defeat at Crystal Palace.",
-      "published_label": "13 December 2026 · 22:36",
-      "published_iso": "2026-12-13T22:36:00+00:00",
-      "byline": "Ron Walker",
-      "body": [
-        "Manchester United head coach Mauricio Pochettino was forced to insist his squad was \"good enough\" to stay up despite falling to joint-bottom of the Premier League following a 2-1 defeat at Crystal Palace.",
-        "With their first defeat to a side bottom of the league in nearly six years and now enduring their worst season after 15 games in 86 years, Pochettino was defiant in his defence of his squad's quality.",
-        "Despite the number of chances they created, United could not take issue with handing Palace a first win in eight games and only a second at home all season, such was their wastefulness in front of goal and porousness defensively. Crystal Palace 2-1 Man Utd - Match report and highlights Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
-        "Despite his optimism, the beleaguered boss did admit, though, that reinforcements will be needed in January as his current side are \"not performing\" to help them stave off an unthinkable drop into the Championship."
-      ]
-    },
-    {
-      "slug": "13623559",
-      "title": "Bayern suffer first Bundesliga defeat at Hoffenheim!",
-      "url": "https://www.skysports.com/football/video/13623559/hoffenheim-3-1-bayern-munich-bundesliga-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-hoffenheim_7432556.jpg?20261213223016",
-      "excerpt": "Highlights of the Bundesliga game between Hoffenheim and Bayern Munich.",
-      "published_label": "13 December 2026 · 22:24",
-      "published_iso": "2026-12-13T22:24:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Highlights of the Bundesliga game between Hoffenheim and Bayern Munich."
-      ]
-    },
-    {
-      "slug": "13623556",
-      "title": "Poch: Playing for Man Utd is difficult...something needs to change",
-      "url": "https://www.skysports.com/football/video/13623556/mauricio-pochettino-playing-for-man-utd-is-difficult-something-needs-to-change",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-poch_7432545.jpg?20261213221657",
-      "excerpt": "Mauricio Pochettino reacts to Manchester United's Premier League loss to Crystal Palace, leaving them 19th in the table.",
-      "published_label": "13 December 2026 · 22:11",
-      "published_iso": "2026-12-13T22:11:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Mauricio Pochettino reacts to Manchester United's Premier League loss to Crystal Palace, leaving them 19th in the table."
-      ]
-    },
-    {
-      "slug": "13623544",
-      "title": "Papers: Man Utd legend says players are in a relegation dogfight",
-      "url": "https://www.skysports.com/football/transfer-paper-talk/13623544/manchester-united-legend-bryan-robson-says-the-players-are-in-a-relegation-dogfight-paper-talk",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
-      "excerpt": "The top stories and transfer rumours from Monday's newspapers... PREMIER LEAGUE",
-      "published_label": "12 December 2026 · 22:10",
-      "published_iso": "2026-12-12T22:10:00+00:00",
+      "image": "https://e0.365dm.com/26/06/2048x1152/skysports-efl-efl-fixtures_7277457.jpg?20260619075719",
+      "excerpt": "Ready for the new EFL season? Every opening game across the Championship, League One and League is live on Sky Sports this weekend. Matches will be broadcast live across Sky Sports main channels or on Sky Sports+ Every EFL match which is sh…",
+      "published_label": "11 August 2026 · 13:00",
+      "published_iso": "2026-08-11T13:00:00+00:00",
       "byline": "Sky Sports",
       "body": [
-        "The top stories and transfer rumours from Monday's newspapers... PREMIER LEAGUE",
-        "Bryan Robson's has warned Man United's players that they are in a relegation dogfight - Daily Mail Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW",
-        "Dario Osorio's loan move to Crystal Palace is set to become permanent after a conditional obligation to buy in his deal was triggered - Evening Standard",
-        "Chelsea star Jordan Henderson has reportedly been fined for speeding on his way to a Premier League match last season - Daily Mail EFL"
+        "Ready for the new EFL season? Every opening game across the Championship, League One and League is live on Sky Sports this weekend. Matches will be broadcast live across Sky Sports main channels or on Sky Sports+ Every EFL match which is shown on Sky Sports will also be available on the Sky Sports app 📱. Non-Sky customers can watch the EFL with flexible contract offers on NOW",
+        "More than 1,000 games across the EFL, Carabao Cup and EFL Trophy will be broadcast on Sky Sports throughout the 26/27 season and every one of the 72 EFL clubs will be featured live on Sky more than 20 times .",
+        "Keep track below of all the confirmed live EFL games on Sky Sports, with selections announced up to January 9 2027. Championship fixtures | League One fixtures | League Two fixtures Championship latest news and transfers Essential EFL podcast - download and subscribe December live EFL games",
+        "Saturday 19 (all 12.30pm kick-off) Birmingham vs West Ham, Swansea vs Preston, Watford vs Bolton L1: Barnsley vs Huddersfield, Sheffield Wednesday vs Luton L2: Colchester vs Fleetwood, Northampton vs Exeter"
       ]
     }
   ]
