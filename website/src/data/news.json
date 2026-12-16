@@ -1,10 +1,91 @@
 {
-  "synced_at": "2026-12-15T11:27:31+00:00",
+  "synced_at": "2026-12-16T05:57:34+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13623730",
+      "title": "Peterborough 1-4 Notts County",
+      "url": "https://www.skysports.com/football/news/13623730/peterborough-1-4-notts-county",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13624271",
+      "title": "Colchester 2-1 Port Vale",
+      "url": "https://www.skysports.com/football/video/13624271/colchester-united-2-1-port-vale-league-two-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13624270",
+      "title": "Peterborough 1-4 Notts County",
+      "url": "https://www.skysports.com/football/video/13624270/peterborough-united-1-4-notts-county-league-one-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13623731",
+      "title": "Doncaster 1-0 Oxford",
+      "url": "https://www.skysports.com/football/news/13623731/doncaster-1-0-oxford",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13623732",
+      "title": "Barnsley 1-1 MK Dons",
+      "url": "https://www.skysports.com/football/news/13623732/barnsley-1-1-mk-dons",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13624269",
+      "title": "Doncaster 1-0 Oxford",
+      "url": "https://www.skysports.com/football/video/13624269/doncaster-rovers-1-0-oxford-united-league-one-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13624268",
+      "title": "Barnsley 1-1 MK Dons",
+      "url": "https://www.skysports.com/football/video/13624268/barnsley-1-1-mk-dons-league-one-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
     {
       "slug": "13623971",
       "title": "Last-minute penalty and red card chaos in LaLiga",
@@ -16,17 +97,6 @@
       "published_iso": "",
       "byline": "",
       "kind": "video"
-    },
-    {
-      "slug": "13623728",
-      "title": "Carabao Cup talking points: Man City must be aware of Bradford cupset",
-      "url": "https://www.skysports.com/football/news/13623728/man-city-must-avoid-cupset-against-bradford-and-an-opportunity-everton-cannot-miss-carabao-cup-talking-points",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
     },
     {
       "slug": "13623680",
@@ -419,197 +489,131 @@
       "byline": ""
     },
     {
-      "slug": "13621154",
-      "title": "CL talking points: Lewis-Skelly must play for Arsenal, can Barcola make amends?",
-      "url": "https://www.skysports.com/football/news/13621154/champions-league-talking-points-arsenal-must-turn-to-myles-lewis-skelly-and-can-liverpools-bradley-barcola-make-amends-for-his-chelsea-red",
+      "slug": "13624273",
+      "title": "'He's top of their wish list' - Ornstein provides update on Arsenal's Nusa pursuit",
+      "url": "https://www.skysports.com/football/video/13624273/hes-top-of-their-arsenals-wishlist-david-ornstein-provides-update-on-mikel-artetas-sides-pursuit-for-antonio-nusa",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13621576",
-      "title": "Moylan scores again as Cardiff hold West Brom",
-      "url": "https://www.skysports.com/football/news/13621576/west-brom-1-1-cardiff-jack-moylan-scores-again-as-bluebirds-hold-baggies",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13621751",
-      "title": "'We were so good' - Poch talks approach against RB Leipzig",
-      "url": "https://www.skysports.com/football/video/13621751/man-utds-head-coach-mauricio-pochettino-talks-approach-against-rb-leipzig-we-were-so-good",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13621568",
-      "title": "Sheff Utd late show denies Millwall",
-      "url": "https://www.skysports.com/football/news/13621568/millwall-2-2-sheffield-united-ollie-arblaster-and-japhet-tanganga-net-as-blades-battle-back-for-a-point",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13621468",
-      "title": "Late PSG leveller denies Villa memorable win",
-      "url": "https://www.skysports.com/football/news/13621468/aston-villa-1-1-psg-willian-pacho-denies-villa-win-late-on-as-champions-league-holders-rescue-a-point-at-villa-park",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-psg-villa_7428282.jpg?20261208220438",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13621553",
-      "title": "December 8th - Open door eight of the Sky Sports Advent Calendar",
-      "url": "https://www.skysports.com/football/video/13621553/december-8th-open-door-number-eight-of-the-sky-sports-advent-calendar",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13624044",
-      "title": "‘Football’s more than just 22 players’ - Bolton fan's heartwarming video goes VIRAL",
-      "url": "https://www.skysports.com/football/video/13624044/bolton-wanderers-fan-discusses-his-heartwarming-viral-video",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-bolton_7433659.jpg?20261215112314",
-      "excerpt": "Bolton fan Craig Anthony discusses his heartwarming viral video about re-finding his love of going to watch his club with his son after the death of his father.",
-      "published_label": "15 December 2026 · 11:05",
-      "published_iso": "2026-12-15T11:05:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-nusa-arsenal_7434189.jpg?20261215235958",
+      "excerpt": "Speaking on Paper Talk, David Ornstein revealed Antonio Nusa is on top of Arsenal's Wishlist for attacking reinforcement.",
+      "published_label": "15 December 2026 · 23:13",
+      "published_iso": "2026-12-15T23:13:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Bolton fan Craig Anthony discusses his heartwarming viral video about re-finding his love of going to watch his club with his son after the death of his father."
+        "Speaking on Paper Talk, David Ornstein revealed Antonio Nusa is on top of Arsenal's Wishlist for attacking reinforcement."
       ]
     },
     {
-      "slug": "13624032",
-      "title": "'Dundee need a different voice' - Pressley's shock resignation as head coach",
-      "url": "https://www.skysports.com/football/news/13624032/steven-pressley-resigns-from-dundee-head-coach-role-after-kilmarnock-defeat-in-scottish-premiership",
+      "slug": "13624265",
+      "title": "Stones? Abraham? Richarlison? Man Utd's January transfer shortlist assessed!",
+      "url": "https://www.skysports.com/football/video/13624265/man-utds-january-shortlist-assessed-by-the-transfer-talk-podcast",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-steven-pressley_7431631.jpg?20261212192318",
-      "excerpt": "Steven Pressley has stepped down as Dundee head coach, saying the club need \"a different voice, fresh energy and a new perspective\".",
-      "published_label": "15 December 2026 · 10:49",
-      "published_iso": "2026-12-15T10:49:00+00:00",
-      "byline": "Sahil Jaidka",
-      "body": [
-        "Steven Pressley has stepped down as Dundee head coach, saying the club need \"a different voice, fresh energy and a new perspective\".",
-        "The club said they \"reluctantly\" accepted his resignation following talks after Saturday's 3-1 defeat to Kilmarnock .",
-        "David Longwell, the club's technical manager, will take interim charge as the search for a permanent successor begins. Scottish Premiership fixtures | Table | Live on Sky Sports Got Sky? Watch Scottish Premiership games on your phone Not got Sky? Stream Scottish Premiership games flexibly on your phone",
-        "Pressley was appointed in the summer of 2025, joining from Brentford where he was head of individual player development, and led the club to eighth in his first season, and they went one better during the campaign that followed."
-      ]
-    },
-    {
-      "slug": "13623951",
-      "title": "'We gave Hull a Christmas gift!' - De Zerbi critical of Spurs errors",
-      "url": "https://www.skysports.com/football/video/13623951/roberto-de-zerbi-we-gave-hull-a-christmas-gift",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-dezerbi-de-zerbi_7433461.jpg?20261214234205",
-      "excerpt": "Speaking after the 2-0 defeat to Hull City in the Premier League, Spurs boss Roberto De Zerbi suggested that his side gave Hull an early Christmas gift with both goals being mistakes.",
-      "published_label": "14 December 2026 · 23:27",
-      "published_iso": "2026-12-14T23:27:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-utd-transfers_7434153.jpg?20261215224110",
+      "excerpt": "Speaking on the Transfer Talk Podcast, Julien Laurens and Dharmesh Sheth assess Manchester United's January shortlist.",
+      "published_label": "15 December 2026 · 22:22",
+      "published_iso": "2026-12-15T22:22:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Speaking after the 2-0 defeat to Hull City in the Premier League, Spurs boss Roberto De Zerbi suggested that his side gave Hull an early Christmas gift with both goals being mistakes."
+        "Speaking on the Transfer Talk Podcast, Julien Laurens and Dharmesh Sheth assess Manchester United's January shortlist."
       ]
     },
     {
-      "slug": "13623943",
-      "title": "Carra says Spurs not ready to push on as De Zerbi laments Christmas 'gift'",
-      "url": "https://www.skysports.com/football/news/13623943/roberto-de-zerbi-says-tottenham-gave-hull-a-big-gift-for-christmas-after-errors-from-antonin-kinsky-and-mohammed-kudus",
+      "slug": "13624259",
+      "title": "'The new Cantona!?' - Given gives BOLD Cherki comparison to PL Hall of Famer",
+      "url": "https://www.skysports.com/football/video/13624259/shay-given-gives-bold-rayan-cherki-comparison-to-premier-league-hall-of-famer-eric-cantona",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-tottenham-spurs-rodrigo-bentancur_7433452.jpg?20261214230356",
-      "excerpt": "Roberto De Zerbi says Tottenham gave Hull City a \"big gift for Christmas\" after errors from Antonin Kinsky and Mohammed Kudus led to both goals in the 2-0 win for the Tigers.",
-      "published_label": "14 December 2026 · 22:31",
-      "published_iso": "2026-12-14T22:31:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Roberto De Zerbi says Tottenham gave Hull City a \"big gift for Christmas\" after errors from Antonin Kinsky and Mohammed Kudus led to both goals in the 2-0 win for the Tigers.",
-        "Hull found their opener in the 10th minute when Kinsky diverted Matt Crooks' cross into the back of the net at the near post before a bizarre handball from Kudus allowed Oli McBurnie to double the lead from the spot.",
-        "Spurs pushed to get back into the game with 80 per cent possession on the evening, the most they have had in seven years, but were regularly thwarted by another trademark stoic defensive performance from Sergej Jakirovic's side. Hull 2-0 Tottenham - Match report & highlights As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "\"It's disappointing because we have made a big, big gift for Christmas to Hull City. We played very well for 90 minutes but we conceded two goals, both completely gifts,\" De Zerbi told Sky Sports."
-      ]
-    },
-    {
-      "slug": "13623941",
-      "title": "'O'Hara's never looked so good!' - McBurnie explains Hull's hilarious mask celebs",
-      "url": "https://www.skysports.com/football/video/13623941/oli-mcburnie-explains-hulls-hilarious-jamie-ohara-celebration-in-spurs-win",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-hull-city-mcburnie_7433433.jpg?20261214223205",
-      "excerpt": "Speaking to Jamie Carragher and the rest of the MNF studio, Hull City striker Oli McBurnie explained how they came in to possession of a Jamie O'Hara mask.",
-      "published_label": "14 December 2026 · 22:23",
-      "published_iso": "2026-12-14T22:23:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-given-cherki_7434143.jpg?20261215222754",
+      "excerpt": "Shay Given gives bold Rayan Cherki comparison to Premier League Hall of Famer Eric Cantona after his Player-of-the-Match performance against Bradford in League Cup.",
+      "published_label": "15 December 2026 · 22:14",
+      "published_iso": "2026-12-15T22:14:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Speaking to Jamie Carragher and the rest of the MNF studio, Hull City striker Oli McBurnie explained how they came in to possession of a Jamie O'Hara mask."
+        "Shay Given gives bold Rayan Cherki comparison to Premier League Hall of Famer Eric Cantona after his Player-of-the-Match performance against Bradford in League Cup."
       ]
     },
     {
-      "slug": "13623935",
-      "title": "Hull move sixth with big win over wasteful Spurs",
-      "url": "https://www.skysports.com/football/video/13623935/hull-city-2-0-spurs-premier-league-highlights",
+      "slug": "13624253",
+      "title": "How much is available & will they sell to buy? Man Utd transfer questions answered!",
+      "url": "https://www.skysports.com/football/video/13624253/man-utds-big-transfer-questions-answered-how-much-money-do-they-have-and-will-they-sell-to-buy",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-hull-city-spurs_7433420.jpg?20261214221429",
-      "excerpt": "FREE TO WATCH: Highlights from Hull City’s match against Tottenham Hotspur in the Premier League.",
-      "published_label": "14 December 2026 · 22:09",
-      "published_iso": "2026-12-14T22:09:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-utd-transfers_7434161.jpg?20261215224830",
+      "excerpt": "Speaking on the Transfer Talk Podcast, Dharmesh Sheth and Julien Laurens discuss how many new signings are required at Old Trafford, how much money is available and whether they'll look to sell any of the current squad.",
+      "published_label": "15 December 2026 · 22:03",
+      "published_iso": "2026-12-15T22:03:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "FREE TO WATCH: Highlights from Hull City’s match against Tottenham Hotspur in the Premier League."
+        "Speaking on the Transfer Talk Podcast, Dharmesh Sheth and Julien Laurens discuss how many new signings are required at Old Trafford, how much money is available and whether they'll look to sell any of the current squad."
       ]
     },
     {
-      "slug": "13623900",
-      "title": "Carra: Man Utd must stop trying to play like a top team away from home",
-      "url": "https://www.skysports.com/football/news/13623900/manchester-united-have-got-to-stop-playing-like-a-top-team-away-from-home-and-need-to-play-like-a-relegation-side-says-jamie-carragher",
+      "slug": "13623735",
+      "title": "Colchester 2-1 Port Vale",
+      "url": "https://www.skysports.com/football/news/13623735/colchester-2-1-port-vale",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-utd-palace_7432417.jpg?20261213200955",
-      "excerpt": "Jamie Carragher says Manchester United have to stop trying to play like a top team away from home if they are to improve their form after they lost at bottom club Crystal Palace to remain in the relegation zone.",
-      "published_label": "14 December 2026 · 20:04",
-      "published_iso": "2026-12-14T20:04:00+00:00",
-      "byline": "Jamie Carragher",
-      "body": [
-        "Jamie Carragher says Manchester United have to stop trying to play like a top team away from home if they are to improve their form after they lost at bottom club Crystal Palace to remain in the relegation zone.",
-        "United were beaten 2-1 by the Eagles to remain in 19th place, with Mauricio Pochettino's side now the only Premier League team this season to not win a game on the road.",
-        "In a deep dive into United's defensive style on Monday Night Football, Carragher highlighted how Pochettino's side are trying to play like top teams Arsenal and Manchester City when they haven't got defenders that are good enough. Transfer Centre LIVE! | Man Utd news & transfers 🔴 Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
-        "\"They have to change the mentality away from home,\" said Carragher. \"And what I mean by that is the manager."
-      ]
-    },
-    {
-      "slug": "13623895",
-      "title": "Carra dissects Man Utd's away form - and explains what needs to change",
-      "url": "https://www.skysports.com/football/video/13623895/jamie-carragher-on-man-utd-away-games-they-cant-keep-playing-like-a-top-team",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-carragher-jamie-mauricio_7433318.jpg?20261214200149",
-      "excerpt": "Jamie Carragher believes Mauricio Pochettino has to change the mentality when Manchester United play away, stating they need to stop playing like they're a top team and instead like they're in a relegation fight.",
-      "published_label": "14 December 2026 · 19:51",
-      "published_iso": "2026-12-14T19:51:00+00:00",
+      "image": "https://e0.365dm.com/23/01/2048x1152/skysports-efl-league-two-gholam_6025971.jpg?20230116150032",
+      "excerpt": "Colchester moved three points clear of the League Two relegation zone with an impressive 2-1 home win over promotion hopefuls Port Vale.",
+      "published_label": "15 December 2026 · 21:30",
+      "published_iso": "2026-12-15T21:30:00+00:00",
       "byline": "Sky Sports",
-      "kind": "video",
       "body": [
-        "Jamie Carragher believes Mauricio Pochettino has to change the mentality when Manchester United play away, stating they need to stop playing like they're a top team and instead like they're in a relegation fight."
+        "Colchester moved three points clear of the League Two relegation zone with an impressive 2-1 home win over promotion hopefuls Port Vale.",
+        "Colchester took a 12th-minute lead when Kien Connolly converted from five yards for his first EFL goal, after Moses Sesay's fine run had resulted in a low shot parried by Marko Marosi.",
+        "Jack Payne collected Kane Vincent-Young's pass and showed superb skill on the edge of the area before planting a low shot past Marosi, to double the U's lead.",
+        "Vale were awarded a 32nd-minute penalty after Onel Hernandez was fouled in the area by Payne, despite Colchester's protestations that the challenge had taken place outside the box."
+      ]
+    },
+    {
+      "slug": "13624231",
+      "title": "Chelsea and Man Utd monitor Quansah",
+      "url": "https://www.skysports.com/football/news/13624231/jarell-quansah-chelsea-and-man-utd-monitor-bayer-leverkusen-centreback",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/04/2048x1152/skysports-jarell-quansah-bundesliga_7226130.jpg?20260421121350",
+      "excerpt": "Chelsea and Manchester United are among several clubs interested in bringing Jarell Quansah back to the Premier League.",
+      "published_label": "15 December 2026 · 21:16",
+      "published_iso": "2026-12-15T21:16:00+00:00",
+      "byline": "Sky Sports News",
+      "body": [
+        "Chelsea and Manchester United are among several clubs interested in bringing Jarell Quansah back to the Premier League.",
+        "Both clubs are looking at potentially strengthening at centre-back in the January transfer window.",
+        "According to Sky in Germany , Bayer Leverkusen have rejected all approaches so far and have no intention of selling him in the upcoming window. Transfer Centre LIVE! | Man Utd news & transfers 🔴 | Latest Chelsea news Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
+        "A meeting took place on Thursday between Leverkusen and Quansah's agents."
+      ]
+    },
+    {
+      "slug": "13624085",
+      "title": "'Natural position': VAR audio for Gyokeres handball released",
+      "url": "https://www.skysports.com/football/news/13624085/var-audio-for-viktor-gyokeres-handball-released-natural-position-repeatedly-said-by-var-darren-england-in-arsenal-vs-man-city-incident",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-viktor-gyokeres-arsenal_7420439.jpg?20261130112157",
+      "excerpt": "VAR Darren England insisted repeatedly that Viktor Gyokeres' arms were in a \"natural position\" when reviewing Manchester City's controversial penalty appeal against Arsenal – a decision referees' chief Howard Webb has admitted was wrong.",
+      "published_label": "15 December 2026 · 17:00",
+      "published_iso": "2026-12-15T17:00:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "VAR Darren England insisted repeatedly that Viktor Gyokeres' arms were in a \"natural position\" when reviewing Manchester City's controversial penalty appeal against Arsenal – a decision referees' chief Howard Webb has admitted was wrong.",
+        "The Swede blocked Josko Gvardiol's header with his arm in the fifth minute of added time in the Premier League game at the Emirates Stadium on November 29, but referee John Brooks did not award a spot-kick, a decision backed by VAR England.",
+        "Despite uncertainty among the VAR officials over which arm the ball struck, England referenced the position of Gyokeres' arms five times before upholding referee Brooks' on-field decision not to award a penalty.",
+        "Webb has admitted England focused too heavily on the wrong arm when failing to make the correct decision and described the error as a \"misjudgement\" in a crucial moment of the match."
+      ]
+    },
+    {
+      "slug": "13623728",
+      "title": "Carabao Cup talking points: Opportune timing for Liverpool and Bournemouth",
+      "url": "https://www.skysports.com/football/news/13623728/man-city-must-avoid-cupset-against-bradford-and-an-opportunity-everton-cannot-miss-carabao-cup-talking-points",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-carabao-cup-crystal-palace_7433027.jpg?20261214135710",
+      "excerpt": "Crystal Palace vs Sunderland, Wednesday, kick-off 7.30pm live on Sky Sports+",
+      "published_label": "14 December 2026 · 14:00",
+      "published_iso": "2026-12-14T14:00:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Crystal Palace vs Sunderland, Wednesday, kick-off 7.30pm live on Sky Sports+",
+        "It feels a strange thing to say when there is a potential semi-final of a major cup competition on the horizon, but you feel that Sunderland and Crystal Palace could probably both do without winning at the Stadium of Light on Wednesday night.",
+        "Sunderland find themselves just a point and a place above the bottom three in the Premier League, while Palace are still bottom despite their win over Manchester United on Sunday. Transfer Centre LIVE! | Latest EFL news and rumours Got Sky? Watch the Carabao Cup LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream the Carabao Cup with no contract 📺",
+        "And both already have eight fixtures scheduled in just 31 days in January, as the FA Cup starts and their Europa League group stage campaigns conclude. Both also currently find themselves in a situation where an extra two-legged play-off tie is on the horizon on the continent, too."
       ]
     }
   ]
