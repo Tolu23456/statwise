@@ -1,10 +1,56 @@
 {
-  "synced_at": "2026-12-16T05:57:34+00:00",
+  "synced_at": "2026-12-16T17:15:13+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13624442",
+      "title": "Every Folarin Balogun league goal for Monaco this season!",
+      "url": "https://www.skysports.com/football/video/13624442/balogun-goals-x4",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13624403",
+      "title": "Newcastle to explore development of new 'world-class' stadium",
+      "url": "https://www.skysports.com/football/news/13624403/newcastle-united-have-revealed-plans-to-explore-building-a-new-world-class-stadium-to-replace-st-james-park",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13624447",
+      "title": "'They've outgrown St James' Park' - Newcastle plan new stadium move",
+      "url": "https://www.skysports.com/football/video/13624447/newcastle-plan-new-stadium-next-to-st-james-park",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13624377",
+      "title": "'We're not at our top yet' - Timber signs new Arsenal contract",
+      "url": "https://www.skysports.com/football/news/13624377/arsenals-jurrien-timber-signs-new-contract-as-defender-commits-to-deal-until-2031-with-gunners",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/768x432/skysports-arsenal-jurrien-timber_7434400.jpg?20261216100742",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
     {
       "slug": "13623730",
       "title": "Peterborough 1-4 Notts County",
@@ -144,17 +190,6 @@
       "published_iso": "",
       "byline": "",
       "kind": "video"
-    },
-    {
-      "slug": "13593377",
-      "title": "Man City guilty - what happens now and who decides?",
-      "url": "https://www.skysports.com/football/news/13593377/man-city-premier-league-charges-appeal-process-punishment-hearing-and-what-happens-now-after-guilty-verdict",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
     },
     {
       "slug": "13622350",
@@ -456,164 +491,133 @@
       "byline": ""
     },
     {
-      "slug": "13621598",
-      "title": "Burnley strike in stoppage-time to hold Southampton",
-      "url": "https://www.skysports.com/football/news/13621598/southampton-1-1-burnley-zeki-amdouni-earns-a-point-for-the-clarets-with-stoppage-time-strike",
+      "slug": "13624533",
+      "title": "Arsenal Women agree deal to appoint Cushing",
+      "url": "https://www.skysports.com/football/news/13624533/arsenal-women-agree-deal-to-appoint-nick-cushing-as-head-coach",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-nick-cushing-arsenak_7434783.jpg?20261216164555",
+      "excerpt": "Arsenal Women have agreed a deal with Denver Summit to appoint Nick Cushing as their new head coach, Sky Sports News understands.",
+      "published_label": "16 December 2026 · 16:41",
+      "published_iso": "2026-12-16T16:41:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Arsenal Women have agreed a deal with Denver Summit to appoint Nick Cushing as their new head coach, Sky Sports News understands.",
+        "Arsenal are prepared to pay his release fee, estimated to be £850,000 and Cushing is expected to leave the NWSL team after one season. WSL latest news and transfers | FREE WSL highlights Got Sky? Watch WSL games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream WSL games with no contract 📺",
+        "Cushing was a target for Arsenal back in 2024 when Jonas Eidevall left. He was interim head coach at Man City in 2025 after Gareth Taylor was fired.",
+        "Renee Slegers and Arsenal parted ways last month with assistant coach Melissa Clarke-Reed put in charge on an interim basis."
+      ]
     },
     {
-      "slug": "13622130",
-      "title": "Papers: Man Utd not expecting director of football to be in place for January",
-      "url": "https://www.skysports.com/football/transfer-paper-talk/13622130/man-utd-not-expecting-director-of-football-to-be-in-place-for-january-transfer-window-paper-talk",
+      "slug": "13624506",
+      "title": "Proposed new Newcastle stadium walkthrough - and why current can't be expanded",
+      "url": "https://www.skysports.com/football/video/13624506/proposed-new-newcastle-stadium-walkthrough-and-why-st-james-park-cant-be-expanded",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13621822",
-      "title": "Liverpool stunned at Anfield as Porto complete late comeback win",
-      "url": "https://www.skysports.com/football/news/13621822/liverpool-1-2-porto-borja-sainz-completes-late-comeback-as-reds-suffer-shock-champions-league-defeat",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-porto-liverpool-champions-league_7429245.jpg?20261209215933",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13624273",
-      "title": "'He's top of their wish list' - Ornstein provides update on Arsenal's Nusa pursuit",
-      "url": "https://www.skysports.com/football/video/13624273/hes-top-of-their-arsenals-wishlist-david-ornstein-provides-update-on-mikel-artetas-sides-pursuit-for-antonio-nusa",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-nusa-arsenal_7434189.jpg?20261215235958",
-      "excerpt": "Speaking on Paper Talk, David Ornstein revealed Antonio Nusa is on top of Arsenal's Wishlist for attacking reinforcement.",
-      "published_label": "15 December 2026 · 23:13",
-      "published_iso": "2026-12-15T23:13:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-newcastle-keith-downie_7434767.jpg?20261216160415",
+      "excerpt": "Sky Sports' Keith Downie walks us through the proposed new Newcastle stadium - and explains why the current stadium can't be expanded.",
+      "published_label": "16 December 2026 · 15:08",
+      "published_iso": "2026-12-16T15:08:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Speaking on Paper Talk, David Ornstein revealed Antonio Nusa is on top of Arsenal's Wishlist for attacking reinforcement."
+        "Sky Sports' Keith Downie walks us through the proposed new Newcastle stadium - and explains why the current stadium can't be expanded."
       ]
     },
     {
-      "slug": "13624265",
-      "title": "Stones? Abraham? Richarlison? Man Utd's January transfer shortlist assessed!",
-      "url": "https://www.skysports.com/football/video/13624265/man-utds-january-shortlist-assessed-by-the-transfer-talk-podcast",
+      "slug": "13624502",
+      "title": "Newcastle CEO shares thoughts behind 'St James' Quarter'",
+      "url": "https://www.skysports.com/football/video/13624502/newcastle-ceo-david-hopkinson-shares-thoughts-behind-st-james-quarter",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-utd-transfers_7434153.jpg?20261215224110",
-      "excerpt": "Speaking on the Transfer Talk Podcast, Julien Laurens and Dharmesh Sheth assess Manchester United's January shortlist.",
-      "published_label": "15 December 2026 · 22:22",
-      "published_iso": "2026-12-15T22:22:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-newcastle_7434762.jpg?20261216154933",
+      "excerpt": "Newcastle CEO David Hopkinson has explained the thoughts behind a new stadium for the club.",
+      "published_label": "16 December 2026 · 14:57",
+      "published_iso": "2026-12-16T14:57:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Speaking on the Transfer Talk Podcast, Julien Laurens and Dharmesh Sheth assess Manchester United's January shortlist."
+        "Newcastle CEO David Hopkinson has explained the thoughts behind a new stadium for the club."
       ]
     },
     {
-      "slug": "13624259",
-      "title": "'The new Cantona!?' - Given gives BOLD Cherki comparison to PL Hall of Famer",
-      "url": "https://www.skysports.com/football/video/13624259/shay-given-gives-bold-rayan-cherki-comparison-to-premier-league-hall-of-famer-eric-cantona",
+      "slug": "13624476",
+      "title": "Hall and Robinson among Man Utd January targets but not Balogun",
+      "url": "https://www.skysports.com/football/news/13624476/man-utd-transfer-news-lewis-hall-and-antonee-robinson-among-january-targets-but-not-florin-balogun",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-given-cherki_7434143.jpg?20261215222754",
-      "excerpt": "Shay Given gives bold Rayan Cherki comparison to Premier League Hall of Famer Eric Cantona after his Player-of-the-Match performance against Bradford in League Cup.",
-      "published_label": "15 December 2026 · 22:14",
-      "published_iso": "2026-12-15T22:14:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-balogun-hall-robinson_7434677.jpg?20261216143908",
+      "excerpt": "Manchester United are targeting either Lewis Hall or Antonee Robinson in January as they look to address their left-back problems, but face a battle to land either player, with Newcastle United and Fulham reluctant to sell, Sky Sports News…",
+      "published_label": "16 December 2026 · 14:45",
+      "published_iso": "2026-12-16T14:45:00+00:00",
+      "byline": "Rob Dorsett and Vinny O&#x27;Connor",
+      "body": [
+        "Manchester United are targeting either Lewis Hall or Antonee Robinson in January as they look to address their left-back problems, but face a battle to land either player, with Newcastle United and Fulham reluctant to sell, Sky Sports News has been told.",
+        "Of the two, Robinson appears the more attainable option, with just 18 months remaining on his current contract, compared with the new five-year deal Hall signed at St James' Park in September, with Newcastle insisting the full-back is not for sale.",
+        "However, Fulham are only two points and three places above United in the Premier League table, making it questionable whether they would be willing to sell Robinson to a direct relegation rival.",
+        "Sky Sports News understands United are prepared to use money from next summer's transfer budget to get the right player, but they won't pay over the odds in the January market. Transfer Centre LIVE! | Man Utd news & transfers 🔴 Papers: Man Utd linked with £70m move for Championship striker Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺"
+      ]
+    },
+    {
+      "slug": "13624491",
+      "title": "'What a display' - Owen lands HUGE 156 checkout to cruise into second round",
+      "url": "https://www.skysports.com/football/video/13624491/world-darts-championship-rob-owen-crusies-into-round-two-with-huge-156-checkout",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/owen-dartys-checkout_7434742.jpg?20261216152811",
+      "excerpt": "Rob Owen topped off an impressive display with a brilliant 156 checkout against David Cameron.",
+      "published_label": "16 December 2026 · 14:28",
+      "published_iso": "2026-12-16T14:28:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Shay Given gives bold Rayan Cherki comparison to Premier League Hall of Famer Eric Cantona after his Player-of-the-Match performance against Bradford in League Cup."
+        "Rob Owen topped off an impressive display with a brilliant 156 checkout against David Cameron."
       ]
     },
     {
-      "slug": "13624253",
-      "title": "How much is available & will they sell to buy? Man Utd transfer questions answered!",
-      "url": "https://www.skysports.com/football/video/13624253/man-utds-big-transfer-questions-answered-how-much-money-do-they-have-and-will-they-sell-to-buy",
+      "slug": "13624483",
+      "title": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
+      "url": "https://www.skysports.com/football/news/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-utd-transfers_7434161.jpg?20261215224830",
-      "excerpt": "Speaking on the Transfer Talk Podcast, Dharmesh Sheth and Julien Laurens discuss how many new signings are required at Old Trafford, how much money is available and whether they'll look to sell any of the current squad.",
-      "published_label": "15 December 2026 · 22:03",
-      "published_iso": "2026-12-15T22:03:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Speaking on the Transfer Talk Podcast, Dharmesh Sheth and Julien Laurens discuss how many new signings are required at Old Trafford, how much money is available and whether they'll look to sell any of the current squad."
-      ]
-    },
-    {
-      "slug": "13623735",
-      "title": "Colchester 2-1 Port Vale",
-      "url": "https://www.skysports.com/football/news/13623735/colchester-2-1-port-vale",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/23/01/2048x1152/skysports-efl-league-two-gholam_6025971.jpg?20230116150032",
-      "excerpt": "Colchester moved three points clear of the League Two relegation zone with an impressive 2-1 home win over promotion hopefuls Port Vale.",
-      "published_label": "15 December 2026 · 21:30",
-      "published_iso": "2026-12-15T21:30:00+00:00",
+      "image": "https://e0.365dm.com/26/09/2048x1152/skysports-lamine-camara-monaco_7338521.jpg?20260902095102",
+      "excerpt": "Liverpool are interested in Monaco midfielder Lamine Camara and will consider making a move in January.",
+      "published_label": "16 December 2026 · 14:00",
+      "published_iso": "2026-12-16T14:00:00+00:00",
       "byline": "Sky Sports",
       "body": [
-        "Colchester moved three points clear of the League Two relegation zone with an impressive 2-1 home win over promotion hopefuls Port Vale.",
-        "Colchester took a 12th-minute lead when Kien Connolly converted from five yards for his first EFL goal, after Moses Sesay's fine run had resulted in a low shot parried by Marko Marosi.",
-        "Jack Payne collected Kane Vincent-Young's pass and showed superb skill on the edge of the area before planting a low shot past Marosi, to double the U's lead.",
-        "Vale were awarded a 32nd-minute penalty after Onel Hernandez was fouled in the area by Payne, despite Colchester's protestations that the challenge had taken place outside the box."
+        "Liverpool are interested in Monaco midfielder Lamine Camara and will consider making a move in January.",
+        "The club are understood to be keen to sign a new defensive midfielder in 2027 and Camara is among their long-term targets, alongside several other names.",
+        "They may accelerate a move for the 22-year-old in the January window but are likely to have to sell a player first, given the finances involved.",
+        "Monaco agreed a £47m deal to sell him to Chelsea on Deadline Day in September but pulled out at the 11th hour amid difficulties selling Folarin Balogun to Everton. Transfer Centre LIVE! | Premier League fixtures & scores | FREE PL highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺"
       ]
     },
     {
-      "slug": "13624231",
-      "title": "Chelsea and Man Utd monitor Quansah",
-      "url": "https://www.skysports.com/football/news/13624231/jarell-quansah-chelsea-and-man-utd-monitor-bayer-leverkusen-centreback",
+      "slug": "13624035",
+      "title": "Expect the unexpected: Why the Premier League has become so unpredictable",
+      "url": "https://www.skysports.com/football/news/13624035/how-the-premier-league-became-more-competitive-and-less-predictable-as-upsets-reign-and-underdogs-flourish",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/04/2048x1152/skysports-jarell-quansah-bundesliga_7226130.jpg?20260421121350",
-      "excerpt": "Chelsea and Manchester United are among several clubs interested in bringing Jarell Quansah back to the Premier League.",
-      "published_label": "15 December 2026 · 21:16",
-      "published_iso": "2026-12-15T21:16:00+00:00",
-      "byline": "Sky Sports News",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-bruno-fernandes-man-utd_7433662.png?20261215112910",
+      "excerpt": "One of the lessons of this Premier League season is to expect the unexpected. The top two positions may be occupied by Arsenal and Manchester City. But that's where the predictability ends.",
+      "published_label": "16 December 2026 · 13:30",
+      "published_iso": "2026-12-16T13:30:00+00:00",
+      "byline": "Nick Wright and Adam Smith",
       "body": [
-        "Chelsea and Manchester United are among several clubs interested in bringing Jarell Quansah back to the Premier League.",
-        "Both clubs are looking at potentially strengthening at centre-back in the January transfer window.",
-        "According to Sky in Germany , Bayer Leverkusen have rejected all approaches so far and have no intention of selling him in the upcoming window. Transfer Centre LIVE! | Man Utd news & transfers 🔴 | Latest Chelsea news Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
-        "A meeting took place on Thursday between Leverkusen and Quansah's agents."
+        "One of the lessons of this Premier League season is to expect the unexpected. The top two positions may be occupied by Arsenal and Manchester City. But that's where the predictability ends.",
+        "In the latest round of games, Spurs lost to newly-promoted Hull, who have gone from being on the longest winless run in the league to being on the longest unbeaten run, while Manchester United lost to Crystal Palace, who hadn't won in eight games previously.",
+        "Chelsea have beaten Liverpool by three goals and yet also lost to Leeds and Brentford by the same margin. Brighton have beaten both Arsenal and Manchester City and yet failed to win in four against Hull, Newcastle, Bournemouth and Nottingham Forest.",
+        "Forest have beaten Aston Villa, Manchester City and Chelsea and yet lost to Coventry and Crystal Palace. Manchester United are 19th. Hull are sixth. Arsenal are runaway leaders despite having just endured their worst run of form in seven years under Mikel Arteta. Brighton might be their strongest title challengers. Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest deals or stream games with no contract 📺 More shocks and smaller margins"
       ]
     },
     {
-      "slug": "13624085",
-      "title": "'Natural position': VAR audio for Gyokeres handball released",
-      "url": "https://www.skysports.com/football/news/13624085/var-audio-for-viktor-gyokeres-handball-released-natural-position-repeatedly-said-by-var-darren-england-in-arsenal-vs-man-city-incident",
+      "slug": "13593377",
+      "title": "Man City charges - who decides outcome and when is it due?",
+      "url": "https://www.skysports.com/football/news/13593377/man-city-premier-league-charges-appeal-process-punishment-hearing-and-what-happens-now-after-guilty-verdict",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-viktor-gyokeres-arsenal_7420439.jpg?20261130112157",
-      "excerpt": "VAR Darren England insisted repeatedly that Viktor Gyokeres' arms were in a \"natural position\" when reviewing Manchester City's controversial penalty appeal against Arsenal – a decision referees' chief Howard Webb has admitted was wrong.",
-      "published_label": "15 December 2026 · 17:00",
-      "published_iso": "2026-12-15T17:00:00+00:00",
-      "byline": "Sky Sports",
+      "image": "https://e0.365dm.com/25/07/2048x1152/skysports-premier-league-manchester-city_6978987.jpg?20250731135029",
+      "excerpt": "Manchester City have been found guilty of all charges related to serious breaches of Premier League financial rules by an independent commission. Sky Sports analyses the next stage of the inquiry... What is the appeals process?",
+      "published_label": "16 December 2026 · 12:00",
+      "published_iso": "2026-12-16T12:00:00+00:00",
+      "byline": "Kaveh Solhekol and Rob Dorsett",
       "body": [
-        "VAR Darren England insisted repeatedly that Viktor Gyokeres' arms were in a \"natural position\" when reviewing Manchester City's controversial penalty appeal against Arsenal – a decision referees' chief Howard Webb has admitted was wrong.",
-        "The Swede blocked Josko Gvardiol's header with his arm in the fifth minute of added time in the Premier League game at the Emirates Stadium on November 29, but referee John Brooks did not award a spot-kick, a decision backed by VAR England.",
-        "Despite uncertainty among the VAR officials over which arm the ball struck, England referenced the position of Gyokeres' arms five times before upholding referee Brooks' on-field decision not to award a penalty.",
-        "Webb has admitted England focused too heavily on the wrong arm when failing to make the correct decision and described the error as a \"misjudgement\" in a crucial moment of the match."
-      ]
-    },
-    {
-      "slug": "13623728",
-      "title": "Carabao Cup talking points: Opportune timing for Liverpool and Bournemouth",
-      "url": "https://www.skysports.com/football/news/13623728/man-city-must-avoid-cupset-against-bradford-and-an-opportunity-everton-cannot-miss-carabao-cup-talking-points",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-carabao-cup-crystal-palace_7433027.jpg?20261214135710",
-      "excerpt": "Crystal Palace vs Sunderland, Wednesday, kick-off 7.30pm live on Sky Sports+",
-      "published_label": "14 December 2026 · 14:00",
-      "published_iso": "2026-12-14T14:00:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Crystal Palace vs Sunderland, Wednesday, kick-off 7.30pm live on Sky Sports+",
-        "It feels a strange thing to say when there is a potential semi-final of a major cup competition on the horizon, but you feel that Sunderland and Crystal Palace could probably both do without winning at the Stadium of Light on Wednesday night.",
-        "Sunderland find themselves just a point and a place above the bottom three in the Premier League, while Palace are still bottom despite their win over Manchester United on Sunday. Transfer Centre LIVE! | Latest EFL news and rumours Got Sky? Watch the Carabao Cup LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream the Carabao Cup with no contract 📺",
-        "And both already have eight fixtures scheduled in just 31 days in January, as the FA Cup starts and their Europa League group stage campaigns conclude. Both also currently find themselves in a situation where an extra two-legged play-off tie is on the horizon on the continent, too."
+        "Manchester City have been found guilty of all charges related to serious breaches of Premier League financial rules by an independent commission. Sky Sports analyses the next stage of the inquiry... What is the appeals process?",
+        "Manchester City appealed against the ruling on October 1 and their appeal hearing started on December 14 in central London.",
+        "Earlier in December, the Premier League released full written reasons for the guilty verdict .",
+        "According to Premier League rules, the appeal hearing - which is being heard by a new three-person commission - must be finished by December 24."
       ]
     }
   ]
