@@ -1,101 +1,10 @@
 {
-  "synced_at": "2026-12-17T00:05:29+00:00",
+  "synced_at": "2026-12-17T05:53:14+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
-    {
-      "slug": "13624570",
-      "title": "Man City drop into WCL play-offs despite Austria Wien victory",
-      "url": "https://www.skysports.com/football/news/13624570/man-city-3-0-austria-wien-bunny-shaw-keeps-up-sensational-form-but-city-fall-into-womens-champions-league-play-offs",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-bunny-shaw-carlotta-wamser_7435041.jpg?20261216221058",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13624640",
-      "title": "Liverpool reach Carabao Cup semis after six-goal thriller with Bournemouth",
-      "url": "https://www.skysports.com/football/video/13624640/liverpool-4-2-bournemouth-carabao-cup-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13624567",
-      "title": "Chelsea emphatically secure WCL quarters spot with big win in Belgium",
-      "url": "https://www.skysports.com/football/news/13624567/oh-leuven-0-4-chelsea-blues-reach-womens-champions-league-quarter-finals-with-emphatic-victory",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-lola-brown-chelsea_7435036.jpg?20261216215851",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13624442",
-      "title": "Every Folarin Balogun league goal for Monaco this season!",
-      "url": "https://www.skysports.com/football/video/13624442/balogun-goals-x4",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13624403",
-      "title": "Newcastle to explore development of new 'world-class' stadium",
-      "url": "https://www.skysports.com/football/news/13624403/newcastle-united-have-revealed-plans-to-explore-building-a-new-world-class-stadium-to-replace-st-james-park",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13624447",
-      "title": "'They've outgrown St James' Park' - Newcastle plan new stadium move",
-      "url": "https://www.skysports.com/football/video/13624447/newcastle-plan-new-stadium-next-to-st-james-park",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13624377",
-      "title": "'We're not at our top yet' - Timber signs new Arsenal contract",
-      "url": "https://www.skysports.com/football/news/13624377/arsenals-jurrien-timber-signs-new-contract-as-defender-commits-to-deal-until-2031-with-gunners",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-arsenal-jurrien-timber_7434400.jpg?20261216100742",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13623730",
-      "title": "Peterborough 1-4 Notts County",
-      "url": "https://www.skysports.com/football/news/13623730/peterborough-1-4-notts-county",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
     {
       "slug": "13624271",
       "title": "Colchester 2-1 Port Vale",
@@ -541,6 +450,55 @@
       ]
     },
     {
+      "slug": "13624640",
+      "title": "Liverpool reach Carabao Cup semis after six-goal thriller with Bournemouth",
+      "url": "https://www.skysports.com/football/video/13624640/liverpool-4-2-bournemouth-carabao-cup-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-liverpool-bournemouth_7435050.jpg?20261216222456",
+      "excerpt": "Highlights of the Carabao Cup quarter-final between Liverpool and Bournemouth at Anfield.",
+      "published_label": "16 December 2026 · 22:22",
+      "published_iso": "2026-12-16T22:22:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Carabao Cup quarter-final between Liverpool and Bournemouth at Anfield."
+      ]
+    },
+    {
+      "slug": "13624570",
+      "title": "Man City drop into WCL play-offs despite Austria Wien victory",
+      "url": "https://www.skysports.com/football/news/13624570/man-city-3-0-austria-wien-bunny-shaw-keeps-up-sensational-form-but-city-fall-into-womens-champions-league-play-offs",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/768x432/skysports-bunny-shaw-carlotta-wamser_7435041.jpg?20261216221058",
+      "excerpt": "Man City dropped into the Women's Champions League play-offs for a place in the quarter-finals despite a 3-0 win over Austria Wien at the Joie Stadium.",
+      "published_label": "16 December 2026 · 22:00",
+      "published_iso": "2026-12-16T22:00:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Man City dropped into the Women's Champions League play-offs for a place in the quarter-finals despite a 3-0 win over Austria Wien at the Joie Stadium.",
+        "Andree Jeglertz's side knew they were relying on results elsewhere but held up their end of the bargain with a comfortable victory which could have been more.",
+        "Without the necessary Christmas spirit from their rivals, they will face one of Benfica or AS Roma in the play-offs next year.",
+        "It was no surprise to see Bunny Shaw open the scoring with her 17th goal in as many games this season, holding up the ball in typical fashion before turning her marker and finishing via a slight deflection. Teams | Stats | Women's Champions League table | Scores and results Got Sky? Watch WSL games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream WSL games with no contract 📺"
+      ]
+    },
+    {
+      "slug": "13624567",
+      "title": "Chelsea emphatically secure WCL quarters spot with big win in Belgium",
+      "url": "https://www.skysports.com/football/news/13624567/oh-leuven-0-4-chelsea-blues-reach-womens-champions-league-quarter-finals-with-emphatic-victory",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/768x432/skysports-lola-brown-chelsea_7435036.jpg?20261216215851",
+      "excerpt": "Chelsea sealed an automatic spot in the Women's Champions League quarter-finals with an emphatic 4-0 win at OH Leuven to finish third in the league phase standings.",
+      "published_label": "16 December 2026 · 22:00",
+      "published_iso": "2026-12-16T22:00:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Chelsea sealed an automatic spot in the Women's Champions League quarter-finals with an emphatic 4-0 win at OH Leuven to finish third in the league phase standings.",
+        "The Blues dominated their lowly hosts from the off and could have been ahead with barely a minute played, thanks to the lively Alyssa Thompson, who went on to score the opener after 17 minutes.",
+        "But the story of the night was the goalscoring performance of two young substitutes, with 18-year-old Nelly Las and 19-year-old Lola Brown both netting fine second-half goals after the visitors' more experienced players had missed a host of chances. Teams | Stats | Women's Champions League table | Scores and results Got Sky? Watch WSL games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream WSL games with no contract 📺",
+        "It looked like a comfortable night for the Blues when Kadeisha Buchanan doubled their lead from a corner inside 25 minutes, but Aggy Beever-Jones in particular was guilty of passing up a number of gilt-edged opportunities before the break."
+      ]
+    },
+    {
       "slug": "13624565",
       "title": "Russo nets hat-trick as Arsenal earn place in WCL knockout play-offs",
       "url": "https://www.skysports.com/football/news/13624565/inter-milan-1-6-arsenal-alessia-russo-hits-hat-trick-as-gunners-end-womens-champions-league-league-phase-in-style",
@@ -621,6 +579,87 @@
         "Manchester United are enduring a horror-show campaign, winning just two of their 15 games to sit 19th in the table, ahead of bottom side Crystal Palace only on goal difference after last weekend's defeat at Selhurst Park.",
         "It is their worst league start since 1930, with pressure mounting at Old Trafford as fears of an almost-unthinkable relegation to the Championship grow. Transfer Centre LIVE! | Man Utd news & transfers 🔴 Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Arsenal vs Man Utd LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
         "Cunha admits that noise has permeated the Old Trafford dressing room and believes it is at the heart of what is holding his team-mates back."
+      ]
+    },
+    {
+      "slug": "13624447",
+      "title": "'They've outgrown St James' Park' - Newcastle plan new stadium move",
+      "url": "https://www.skysports.com/football/video/13624447/newcastle-plan-new-stadium-next-to-st-james-park",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-st-james-james-park_7434538.jpg?20261216124229",
+      "excerpt": "Keith Downie reveals the latest details around Newcastle's planned move from the spot where the new £1bn stadium will sit in Leazes Park.",
+      "published_label": "16 December 2026 · 12:28",
+      "published_iso": "2026-12-16T12:28:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Keith Downie reveals the latest details around Newcastle's planned move from the spot where the new £1bn stadium will sit in Leazes Park."
+      ]
+    },
+    {
+      "slug": "13624442",
+      "title": "Every Folarin Balogun league goal for Monaco this season!",
+      "url": "https://www.skysports.com/football/video/13624442/balogun-goals-x4",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-balogun-football_7434693.jpg?20261216145151",
+      "excerpt": "Watch every Folarin Balogun league goal for Monaco this season.",
+      "published_label": "16 December 2026 · 12:19",
+      "published_iso": "2026-12-16T12:19:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Watch every Folarin Balogun league goal for Monaco this season."
+      ]
+    },
+    {
+      "slug": "13624403",
+      "title": "Newcastle to explore development of new 'world-class' stadium",
+      "url": "https://www.skysports.com/football/news/13624403/newcastle-united-have-revealed-plans-to-explore-building-a-new-world-class-stadium-to-replace-st-james-park",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-st-james-park-newcastle_7434485.jpg?20261216120638",
+      "excerpt": "Newcastle have announced plans to build a new stadium to replace St James' Park.",
+      "published_label": "16 December 2026 · 12:00",
+      "published_iso": "2026-12-16T12:00:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Newcastle have announced plans to build a new stadium to replace St James' Park.",
+        "The club's board have approved the idea to explore a development in the proposed St James' Quarter, land which includes the current home ground and space to the north of it.",
+        "Newcastle have made it clear this is not a \"final decision\" to build a new stadium but the club hierarchy believe a new stadium is the right thing to do to take the club forward.",
+        "Newcastle latest news in our dedicated club blog Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest deals or stream games with no contract 📺"
+      ]
+    },
+    {
+      "slug": "13624377",
+      "title": "'We're not at our top yet' - Timber signs new Arsenal contract",
+      "url": "https://www.skysports.com/football/news/13624377/arsenals-jurrien-timber-signs-new-contract-as-defender-commits-to-deal-until-2031-with-gunners",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/768x432/skysports-arsenal-jurrien-timber_7434400.jpg?20261216100742",
+      "excerpt": "Jurrien Timber has committed to a new Arsenal contract until 2031.",
+      "published_label": "16 December 2026 · 10:00",
+      "published_iso": "2026-12-16T10:00:00+00:00",
+      "byline": "Sam Blitz",
+      "body": [
+        "Jurrien Timber has committed to a new Arsenal contract until 2031.",
+        "The Dutchman's previous deal was due to expire in the summer of 2028 - but Timber has joined Declan Rice in signing new terms at Arsenal for the next four-and-a-half years.",
+        "Timber, 25, has emerged as a mainstay in the Arsenal team since his arrival from Ajax in the summer of 2023. He made 30 league appearances for the Gunners in their title-winning season last term, and featured in the Champions League final against Paris Saint-Germain. Transfer Centre LIVE! | Arsenal news & transfers 🔴⚪ Arsenal fixtures & scores | FREE Arsenal highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
+        "He has made 16 league appearances for Arsenal this season in all competitions, scoring twice. Arsenal held positive contract talks with Timber towards the end of last season, and agreed initial terms in October. Timber: Trust me, we're not at our top yet"
+      ]
+    },
+    {
+      "slug": "13623730",
+      "title": "Peterborough 1-4 Notts County",
+      "url": "https://www.skysports.com/football/news/13623730/peterborough-1-4-notts-county",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/23/01/2048x1152/skysports-efl-league-one-gholam_6025969.jpg?20230116150021",
+      "excerpt": "Conor Grant scored twice as Notts County put more distance between themselves and the Sky Bet League One relegation zone with a 4-1 thumping of fellow strugglers Peterborough.",
+      "published_label": "15 December 2026 · 21:30",
+      "published_iso": "2026-12-15T21:30:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Conor Grant scored twice as Notts County put more distance between themselves and the Sky Bet League One relegation zone with a 4-1 thumping of fellow strugglers Peterborough.",
+        "After making it back-to-back wins, the Magpies are seven points clear of the bottom four, in which the Posh - who were desperately poor on the night - are now five adrift of safety.",
+        "County had a deserved lead after 26 minutes when Rory Finneran's pass put Grant clean through and the midfielder finished calmly.",
+        "The dominant Magpies doubled their advantage in the 37th minute when another incisive pass by Finneran played in Luka Smyth whose ball across goal was tapped in by Lucas Ness."
       ]
     }
   ]
