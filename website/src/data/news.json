@@ -1,91 +1,10 @@
 {
-  "synced_at": "2026-12-17T23:38:42+00:00",
+  "synced_at": "2026-12-18T05:24:35+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
-    {
-      "slug": "13625100",
-      "title": "'Fancy footwork!' Barry brace puts Everton in full control vs Fleetwood",
-      "url": "https://www.skysports.com/football/video/13625100/quickfire-thierno-barry-brace-puts-everton-in-full-control-against-fleetwood-town",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13625082",
-      "title": "Tarkowski pounces to give Everton lead at Fleetwood!",
-      "url": "https://www.skysports.com/football/video/13625082/james-tarkowski-gets-evertons-opener-against-fleetwood-town",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13624917",
-      "title": "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson",
-      "url": "https://www.skysports.com/football/news/13624917/chelsea-transfer-news-xabi-alonso-insists-the-blues-do-not-need-a-new-striker-in-january-and-he-does-not-regret-letting-nicolas-jackson-leave",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13625052",
-      "title": "Ince charged with assaulting police officer and motoring offences",
-      "url": "https://www.skysports.com/football/news/13625052/paul-ince-former-england-midfielder-charged-with-assaulting-police-officer-and-motoring-offences",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/23/03/768x432/skysports-paul-ince-reading_6074181.jpg?20230301134759",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13624934",
-      "title": "'I'm happy with the players we have' - Alonso rules out January move for forward players",
-      "url": "https://www.skysports.com/football/video/13624934/chelsea-transfer-latest-xabi-alsono-rules-out-move-for-forward-players",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13624618",
-      "title": "Dancing feet! Nyoni scores ridiculously good first ever goal at Anfield!",
-      "url": "https://www.skysports.com/football/video/13624618/carabao-cup-trey-nyoni-scores-his-first-anfield-goal-to-make-it-four-against-bournemouth",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13624532",
-      "title": "Kirby: Would I celebrate against Chelsea? We've got to get past them first!",
-      "url": "https://www.skysports.com/football/news/13624532/fran-kirby-brighton-women-midfielder-on-chelsea-women-career-and-seagulls-progress-ahead-of-wsl-clash",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
     {
       "slug": "13622626",
       "title": "Arsenal stepping up Nusa interest ahead of January",
@@ -492,6 +411,23 @@
       "kind": "video"
     },
     {
+      "slug": "13625170",
+      "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
+      "url": "https://www.skysports.com/football/transfer-paper-talk/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
+      "excerpt": "The top stories and transfer rumours from Friday's newspapers... PREMIER LEAGUE",
+      "published_label": "17 December 2026 · 23:52",
+      "published_iso": "2026-12-17T23:52:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "The top stories and transfer rumours from Friday's newspapers... PREMIER LEAGUE",
+        "Piero Ausilio is among the latest names to be considered for the sporting director role at Manchester United - Daily Mail.",
+        "Arsenal and Antonio Nusa have reached an 'agreement in principle' over a January transfer, according to reports in Germany - Daily Mirror.",
+        "Hammarby are interested in buying Manchester United striker Chido Obi Martin, who is looking to cut short his loan at Willem II - Daily Mail. Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW"
+      ]
+    },
+    {
       "slug": "13625155",
       "title": "Hearts win at Pafos to progress to Conference League play-offs",
       "url": "https://www.skysports.com/football/news/13625155/pafos-0-2-hearts-jambos-progress-to-conference-league-play-offs-with-victory",
@@ -605,20 +541,114 @@
       ]
     },
     {
-      "slug": "13623734",
-      "title": "Crewe 1-1 Salford",
-      "url": "https://www.skysports.com/football/news/13623734/crewe-1-1-salford",
+      "slug": "13625100",
+      "title": "'Fancy footwork!' Barry brace puts Everton in full control vs Fleetwood",
+      "url": "https://www.skysports.com/football/video/13625100/quickfire-thierno-barry-brace-puts-everton-in-full-control-against-fleetwood-town",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/23/01/2048x1152/skysports-efl-league-two-gholam_6025971.jpg?20230116150032",
-      "excerpt": "Salford moved to the top of League Two despite having to settle for a 1-1 draw at Crewe after Jack Lankester squared matters by converting a stoppage-time penalty for the hosts.",
-      "published_label": "17 December 2026 · 21:30",
-      "published_iso": "2026-12-17T21:30:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-carabao-cup-fleetwood_7436096.jpg?20261217212823",
+      "excerpt": "Quickfire Thierno Barry brace puts Everton in full control against Fleetwood Town in the Carabao Cup.",
+      "published_label": "17 December 2026 · 21:16",
+      "published_iso": "2026-12-17T21:16:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Quickfire Thierno Barry brace puts Everton in full control against Fleetwood Town in the Carabao Cup."
+      ]
+    },
+    {
+      "slug": "13625082",
+      "title": "Tarkowski pounces to give Everton lead at Fleetwood!",
+      "url": "https://www.skysports.com/football/video/13625082/james-tarkowski-gets-evertons-opener-against-fleetwood-town",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-carabao-cup-everton_7436059.jpg?20261217210741",
+      "excerpt": "James Tarkowski pokes it in to give Everton the lead against Fleetwood Town in the Carabao Cup.",
+      "published_label": "17 December 2026 · 20:35",
+      "published_iso": "2026-12-17T20:35:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "James Tarkowski pokes it in to give Everton the lead against Fleetwood Town in the Carabao Cup."
+      ]
+    },
+    {
+      "slug": "13625052",
+      "title": "Ince charged with assaulting police officer and motoring offences",
+      "url": "https://www.skysports.com/football/news/13625052/paul-ince-former-england-midfielder-charged-with-assaulting-police-officer-and-motoring-offences",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/23/03/768x432/skysports-paul-ince-reading_6074181.jpg?20230301134759",
+      "excerpt": "Former footballer Paul Ince has been charged with assaulting a police officer and motoring offences.",
+      "published_label": "17 December 2026 · 20:08",
+      "published_iso": "2026-12-17T20:08:00+00:00",
       "byline": "Sky Sports",
       "body": [
-        "Salford moved to the top of League Two despite having to settle for a 1-1 draw at Crewe after Jack Lankester squared matters by converting a stoppage-time penalty for the hosts.",
-        "Substitute Lankester drove in after himself being impeded by Salford skipper Dan Scarr inside the box. Before the late drama the Ammies looked to have closed in on back-to-back wins following Will Aimson's first-half header.",
-        "The Railwaymen offered the early threat with Josh March forcing a save out of Will Norris and shooting over.",
-        "Ryan Graydon wasted a far-post chance when he failed to keep his half-volley down. Then Joe Powell despatched a fierce shot straight at Crewe keeper Ian Lawlor."
+        "Former footballer Paul Ince has been charged with assaulting a police officer and motoring offences.",
+        "The ex-England captain is due to appear in court next year after officers stopped a car in the early hours of Wednesday morning, a spokesman for Merseyside Police said.",
+        "Ince, 59, is charged with failing to provide a specimen, failing to stop, exceeding a 30mph speed limit, assaulting a police constable, and resisting arrest.",
+        "The force spokesman said officers on patrol at 2.40am saw a vehicle travelling \"at speed\" along Chester High Road in Neston and, when they indicated for the driver to stop, he continued to drive away."
+      ]
+    },
+    {
+      "slug": "13624934",
+      "title": "'I'm happy with the players we have' - Alonso rules out January move for forward players",
+      "url": "https://www.skysports.com/football/video/13624934/chelsea-transfer-latest-xabi-alsono-rules-out-move-for-forward-players",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-xabi-alonso-chelsea_7421466.jpg?20261201141731",
+      "excerpt": "Chelsea manager Xabi Alonso rules out a move for a forward player in the January transfer window but says they will consider other signings.",
+      "published_label": "17 December 2026 · 14:43",
+      "published_iso": "2026-12-17T14:43:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Chelsea manager Xabi Alonso rules out a move for a forward player in the January transfer window but says they will consider other signings."
+      ]
+    },
+    {
+      "slug": "13624917",
+      "title": "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson",
+      "url": "https://www.skysports.com/football/news/13624917/chelsea-transfer-news-xabi-alonso-insists-the-blues-do-not-need-a-new-striker-in-january-and-he-does-not-regret-letting-nicolas-jackson-leave",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-chelsea_7435657.jpg?20261217144623",
+      "excerpt": "Chelsea manager Xabi Alonso has said he does not regret selling Nicolas Jackson to Aston Villa last summer - and is adamant that he does not need to sign a striker in January despite injury issues up front.",
+      "published_label": "17 December 2026 · 14:14",
+      "published_iso": "2026-12-17T14:14:00+00:00",
+      "byline": "Sam Blitz",
+      "body": [
+        "Chelsea manager Xabi Alonso has said he does not regret selling Nicolas Jackson to Aston Villa last summer - and is adamant that he does not need to sign a striker in January despite injury issues up front.",
+        "Chelsea sold Jackson to Villa for £65m in the summer and the forward has been in scintillating form with 12 goals in 21 appearances this season. His most recent game saw him score a hat-trick against Coventry in Villa's 6-0 away win.",
+        "Chelsea, meanwhile, have had issues up front with Joao Pedro and Emmanuel Emegha suffering from injuries, and Danny Welbeck struggling for form. Transfer Centre LIVE! | Chelsea news & transfers 🔵 Chelsea fixtures & scores | FREE Chelsea highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
+        "Asked if he regrets selling Jackson - ahead of Villa's visit to Stamford Bridge on Monday Night Football this week - Alonso replied: \"No. I'm happy with the squad and the team that we have. We are working, developing, there is no time to look back."
+      ]
+    },
+    {
+      "slug": "13624532",
+      "title": "Kirby: Would I celebrate against Chelsea? We've got to get past them first!",
+      "url": "https://www.skysports.com/football/news/13624532/fran-kirby-brighton-women-midfielder-on-chelsea-women-career-and-seagulls-progress-ahead-of-wsl-clash",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-wsl-womens-super-league_7435193.jpg?20261217090417",
+      "excerpt": "Back in October 2015, when a 22-year-old new Chelsea signing by the name Fran Kirby took to the pitch and scored twice to help secure her side a first WSL title, you had an inkling something special was beginning.",
+      "published_label": "17 December 2026 · 10:30",
+      "published_iso": "2026-12-17T10:30:00+00:00",
+      "byline": "Sky Sports News&#x27; Uma Gurav",
+      "body": [
+        "Back in October 2015, when a 22-year-old new Chelsea signing by the name Fran Kirby took to the pitch and scored twice to help secure her side a first WSL title, you had an inkling something special was beginning.",
+        "Just days later, when she scored Chelsea's first ever goal in the Women's Champions League, there was absolutely no doubt.",
+        "And by the time she scored a brace against Benfica in December 2020 that would earn her the mantle of Chelsea's top goalscorer in the modern era, it had become clear Kirby would go down as one of the greats. Transfer Centre LIVE! | WSL latest news and transfers WSL scores & fixtures | FREE WSL highlights Got Sky? Watch WSL games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream WSL games with no contract 📺",
+        "Nine years later, the affectionately dubbed 'Super Fran' bid farewell to the club where she had achieved so very much. She swapped the streets of London for the shores of the south coast, where the next chapter of her incredible story is being written with Brighton."
+      ]
+    },
+    {
+      "slug": "13624618",
+      "title": "Dancing feet! Nyoni scores ridiculously good first ever goal at Anfield!",
+      "url": "https://www.skysports.com/football/video/13624618/carabao-cup-trey-nyoni-scores-his-first-anfield-goal-to-make-it-four-against-bournemouth",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-carabao-cup_7435011.jpg?20261216213303",
+      "excerpt": "Trey Nyoni makes it four for Liverpool in their Carabao Cup quarter-final match against Bournemouth.",
+      "published_label": "16 December 2026 · 21:23",
+      "published_iso": "2026-12-16T21:23:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Trey Nyoni makes it four for Liverpool in their Carabao Cup quarter-final match against Bournemouth."
       ]
     }
   ]
