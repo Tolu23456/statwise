@@ -1,10 +1,45 @@
 {
-  "synced_at": "2026-12-18T12:46:27+00:00",
+  "synced_at": "2026-12-18T18:55:31+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13625341",
+      "title": "'Talks are going on!' - Arteta confirms Odegaard contract conversations",
+      "url": "https://www.skysports.com/football/video/13625341/arsenal-latest-mikel-arteta-confirms-new-martin-odegaard-contract-talks",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13625325",
+      "title": "Arteta confirms Odegaard talks and says Kroenkes will decide on new winger",
+      "url": "https://www.skysports.com/football/news/13625325/martin-odegaard-contract-arsenal-in-talks-with-captain-over-new-deal-with-kroenkes-to-decide-on-signing-left-winger-in-january",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13625336",
+      "title": "'The club is working on it' - Iraola discusses potential for midfield arrivals in January",
+      "url": "https://www.skysports.com/football/video/13625336/andoni-iraola-confirms-liverpool-are-planning-on-midfield-incomings",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
     {
       "slug": "13625253",
       "title": "Maresca: Appeal process will not impact players wanting to join in January",
@@ -446,6 +481,104 @@
       "kind": "video"
     },
     {
+      "slug": "13625403",
+      "title": "Hull City under investigation by Independent Football Regulator",
+      "url": "https://www.skysports.com/football/news/13625403/hull-city-under-investigation-by-independent-football-regulator-over-potential-rule-breach",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/02/768x432/skysports-hull-chelsea_7164540.jpg?20260213222414",
+      "excerpt": "The Independent Football Regulator (IFR) is investigating Premier League side Hull City over the use of its stadium as security for loans.",
+      "published_label": "18 December 2026 · 17:27",
+      "published_iso": "2026-12-18T17:27:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "The Independent Football Regulator (IFR) is investigating Premier League side Hull City over the use of its stadium as security for loans.",
+        "In a public investigation notice , a statement read: \"The Independent Football Regulator has decided to conduct an investigation into matters concerning the club.",
+        "\"The IFR considers it has reasonable grounds for suspecting the club may have committed a relevant infringement under the (Football Governance) Act, as set out below. Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
+        "\"Under section 46(1)(b) of the Act, a regulated club must notify the IFR where it considers there is a reasonable prospect of it using any interest it holds in its home ground, or any part of the home ground, as security in respect of a loan or other liability.\""
+      ]
+    },
+    {
+      "slug": "13625396",
+      "title": "'We need to be united now' - Poch on dealing with 'outside noise'",
+      "url": "https://www.skysports.com/football/video/13625396/man-utd-mauricio-pochettino-on-dealing-with-outside-noise-we-need-to-be-united-now",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-poch_7436743.jpg?20261218172208",
+      "excerpt": "Manchester United head coach Mauricio Pochettino talks about dealing with the outside noise as they remain at the bottom of the Premier League table.",
+      "published_label": "18 December 2026 · 17:11",
+      "published_iso": "2026-12-18T17:11:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Manchester United head coach Mauricio Pochettino talks about dealing with the outside noise as they remain at the bottom of the Premier League table."
+      ]
+    },
+    {
+      "slug": "13625263",
+      "title": "Arsenal Women appoint Cushing",
+      "url": "https://www.skysports.com/football/news/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-nick-cushing-arsenak_7434783.jpg?20261216164555",
+      "excerpt": "Arsenal Women have appointed Nick Cushing as their new head coach on a deal until 2029.",
+      "published_label": "18 December 2026 · 17:00",
+      "published_iso": "2026-12-18T17:00:00+00:00",
+      "byline": "Anton Toloui",
+      "body": [
+        "Arsenal Women have appointed Nick Cushing as their new head coach on a deal until 2029.",
+        "Arsenal have agreed to pay his £850,000 release fee from Denver Summit to secure his services.",
+        "\"I'm really proud to be here,\" said Cushing. \"Arsenal is a huge club, one of the biggest in the women's game. It has set the standard in this country for a long time, and I've got massive respect for that history and for everyone who has built it.",
+        "\"I want to thank the club for the opportunity. I'm excited to get back into the WSL. I know this league well and I know how hard it is to win it. I'll bring everything I've learned over the years, both here and in the USA, to help this group."
+      ]
+    },
+    {
+      "slug": "13624807",
+      "title": "Who is Cushing and why did Arsenal want him?",
+      "url": "https://www.skysports.com/football/news/13624807/nick-cushing-to-arsenal-women-who-is-the-former-man-city-women-head-coach-and-why-do-the-gunners-want-him",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-nick-cushing-denver-summit_7435511.jpg?20261217130206",
+      "excerpt": "You won't find a more respected coach in the English women's game than Nick Cushing. Now, he is set to return to the WSL as Arsenal's new head coach and the Gunners have finally got the man they have targeted for more than two years.",
+      "published_label": "18 December 2026 · 17:00",
+      "published_iso": "2026-12-18T17:00:00+00:00",
+      "byline": "Charlotte Marsh and Anton Toloui",
+      "body": [
+        "You won't find a more respected coach in the English women's game than Nick Cushing. Now, he is set to return to the WSL as Arsenal's new head coach and the Gunners have finally got the man they have targeted for more than two years.",
+        "The former Manchester City boss was one of - if not the top choice - when Arsenal wanted a replacement for Jonas Eidevall in October 2024.",
+        "Back then, Cushing was head coach of MLS side NYCFC and was not looking for a return to England.",
+        "\"I was in the play-offs at the time when it broke in the press. It didn't really live because I had a three-game [first-round play-off series] in MLS... and that story broke literally as we played the first game,\" he told Sky Sports' Pitch to Pod about that approach. WSL latest news and transfers | FREE WSL highlights Got Sky? Watch WSL games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream WSL games with no contract 📺"
+      ]
+    },
+    {
+      "slug": "13623874",
+      "title": "Dev’s Digest: Five British Indians pen joint letter in bid to play for India",
+      "url": "https://www.skysports.com/football/news/13623874/dev-s-digest-dilan-markanday-mal-benning-rohan-luthra-arjan-raikhy-kam-kandola-write-to-aiff-in-bid-to-play-for-india",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-south-asians-in-football_7434355.jpg?20261216092029",
+      "excerpt": "Welcome to Dev's Digest, the agenda-setting Sky Sports column in which Dev Trehan delivers exclusive news and reflects on the major developments for British South Asians in football.",
+      "published_label": "18 December 2026 · 16:35",
+      "published_iso": "2026-12-18T16:35:00+00:00",
+      "byline": "Dev Trehan",
+      "body": [
+        "Welcome to Dev's Digest, the agenda-setting Sky Sports column in which Dev Trehan delivers exclusive news and reflects on the major developments for British South Asians in football.",
+        "Five British Indians playing in England have written to the All India Football Federation (AIFF) declaring their interest in representing the India national team, Sky Sports News can exclusively reveal.",
+        "Dilan Markanday, Mal Benning, Rohan Luthra, Arjan Raikhy and Kam Kandola collectively penned the letter, which was delivered in person to AIFF House in New Delhi.",
+        "AIFF deputy general secretary M Satyanaryan received one copy of the joint letter. Another copy was delivered to outgoing president Kalyan Chaubey, who continues as vice-president, with Praful Patel returning to lead the federation."
+      ]
+    },
+    {
+      "slug": "13625344",
+      "title": "'We're just slowly trying to get better' - Maloney on Celtic's title bid",
+      "url": "https://www.skysports.com/football/video/13625344/celtic-slowly-trying-to-get-better-as-season-progresses-says-assistant-shaun-maloney",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-shuan-maloney-celtic_7436614.jpg?20261218152525",
+      "excerpt": "Celtic assistant manager Shaun Maloney believes the team are building some consistency after a \"difficult period.\" Watch Aberdeen vs Celtic on Sunday, live on Sky Sports.",
+      "published_label": "18 December 2026 · 15:07",
+      "published_iso": "2026-12-18T15:07:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Celtic assistant manager Shaun Maloney believes the team are building some consistency after a \"difficult period.\" Watch Aberdeen vs Celtic on Sunday, live on Sky Sports."
+      ]
+    },
+    {
       "slug": "13625006",
       "title": "How are Iraola and De Zerbi's Liverpool and Spurs projects progressing?",
       "url": "https://www.skysports.com/football/news/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
@@ -463,182 +596,35 @@
       ]
     },
     {
-      "slug": "13625264",
-      "title": "Poch: Man Utd still more attractive than 90 per cent of clubs - even this season",
-      "url": "https://www.skysports.com/football/news/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
+      "slug": "13625250",
+      "title": "'I want to be involved' - Will Pochettino have final say on Man Utd transfers?",
+      "url": "https://www.skysports.com/football/video/13625250/manchester-utd-latest-will-mauricio-pochettino-have-the-final-say-on-transfers",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-mauricio-pochettino_7428168.jpg?20261208194741",
-      "excerpt": "Mauricio Pochettino believes Manchester United are still more attractive to transfer targets than \"90 per cent of clubs\" - even when fighting relegation.",
-      "published_label": "18 December 2026 · 11:30",
-      "published_iso": "2026-12-18T11:30:00+00:00",
-      "byline": "Sam Blitz",
-      "body": [
-        "Mauricio Pochettino believes Manchester United are still more attractive to transfer targets than \"90 per cent of clubs\" - even when fighting relegation.",
-        "United go into this weekend second-bottom in the Premier League table - and with a trip to league leaders Arsenal coming this Sunday, live on Sky Sports , there is a real possibility that Pochettino's side could be bottom on Christmas Day.",
-        "More often than not, the bottom team at Christmas is relegated come the end of the season, which makes the January transfer window a massive point in United's season.",
-        "And even though United are at rock bottom, Pochettino believes the stature of the club is still a pull for prospective new players."
-      ]
-    },
-    {
-      "slug": "13625268",
-      "title": "Who fits the bill at the back for Man Utd? Bothroyd's verdict on defensive options",
-      "url": "https://www.skysports.com/football/video/13625268/who-fits-the-bill-at-the-back-for-man-utd-jay-bothroyd-gives-his-defensive-take",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/football-bournemouth-forest_7436455.jpg?20261218113003",
-      "excerpt": "Jay Bothroyd gives his view on who Manchester United should buy in defence in the January transfer window.",
-      "published_label": "18 December 2026 · 10:43",
-      "published_iso": "2026-12-18T10:43:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-pochettino-manchester_7436384.jpg?20261218101935",
+      "excerpt": "Watch as Manchester United head coach Mauricio Pochettino shares an in-depth exchange with a reporter about whether he will have the final say on transfers in January.",
+      "published_label": "18 December 2026 · 10:12",
+      "published_iso": "2026-12-18T10:12:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Jay Bothroyd gives his view on who Manchester United should buy in defence in the January transfer window."
+        "Watch as Manchester United head coach Mauricio Pochettino shares an in-depth exchange with a reporter about whether he will have the final say on transfers in January."
       ]
     },
     {
-      "slug": "13625265",
-      "title": "'United is United' - Pochettino says Man Utd are STILL an attractive club",
-      "url": "https://www.skysports.com/football/video/13625265/mauricio-pochettino-manchester-united-are-still-an-attractive-club",
+      "slug": "13624546",
+      "title": "Fergie, freedom and a Flower of Evil - but can you identify Cantona's quotes?",
+      "url": "https://www.skysports.com/football/news/13624546/eric-cantona-documentary-man-utd-legend-on-search-for-freedom-and-how-sir-alex-fergusons-backing-helped-discover-his-best",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-manchester-united_7436416.jpg?20261218105105",
-      "excerpt": "Manchester United head coach Mauricio Pochettino says the club is still attractive to players despite being in the bottom three of the Premier League.",
-      "published_label": "18 December 2026 · 10:41",
-      "published_iso": "2026-12-18T10:41:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-eric-cantona-doc_7435320.jpg?20261217102309",
+      "excerpt": "\"I am a 'Flower of Evil' - but I am a flower of evil in a land of wonderful flowers, with thousands of colours, wonderful ones.\"",
+      "published_label": "18 December 2026 · 08:00",
+      "published_iso": "2026-12-18T08:00:00+00:00",
+      "byline": "Patrick Davison and Peter Smith",
       "body": [
-        "Manchester United head coach Mauricio Pochettino says the club is still attractive to players despite being in the bottom three of the Premier League."
-      ]
-    },
-    {
-      "slug": "13624780",
-      "title": "All you need to know ahead of HUGE Scot Prem double-header live on Sky!",
-      "url": "https://www.skysports.com/football/news/13624780/scottish-premiership-celtic-go-to-aberdeen-and-rangers-host-hearts-live-on-sky-could-there-be-a-change-at-the-top",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-scottish-premiership_7435310.jpg?20261217101928",
-      "excerpt": "Rangers go into Sunday's huge double-header - live on Sky Sports - top of the tree but Celtic are just two points behind, while Hearts are within touching distance too.",
-      "published_label": "18 December 2026 · 09:00",
-      "published_iso": "2026-12-18T09:00:00+00:00",
-      "byline": "Alison Conroy",
-      "body": [
-        "Rangers go into Sunday's huge double-header - live on Sky Sports - top of the tree but Celtic are just two points behind, while Hearts are within touching distance too.",
-        "First up on Sunday, Martin O'Neill's Celtic visit Aberdeen before the attention turns to Ibrox with Rangers at home to the Jambos. Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract",
-        "It will be a hugely significant weekend in the title race and here's all you need to know before the action gets underway live on Sky Sports... Will Celtic put the pressure back on Rangers?",
-        "Celtic may be far from their best this season, but they will be refreshed after a week off as they look to reclaim top spot with a win at Pittodrie in Sunday's early kick-off."
-      ]
-    },
-    {
-      "slug": "13625170",
-      "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
-      "url": "https://www.skysports.com/football/transfer-paper-talk/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
-      "excerpt": "The top stories and transfer rumours from Friday's newspapers... PREMIER LEAGUE",
-      "published_label": "17 December 2026 · 23:52",
-      "published_iso": "2026-12-17T23:52:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "The top stories and transfer rumours from Friday's newspapers... PREMIER LEAGUE",
-        "Piero Ausilio is among the latest names to be considered for the sporting director role at Manchester United - Daily Mail.",
-        "Arsenal and Antonio Nusa have reached an 'agreement in principle' over a January transfer, according to reports in Germany - Daily Mirror.",
-        "Hammarby are interested in buying Manchester United striker Chido Obi Martin, who is looking to cut short his loan at Willem II - Daily Mail. Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW"
-      ]
-    },
-    {
-      "slug": "13625155",
-      "title": "Hearts win at Pafos to progress to Conference League play-offs",
-      "url": "https://www.skysports.com/football/news/13625155/pafos-0-2-hearts-jambos-progress-to-conference-league-play-offs-with-victory",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-hearts-heart_7436177.jpg?20261217223447",
-      "excerpt": "A dominant Hearts side qualified for the Conference League play-offs with a 2-0 victory over Pafos in Cyprus.",
-      "published_label": "17 December 2026 · 22:30",
-      "published_iso": "2026-12-17T22:30:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "A dominant Hearts side qualified for the Conference League play-offs with a 2-0 victory over Pafos in Cyprus.",
-        "A late goal from Rogers Mato proved the difference as Hearts became the first Scottish club outside Celtic and Rangers to progress into the latter knockout stage since Aberdeen in the 2007/08 UEFA Cup.",
-        "Wouter Vrancken's side ultimately qualified on goals scored ahead of 2025 Swedish champions Mjallby, who lost 4-0 against Atalanta.",
-        "Hearts jumped to 24th in the league table two years after missing out on goals scored following a shock home defeat by Petrocub. Conference League fixtures and results | Final Conference League table Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract"
-      ]
-    },
-    {
-      "slug": "13624995",
-      "title": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
-      "url": "https://www.skysports.com/football/news/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-carabao-cup-trophy_7311954.jpg?20260801184714",
-      "excerpt": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
-      "published_label": "17 December 2026 · 22:21",
-      "published_iso": "2026-12-17T22:21:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
-        "Everton were the final club to secure a spot in the semis after a 4-0 thrashing of League Two outfit Fleetwood on Thursday night and the prize for David Moyes' men is a two-legged tie with Manchester City at the start of 2027.",
-        "The Toffees were the first team pulled out of the hat - and Liverpool and Crystal Palace will contest the other semi-final, with ties to be played the weeks commencing January 11 and February 1. Carabao Cup news | Carabao Cup results Got Sky? Watch Carabao Cup semi-finals LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "A brace by Thierno Barry fired Everton into a first semi-final for more than a decade, since they reached the last four of both this competition and the FA Cup in the 2015/16 season."
-      ]
-    },
-    {
-      "slug": "13625145",
-      "title": "Crewe 1-1 Salford City",
-      "url": "https://www.skysports.com/football/video/13625145/crewe-alexandra-1-1-salford-city-league-two-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/8e782a911e3d13db03d3ac8640c7535e2e68f1ce861d770476dd2656ffef03ad_7436160.jpg?20261217222237",
-      "excerpt": "Highlights of the League Two match between Crewe Alexandra and Salford City.",
-      "published_label": "17 December 2026 · 22:21",
-      "published_iso": "2026-12-17T22:21:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Highlights of the League Two match between Crewe Alexandra and Salford City."
-      ]
-    },
-    {
-      "slug": "13624811",
-      "title": "Fernandes sums up Man Utd's shot problem as White unlocks Arsenal",
-      "url": "https://www.skysports.com/football/news/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-bruno-fernandes-ben-white_7435832.png?20261217170354",
-      "excerpt": "Welcome to The Radar , a Sky Sports column where Nick Wright blends data and opinion to shed light on need-to-know Premier League stories. This week:",
-      "published_label": "17 December 2026 · 17:25",
-      "published_iso": "2026-12-17T17:25:00+00:00",
-      "byline": "Nick Wright",
-      "body": [
-        "Welcome to The Radar , a Sky Sports column where Nick Wright blends data and opinion to shed light on need-to-know Premier League stories. This week:",
-        "🔺Fernandes tops wrong shooting metric 🔺White gives Arsenal different dimension 🔺A player to watch this weekend Fernandes shooting conundrum",
-        "Harry Maguire's poor shot choices went under the microscope after Manchester United's defeat by Crystal Palace. \"One of the worst things in football, I think, is seeing a centre-back hit the ball over the bar,\" said Jamie Carragher on Monday Night Football . Man Utd transfer Q&A: Ins, outs and Bruno Fernandes future Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest deals or stream games with no contract 📺",
-        "Maguire was culpable twice in the second half, blasting over from almost identical positions, about 25 yards from goal, with shots worth a meagre 0.05 expected goals combined. \"There is no value in taking the shot there,\" added Carragher."
-      ]
-    },
-    {
-      "slug": "13624095",
-      "title": "PL Predictions: How will your team fare this weekend?",
-      "url": "https://www.skysports.com/football/news/13624095/premier-league-predictions-and-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/10/768x432/skysports-premier-league-predictions_7385438.jpg?20261024123906",
-      "excerpt": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no con…",
-      "published_label": "17 December 2026 · 14:00",
-      "published_iso": "2026-12-17T14:00:00+00:00",
-      "byline": "Lewis Jones",
-      "body": [
-        "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺 Play our NEW Premier League predictor! Brentford vs Newcastle, Saturday 12.30pm",
-        "Marking a player with the explosive qualities of Dango Ouattara is a dangerous occupation when it comes to keeping your disciplinary record intact.",
-        "Since the start of last season, the Brentford winger has drawn 14 cards from opponents, averaging one every 216 minutes. Only Crysencio Summerville (118 minutes) boasts a better strike-rate in the Premier League.",
-        "Lewis Hall is the man in the firing line here. The 4/1 with Sky Bet for a booking is a cracking price."
-      ]
-    },
-    {
-      "slug": "13624857",
-      "title": "'That is just incredible!' - The 10 best Scottish Premiership goals in 2026",
-      "url": "https://www.skysports.com/football/video/13624857/spfl-the-10-best-goals-in-2026",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-spfl_7435476.jpg?20261217123150",
-      "excerpt": "As 2026 comes to an end, we take a look at the 10 best goals from the Scottish Premiership this year.",
-      "published_label": "17 December 2026 · 12:23",
-      "published_iso": "2026-12-17T12:23:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "As 2026 comes to an end, we take a look at the 10 best goals from the Scottish Premiership this year."
+        "\"I am a 'Flower of Evil' - but I am a flower of evil in a land of wonderful flowers, with thousands of colours, wonderful ones.\"",
+        "Eric Cantona is typically poetic in describing himself and how he is captured in the new film about him.",
+        "Charles Baudelaire, the French poet whose work inspired the film's title and is quoted in the documentary, would approve of the former Leeds and Man Utd striker's wordplay and how Cantona uses it to describe his maverick approach to football and life. Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Arsenal vs Man Utd LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
+        "\"I have plenty of Cantonas,\" smiles the now 60-year-old during an interview with Sky Sports . \"And I love it, and I try to deal with them.\""
       ]
     }
   ]
