@@ -1,10 +1,90 @@
 {
-  "synced_at": "2026-12-19T17:06:05+00:00",
+  "synced_at": "2026-12-19T21:19:09+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13621186",
+      "title": "Falkirk comeback earns draw at St Mirren",
+      "url": "https://www.skysports.com/football/news/13621186/st-mirren-2-2-falkirk-ross-maciver-and-ethan-laidlaw-earn-visitors-comeback-in-scottish-premiership-draw",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13621185",
+      "title": "Motherwell close in on top six with win against managerless Dundee",
+      "url": "https://www.skysports.com/football/news/13621185/motherwell-2-0-dundee-hosts-put-themselves-within-touching-distance-of-scottish-premiership-top-six-with-win",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13621179",
+      "title": "Diabate's stoppage-time goal earns St Johnstone draw at Hibs",
+      "url": "https://www.skysports.com/football/news/13621179/hibernian-2-2-st-johnstone-cheick-diabates-stoppage-time-goal-earns-st-johnstone-fightback-draw-in-scottish-premiership-clash",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13625883",
+      "title": "Motherwell 2-0 Dundee",
+      "url": "https://www.skysports.com/football/video/13625883/motherwell-2-0-dundee-scottish-premiership-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13621175",
+      "title": "Dundee United end winless home run with Kilmarnock victory",
+      "url": "https://www.skysports.com/football/news/13621175/dundee-united-1-0-kilmarnock-hosts-end-run-of-winless-home-games-with-scottish-premiership-victory",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13625764",
+      "title": "Middlesbrough 1-0 Portsmouth",
+      "url": "https://www.skysports.com/football/video/13625764/middlesbrough-1-0-portsmouth-championship-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13625767",
+      "title": "Burnley 3-3 Stoke City",
+      "url": "https://www.skysports.com/football/video/13625767/burnley-3-3-stoke-city-championship-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
     {
       "slug": "13625676",
       "title": "What a game! SEVEN goals, a red card & 96th-minute winner in Yorkshire derby epic",
@@ -411,230 +491,129 @@
       "kind": "video"
     },
     {
-      "slug": "13622823",
-      "title": "'The finish is sublime!' | Iling-Junior opens the scoring for Bolton",
-      "url": "https://www.skysports.com/football/video/13622823/the-finish-is-sublime-iling-junior-opens-the-scoring-for-bolton-against-wrexham",
+      "slug": "13625936",
+      "title": "'It's a clear foul!' - Maddison and Redknapp agree on Spurs' penalty appeal",
+      "url": "https://www.skysports.com/football/video/13625936/james-maddison-claims-spurs-denied-clear-penalty-at-anfield-jamie-redknapp-its-a-penalty",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13622771",
-      "title": "Who will England face in 2027 World Cup group stages?",
-      "url": "https://www.skysports.com/football/video/13622771/who-will-england-face-in-2027-world-cup-group-stages",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13624100",
-      "title": "Wimbledon 0-1 Oxford",
-      "url": "https://www.skysports.com/football/news/13624100/wimbledon-0-1-oxford",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/23/01/768x432/skysports-efl-league-one-gholam_6025969.jpg?20230116150021",
-      "excerpt": "Tyler Goodrham's long-range strike earned promotion hopefuls Oxford a 1-0 win over relegation-threatened AFC Wimbledon at the Cherry Red Records Stadium.",
-      "published_label": "19 December 2026 · 17:00",
-      "published_iso": "2026-12-19T17:00:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Tyler Goodrham's long-range strike earned promotion hopefuls Oxford a 1-0 win over relegation-threatened AFC Wimbledon at the Cherry Red Records Stadium.",
-        "The visitors camped in the Dons' half during the early stages, and Goodrham should have taken advantage when the ball fell kindly to him in the box in the 13th minute but Myles Hippolyte cleared his effort off the line.",
-        "Goodrham made up for his early miss in the 34th minute when his thunderbolt from outside the box nestled into the top-left corner of the net. Watch FREE League One highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺",
-        "Louie Sibley saw a free-kick saved by Josef Bursik after the break, and he went close again when the rebound landed at his feet, firing his follow-up shot just over the crossbar."
-      ]
-    },
-    {
-      "slug": "13625713",
-      "title": "Away end scenes! Huddersfield snatch 90+6 minute winner in Yorkshire derby",
-      "url": "https://www.skysports.com/football/video/13625713/huddersfields-bojan-radulovic-scores-90-6-minute-winner-in-yorkshire-derby-against-barnsley",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-huddersfield-barnsley_7437564.jpg?20261219165004",
-      "excerpt": "Huddersfield's Bojan Radulovic scores a 90+6-minute winner in the Yorkshire derby against Barnsley.",
-      "published_label": "19 December 2026 · 15:25",
-      "published_iso": "2026-12-19T15:25:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-james-maddison-maddison_7437921.jpg?20261219203123",
+      "excerpt": "James Maddison claimed that Tottenham Hotspur were denied a clear penalty for a foul on Destiny Udogie by Liverpool's Bradley Barcola. in Spurs' 2-1 defeat at Anfield in the Premier League.",
+      "published_label": "19 December 2026 · 20:20",
+      "published_iso": "2026-12-19T20:20:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Huddersfield's Bojan Radulovic scores a 90+6-minute winner in the Yorkshire derby against Barnsley."
+        "James Maddison claimed that Tottenham Hotspur were denied a clear penalty for a foul on Destiny Udogie by Liverpool's Bradley Barcola. in Spurs' 2-1 defeat at Anfield in the Premier League."
       ]
     },
     {
-      "slug": "13625692",
-      "title": "Swansea 1-1 Preston",
-      "url": "https://www.skysports.com/football/video/13625692/swansea-city-1-1-preston-north-end-championship-highlights",
+      "slug": "13625687",
+      "title": "Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
+      "url": "https://www.skysports.com/football/news/13625687/xxxx-premier-league-hits-and-misses",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-swansea-preston_7437542.jpg?20261219162746",
-      "excerpt": "Highlights of the Sky Bet Championship match between Swansea City and Preston North End.",
-      "published_label": "19 December 2026 · 14:55",
-      "published_iso": "2026-12-19T14:55:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-cody-gakpo-liverpool_7437909.jpg?20261219201829",
+      "excerpt": "Asked about Spurs' reported summer pursuit of Cody Gakpo in the build-up to this game, De Zerbi said: \"It's not correct if I speak about a player and especially if you play against them, it's not right. We will see for the future.\" Liverpoo…",
+      "published_label": "19 December 2026 · 20:20",
+      "published_iso": "2026-12-19T20:20:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Asked about Spurs' reported summer pursuit of Cody Gakpo in the build-up to this game, De Zerbi said: \"It's not correct if I speak about a player and especially if you play against them, it's not right. We will see for the future.\" Liverpool 2-1 Tottenham - Match report & free highlights As it happened | Teams | Stats Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
+        "Fast forward 24 hours and Gakpo was responsible for sending De Zerbi back to north London empty-handed, scoring both goals in Liverpool's 2-1 win. That's now seven goals in his last eight appearances against Tottenham.",
+        "Gakpo's goalscoring instincts are a valuable commodity for Andoni Iraola, especially when Liverpool aren't quite functioning at their free-flowing best. Here is a player who doesn't need a huge volume of touches to decide a football match. Take note, Dominic Solanke and Omar Marmoush who have a combined goals total of three this Premier League season.",
+        "For all the money Tottenham have invested in their forward line, Gakpo is the type of man they need. Lewis Jones Donnarumma is a problem for Man City"
+      ]
+    },
+    {
+      "slug": "13625921",
+      "title": "St Mirren 2-2 Falkirk",
+      "url": "https://www.skysports.com/football/video/13625921/st-mirren-2-2-falkirk-scottish-premiership-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/e1019b1f3afb909a75b55a81f52e4c65aea64773c55282470a5b709e928f30c6_7437894.jpg?20261219195331",
+      "excerpt": "Watch the highlights from the Scottish Premiership match between St Mirren and Falkirk.",
+      "published_label": "19 December 2026 · 20:15",
+      "published_iso": "2026-12-19T20:15:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Highlights of the Sky Bet Championship match between Swansea City and Preston North End."
+        "Watch the highlights from the Scottish Premiership match between St Mirren and Falkirk."
       ]
     },
     {
-      "slug": "13625654",
-      "title": "Bristol City 1-4 Cardiff",
-      "url": "https://www.skysports.com/football/video/13625654/bristol-city-1-4-cardiff-city-championship-highlights",
+      "slug": "13625895",
+      "title": "Dundee Utd 1-0 Kilmarnock",
+      "url": "https://www.skysports.com/football/video/13625895/dundee-united-1-0-kilmarnock-scottish-premiership-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-bristol-city-cardiff_7437513.jpg?20261219161541",
-      "excerpt": "Highlights of the Sky Bet Championship match between Bristol City and Cardiff City.",
-      "published_label": "19 December 2026 · 14:36",
-      "published_iso": "2026-12-19T14:36:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/2225af4da52458530560ce0b9443a1438ecfbfe6d9ce288df3c7b553caa2b8c8_7437838.jpg?20261219191021",
+      "excerpt": "Watch highlights from the Scottish Premiership match between Dundee United and Kilmarnock.",
+      "published_label": "19 December 2026 · 20:15",
+      "published_iso": "2026-12-19T20:15:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Highlights of the Sky Bet Championship match between Bristol City and Cardiff City."
+        "Watch highlights from the Scottish Premiership match between Dundee United and Kilmarnock."
       ]
     },
     {
-      "slug": "13623812",
-      "title": "Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red",
-      "url": "https://www.skysports.com/football/news/13623812/brentford-1-4-newcastle-harvey-barnes-scores-twice-in-comeback-win-after-caoimhin-kelleher-sent-off-for-bees",
+      "slug": "13625896",
+      "title": "Hibernian 2-2 St Johnstone",
+      "url": "https://www.skysports.com/football/video/13625896/hibernian-2-2-st-johnstone-scottish-premiership-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-harvey-barnes-newcastle-united_7437286.jpg?20261219134621",
-      "excerpt": "Harvey Barnes’ double helped Newcastle to a 4-1 turnaround win at 10-man Brentford, who had led 1-0 before Caoimhin Kelleher’s red card.",
-      "published_label": "19 December 2026 · 14:20",
-      "published_iso": "2026-12-19T14:20:00+00:00",
-      "byline": "Declan Olley",
-      "body": [
-        "Harvey Barnes’ double helped Newcastle to a 4-1 turnaround win at 10-man Brentford, who had led 1-0 before Caoimhin Kelleher’s red card.",
-        "Barnes cancelled out Dango Ouattara's early opener before a second-half Newcastle goal blitz saw Matthias Jaissle's side move up to sixth, level on points with fifth-placed Brentford.",
-        "The game at the Gtech Community Stadium turned on its head in the 31st minute when the Brentford goalkeeper was shown a straight red for a last-man foul on Joelinton.",
-        "There was little controversy over Kelleher's sending-off compared to Brentford's fourth-minute opener as Newcastle felt Igor Thiago had pulled down Dan Burn before racing clear to set up Ouattara. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺"
-      ]
-    },
-    {
-      "slug": "13624046",
-      "title": "Preston hit back to hold Swansea",
-      "url": "https://www.skysports.com/football/news/13624046/swansea-1-1-preston-alfie-devine-earns-point-for-lilywhites",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-alfie-devine-preston_7437350.jpg?20261219142932",
-      "excerpt": "Alfie Devine's sharply-taken goal earned Preston a valuable point as the Sky Bet Championship's bottom club denied new Swansea boss Freyr Alexandersson his first home win.",
-      "published_label": "19 December 2026 · 14:00",
-      "published_iso": "2026-12-19T14:00:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Alfie Devine's sharply-taken goal earned Preston a valuable point as the Sky Bet Championship's bottom club denied new Swansea boss Freyr Alexandersson his first home win.",
-        "Former Tottenham youngster Devine scored in the 54th minute to earn Preston a 1-1 draw after back-to-back home defeats.",
-        "The goal means Swansea are winless in three games, Icelander Alexandersson has suffered a defeat and a draw in front of home supporters.",
-        "Preston enjoyed their previous visit to south Wales, achieving their biggest win of the season with a 4-0 thumping of Cardiff. However, their form has tailed off since."
-      ]
-    },
-    {
-      "slug": "13624025",
-      "title": "Mavropanos scores again as West Ham win at Birmingham",
-      "url": "https://www.skysports.com/football/news/13624025/birmingham-0-2-west-ham-konstantinos-mavropanos-and-josh-ajala-net-in-hammers-win",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-konstantinos-mavropanos_7437250.jpg?20261219132849",
-      "excerpt": "West Ham put their recent away-day blues behind them to beat Birmingham 2-0 in the Championship at St Andrew's.",
-      "published_label": "19 December 2026 · 14:00",
-      "published_iso": "2026-12-19T14:00:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "West Ham put their recent away-day blues behind them to beat Birmingham 2-0 in the Championship at St Andrew's.",
-        "Konstantinos Mavropanos' eighth Championship goal of the season and a first league goal from full Championship debutant Josh Ajala sealed the Hammers' first away win in five trips.",
-        "Scott Parker's side, who have now won two in a row, took their chances while Birmingham wasted theirs, having had 15 efforts to the visitors' eight. City have failed to win their last three home games.",
-        "The first half was almost devoid of chances until the Hammers scored in the 42nd minute."
-      ]
-    },
-    {
-      "slug": "13625573",
-      "title": "'It's firmly shut now' - Mourinho closes door on Endrick departure at Real Madrid",
-      "url": "https://www.skysports.com/football/video/13625573/transfer-latest-jose-mourinho-closes-door-on-endrick-departure-at-real-madrid",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-endrick-jose-mourinho_7437138.jpg?20261219112348",
-      "excerpt": "Jose Mourinho insists that forward Endrick won't be leaving Real Madrid when the transfer window opens in January. The Brazilian attacker has been linked with a move away from the Spanish side as he remains adrift in the pecking order to st…",
-      "published_label": "19 December 2026 · 11:20",
-      "published_iso": "2026-12-19T11:20:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/38283bed169a010fed954a8b75d92d25f00a1f318a14a8a772430b3039971914_7437830.jpg?20261219190301",
+      "excerpt": "Highlights from the Scottish Premiership match between Hibernian and St Johnstone.",
+      "published_label": "19 December 2026 · 20:15",
+      "published_iso": "2026-12-19T20:15:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Jose Mourinho insists that forward Endrick won't be leaving Real Madrid when the transfer window opens in January. The Brazilian attacker has been linked with a move away from the Spanish side as he remains adrift in the pecking order to start."
+        "Highlights from the Scottish Premiership match between Hibernian and St Johnstone."
       ]
     },
     {
-      "slug": "13625511",
-      "title": "Bunny Shaw on THAT Haaland celeb, friendship with Usain Bolt and ambitions",
-      "url": "https://www.skysports.com/football/video/13625511/minus-1-bunny-shaw-talks-ambitions-usain-bolt-friendship-and-that-erling-haaland-celebration",
+      "slug": "13625933",
+      "title": "De Zerbi: 'We will wait for the excuse' after Spurs denied penalty",
+      "url": "https://www.skysports.com/football/news/13625933/roberto-de-zerbi-demands-answers-over-spurs-penalty-decision-we-will-wait-for-the-excuse",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-wsl-manchester-city_7437012.jpg?20261218223459",
-      "excerpt": "Manchester City striker Bunny Shaw talks to Shiv Wilson on Sky Sports Minus 1 about what makes her so ambitious, being friends with Usain Bolt and THAT Erling Haaland celebration.",
-      "published_label": "19 December 2026 · 10:00",
-      "published_iso": "2026-12-19T10:00:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-de-zerbi-spurs_7437919.jpg?20261219203032",
+      "excerpt": "James Maddison and Roberto De Zerbi were left frustrated by the decision not to award Tottenham a penalty moments before Liverpool scored their late winner in a 2-1 victory at Anfield.",
+      "published_label": "19 December 2026 · 20:09",
+      "published_iso": "2026-12-19T20:09:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "James Maddison and Roberto De Zerbi were left frustrated by the decision not to award Tottenham a penalty moments before Liverpool scored their late winner in a 2-1 victory at Anfield.",
+        "With the score at 1-1, Bradley Barcola appeared to clip Destiny Udogie inside the penalty area as the Spurs defender raced onto a pass from Maddison.",
+        "Referee Chris Kavanagh waved away Tottenham's appeals and VAR opted not to intervene before Cody Gakpo scored his second goal of the game to condemn Spurs to defeat. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
+        "De Zerbi was left frustrated, claiming Tottenham would receive an explanation for the decision after the game, referencing previous frustrations with officiating decisions."
+      ]
+    },
+    {
+      "slug": "13625930",
+      "title": "'His football IQ is NEXT level!' - How big is Trey Nyoni's potential?",
+      "url": "https://www.skysports.com/football/video/13625930/jamie-redknapp-and-daniel-sturridge-heap-praise-on-young-liverpool-star-trey-nyoni",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-nyoni-liverpool_7437914.jpg?20261219202453",
+      "excerpt": "Following Liverpool's 2-1 win over Tottenham Hotspur, Jamie Redknapp and Daniel Sturridge heap praise on young Liverpool star Trey Nyoni.",
+      "published_label": "19 December 2026 · 20:06",
+      "published_iso": "2026-12-19T20:06:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Manchester City striker Bunny Shaw talks to Shiv Wilson on Sky Sports Minus 1 about what makes her so ambitious, being friends with Usain Bolt and THAT Erling Haaland celebration."
+        "Following Liverpool's 2-1 win over Tottenham Hotspur, Jamie Redknapp and Daniel Sturridge heap praise on young Liverpool star Trey Nyoni."
       ]
     },
     {
-      "slug": "13625288",
-      "title": "'Not many places better than Villa' - McGinn ahead of Rogers & Martinez reunion",
-      "url": "https://www.skysports.com/football/news/13625288/john-mcginn-exclusive-aston-villa-captain-hopeful-for-the-future-ahead-of-morgan-rogers-and-emi-martinez-reunion",
+      "slug": "13623823",
+      "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
+      "url": "https://www.skysports.com/football/news/13623823/liverpool-2-1-tottenham-cody-gakpo-scores-twice-to-haunt-spurs-as-reds-go-third-in-premier-league",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-john-mcginn_7436435.jpg?20261218113038",
-      "excerpt": "John McGinn will face off against some familiar faces in Morgan Rogers and Emiliano Martinez versus Chelsea but rather than reminiscing on the past, the Aston Villa captain has full focus on taking the club to new heights in the future.",
-      "published_label": "19 December 2026 · 10:00",
-      "published_iso": "2026-12-19T10:00:00+00:00",
-      "byline": "Interview by Roman Kemp, words by Patrick Rowe",
-      "body": [
-        "John McGinn will face off against some familiar faces in Morgan Rogers and Emiliano Martinez versus Chelsea but rather than reminiscing on the past, the Aston Villa captain has full focus on taking the club to new heights in the future.",
-        "The meeting at Stamford Bridge, live on Monday Night Football , marks the first time Rogers and Martinez will face their former club since leaving in the summer for a combined fee of £124.5m.",
-        "On the back of ending the clubs' near 30-year wait for silverware with their Europa League triumph in Istanbul, the squad was pulled apart from a point of success and Unai Emery was forced to rebuild his squad. Transfer Centre LIVE! | Aston Villa news & transfers 🦁 Aston Villa fixtures & scores | FREE Villa highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
-        "A total of 11 senior players arrived - enough to field a whole new starting line-up - with Zion Suzuki and Johan Manzambi two of the premium signings brought in to fill the void that Martinez and Rogers had left."
-      ]
-    },
-    {
-      "slug": "13625564",
-      "title": "What caused late aggro between the Baggies and Blades?!",
-      "url": "https://www.skysports.com/football/video/13625564/late-aggro-chris-mepham-and-romelle-donovan-come-together-late-on-at-the-hawthorns",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-west-brom-sheffield_7437121.jpg?20261219095908",
-      "excerpt": "Chris Mepham and Romelle Donovan tangle late on in West Brom's 2-0 win at home to Sheffield United - but what caused them to come together?",
-      "published_label": "19 December 2026 · 09:52",
-      "published_iso": "2026-12-19T09:52:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-cody-gakpo-liverpool_7437890.jpg?20261219195047",
+      "excerpt": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
+      "published_label": "19 December 2026 · 19:25",
+      "published_iso": "2026-12-19T19:25:00+00:00",
       "byline": "Sky Sports",
-      "kind": "video",
       "body": [
-        "Chris Mepham and Romelle Donovan tangle late on in West Brom's 2-0 win at home to Sheffield United - but what caused them to come together?"
-      ]
-    },
-    {
-      "slug": "liverpool-vs-tottenham-spurs-changed-everything-but-not-at-anfield",
-      "title": "Liverpool vs Tottenham: Spurs Changed Everything, but Not at Anfield",
-      "url": "https://www.sportytrader.com/en/news/liverpool-vs-tottenham-spurs-changed-everything-but-not-at-anfield/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/darts/pdc-world-champs-round-1-upsets.webp",
-      "excerpt": "Roberto De Zerbi's rebuilt Tottenham, complete with former Liverpool favourite Andy Robertson, arrive at Anfield on Saturday. Liverpool have won seven of the last eight m",
-      "published_label": "19 December 2026 · 03:00",
-      "published_iso": "2026-12-19T03:00:00+00:00",
-      "byline": "Geoffrey Ejiga"
-    },
-    {
-      "slug": "13624095",
-      "title": "PL Predictions: How will your team fare this weekend?",
-      "url": "https://www.skysports.com/football/news/13624095/premier-league-predictions-and-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/10/768x432/skysports-premier-league-predictions_7385438.jpg?20261024123906",
-      "excerpt": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no con…",
-      "published_label": "17 December 2026 · 14:00",
-      "published_iso": "2026-12-17T14:00:00+00:00",
-      "byline": "Lewis Jones",
-      "body": [
-        "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺 Play our NEW Premier League predictor! Brighton vs Ipswich, Sunday 2pm, live on Sky Sports - PLAY SUPER 6!",
-        "There is a whiff of last-chance saloon about this fixture for Gary O'Neil.",
-        "Winless in nine Premier League games, Ipswich are showing very few signs of being a team capable of dragging themselves out of trouble. It's the ease with which teams are creating chances against them that makes them such an attractive proposition to oppose.",
-        "They've shipped at least two goals in each of their last seven Premier League games and haven't kept a clean sheet in 34 Premier League matches across their last two top-tier campaigns. Failure to shut Brighton out would see them set a new outright Premier League record. Not one for the club's honours board."
+        "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
+        "Gakpo has become somewhat of a nemesis for Spurs as he scored his fifth and sixth goals in seven games at Anfield against them as Andoni Iraola's side ended a run of two games without a win in the league.",
+        "Spurs hit back to cancel out Gakpo's opener just after half-time through James Maddison's smart finish, but the Dutchman secured all three points for the Reds seven minutes from time to move them to within five points of league leaders Arsenal. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺 Gakpo scored, Solanke didn't...",
+        "Spurs made a confident start at Anfield and could have been ahead after just 39 seconds. Sandro Tonali's through ball released Dominic Solanke, who rolled the ball under the onrushing Alisson Becker but agonisingly wide of the far post."
       ]
     }
   ]
