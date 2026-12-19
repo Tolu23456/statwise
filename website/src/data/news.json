@@ -1,10 +1,21 @@
 {
-  "synced_at": "2026-12-19T05:14:08+00:00",
+  "synced_at": "2026-12-19T12:09:20+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13624532",
+      "title": "Kirby: Would I celebrate against Chelsea? We've got to get past them first!",
+      "url": "https://www.skysports.com/football/news/13624532/fran-kirby-brighton-women-midfielder-on-chelsea-women-career-and-seagulls-progress-ahead-of-wsl-clash",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
     {
       "slug": "13624035",
       "title": "Expect the unexpected: Why the Premier League has become so unpredictable",
@@ -400,6 +411,68 @@
       "kind": "video"
     },
     {
+      "slug": "13625573",
+      "title": "'It's firmly shut now' - Mourinho closes door on Endrick departure at Real Madrid",
+      "url": "https://www.skysports.com/football/video/13625573/transfer-latest-jose-mourinho-closes-door-on-endrick-departure-at-real-madrid",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-endrick-jose-mourinho_7437138.jpg?20261219112348",
+      "excerpt": "Jose Mourinho insists that forward Endrick won't be leaving Real Madrid when the transfer window opens in January. The Brazilian attacker has been linked with a move away from the Spanish side as he remains adrift in the pecking order to st…",
+      "published_label": "19 December 2026 · 11:20",
+      "published_iso": "2026-12-19T11:20:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Jose Mourinho insists that forward Endrick won't be leaving Real Madrid when the transfer window opens in January. The Brazilian attacker has been linked with a move away from the Spanish side as he remains adrift in the pecking order to start."
+      ]
+    },
+    {
+      "slug": "13625511",
+      "title": "Bunny Shaw on THAT Haaland celeb, friendship with Usain Bolt and ambitions",
+      "url": "https://www.skysports.com/football/video/13625511/minus-1-bunny-shaw-talks-ambitions-usain-bolt-friendship-and-that-erling-haaland-celebration",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-wsl-manchester-city_7437012.jpg?20261218223459",
+      "excerpt": "Manchester City striker Bunny Shaw talks to Shiv Wilson on Sky Sports Minus 1 about what makes her so ambitious, being friends with Usain Bolt and THAT Erling Haaland celebration.",
+      "published_label": "19 December 2026 · 10:00",
+      "published_iso": "2026-12-19T10:00:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Manchester City striker Bunny Shaw talks to Shiv Wilson on Sky Sports Minus 1 about what makes her so ambitious, being friends with Usain Bolt and THAT Erling Haaland celebration."
+      ]
+    },
+    {
+      "slug": "13625288",
+      "title": "'Not many places better than Villa' - McGinn ahead of Rogers & Martinez reunion",
+      "url": "https://www.skysports.com/football/news/13625288/john-mcginn-exclusive-aston-villa-captain-hopeful-for-the-future-ahead-of-morgan-rogers-and-emi-martinez-reunion",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-john-mcginn_7436435.jpg?20261218113038",
+      "excerpt": "John McGinn will face off against some familiar faces in Morgan Rogers and Emiliano Martinez versus Chelsea but rather than reminiscing on the past, the Aston Villa captain has full focus on taking the club to new heights in the future.",
+      "published_label": "19 December 2026 · 10:00",
+      "published_iso": "2026-12-19T10:00:00+00:00",
+      "byline": "Interview by Roman Kemp, words by Patrick Rowe",
+      "body": [
+        "John McGinn will face off against some familiar faces in Morgan Rogers and Emiliano Martinez versus Chelsea but rather than reminiscing on the past, the Aston Villa captain has full focus on taking the club to new heights in the future.",
+        "The meeting at Stamford Bridge, live on Monday Night Football , marks the first time Rogers and Martinez will face their former club since leaving in the summer for a combined fee of £124.5m.",
+        "On the back of ending the clubs' near 30-year wait for silverware with their Europa League triumph in Istanbul, the squad was pulled apart from a point of success and Unai Emery was forced to rebuild his squad. Transfer Centre LIVE! | Aston Villa news & transfers 🦁 Aston Villa fixtures & scores | FREE Villa highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
+        "A total of 11 senior players arrived - enough to field a whole new starting line-up - with Zion Suzuki and Johan Manzambi two of the premium signings brought in to fill the void that Martinez and Rogers had left."
+      ]
+    },
+    {
+      "slug": "13625564",
+      "title": "What caused late aggro between the Baggies and Blades?!",
+      "url": "https://www.skysports.com/football/video/13625564/late-aggro-chris-mepham-and-romelle-donovan-come-together-late-on-at-the-hawthorns",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-west-brom-sheffield_7437121.jpg?20261219095908",
+      "excerpt": "Chris Mepham and Romelle Donovan tangle late on in West Brom's 2-0 win at home to Sheffield United - but what caused them to come together?",
+      "published_label": "19 December 2026 · 09:52",
+      "published_iso": "2026-12-19T09:52:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Chris Mepham and Romelle Donovan tangle late on in West Brom's 2-0 win at home to Sheffield United - but what caused them to come together?"
+      ]
+    },
+    {
       "slug": "13625513",
       "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
       "url": "https://www.skysports.com/football/transfer-paper-talk/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
@@ -511,140 +584,67 @@
       ]
     },
     {
-      "slug": "13625459",
-      "title": "Whitwell heads home opening goal for West Brom",
-      "url": "https://www.skysports.com/football/video/13625459/west-brom-vs-sheffield-utd-harry-whitwell-heads-home-early-opening-goal-for-the-baggies",
+      "slug": "13625006",
+      "title": "How are Iraola and De Zerbi's Liverpool and Spurs projects progressing?",
+      "url": "https://www.skysports.com/football/news/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wba_7436886.jpg?20261218201715",
-      "excerpt": "Harry Whitwell opens the scoring for West Bromwich Albion against Sheffield United.",
-      "published_label": "18 December 2026 · 20:13",
-      "published_iso": "2026-12-18T20:13:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-liverpool-spurs_7436453.jpg?20261218112837",
+      "excerpt": "Liverpool face Spurs, live on Sky Sports at Anfield on Saturday, in a meeting between two sides in transition.",
+      "published_label": "18 December 2026 · 11:47",
+      "published_iso": "2026-12-18T11:47:00+00:00",
+      "byline": "Vinny O&#x27;Connor and Michael Bridge",
+      "body": [
+        "Liverpool face Spurs, live on Sky Sports at Anfield on Saturday, in a meeting between two sides in transition.",
+        "Both clubs spent heavily in the transfer market to launch new eras under Andoni Iraola and Roberto De Zerbi respectively, so how are the two projects progressing and what's the mood among supporters as the season nears the halfway point?",
+        "We asked Sky Sports News reporters Vinny O'Connor and Michael Bridge to give us the state of play and tell us about each club's plans ahead of a crucial game - and a potentially crucial January transfer window. Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺 Iraola-ball clicking but midfielder needed",
+        "This is still a side very much in transition, even if the bulk of the work in terms of recruitment has already been done."
+      ]
+    },
+    {
+      "slug": "13625272",
+      "title": "Why I Love: The Twang and Aston Villa",
+      "url": "https://www.skysports.com/football/video/13625272/why-i-love-the-twang-and-aston-villa",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-why-i-love-the-twang_7437133.jpg?20261219103727",
+      "excerpt": "The Twang frontman Phil Etheridge tells us all about his love of Aston Villa. He remembers lighting a candle for Ron Atkinson and the players at church in 1994, and having a poster of his favourite player, Paul Merson, defaced by his bandma…",
+      "published_label": "18 December 2026 · 10:52",
+      "published_iso": "2026-12-18T10:52:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Harry Whitwell opens the scoring for West Bromwich Albion against Sheffield United."
+        "The Twang frontman Phil Etheridge tells us all about his love of Aston Villa. He remembers lighting a candle for Ron Atkinson and the players at church in 1994, and having a poster of his favourite player, Paul Merson, defaced by his bandmates."
       ]
     },
     {
-      "slug": "13625341",
-      "title": "'Talks are going on!' - Arteta confirms Odegaard contract conversations",
-      "url": "https://www.skysports.com/football/video/13625341/arsenal-latest-mikel-arteta-confirms-new-martin-odegaard-contract-talks",
+      "slug": "13624379",
+      "title": "Believe the hype: Ngumoha and Williams-Barnett shining ahead of Anfield clash",
+      "url": "https://www.skysports.com/football/news/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-martin-odegaard-mikel_7436606.jpg?20261218150839",
-      "excerpt": "Arsenal head coach Mikel Arteta confirms talks are ongoing with Martin Ødegaard over a new contract and expects it to be completed by the end of the season.",
-      "published_label": "18 December 2026 · 15:05",
-      "published_iso": "2026-12-18T15:05:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg?20261216094143",
+      "excerpt": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
+      "published_label": "17 December 2026 · 12:00",
+      "published_iso": "2026-12-17T12:00:00+00:00",
+      "byline": "Peter Smith",
+      "body": [
+        "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
+        "The 18-year-olds - born barely more than a month apart - have already lit it up the Premier League.",
+        "Ngumoha has been labelled a \"future superstar\" by Sky Sports pundit Jamie Carragher and, after his stunning stoppage-time winner against Newcastle on his top-flight debut last season, has continued to excite on the flanks for Andoni Iraola this term.",
+        "Williams-Barnett also seized his first opportunity on the big stage, scoring and assisting against Ipswich on his first league start last month to become Spurs' youngest scorer since a certain Gareth Bale. Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺"
+      ]
+    },
+    {
+      "slug": "13625562",
+      "title": "'I wanted something special' - Cantona explains reason behind new documentary",
+      "url": "https://www.skysports.com/football/video/13625562/eric-cantona-explains-reasons-behind-new-documentary",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-eric-cantona-manchester_7437116.jpg?20261219091410",
+      "excerpt": "In a very rare interview with arguably the most iconic player in Premier League history, Eric Cantona and director David Tryhorn sit down with Pat Davison to promote their new film 'Flower of Evil', which you can see on Sky Sports on Sunday…",
+      "published_label": "12 December 2026 · 10:30",
+      "published_iso": "2026-12-12T10:30:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Arsenal head coach Mikel Arteta confirms talks are ongoing with Martin Ødegaard over a new contract and expects it to be completed by the end of the season."
-      ]
-    },
-    {
-      "slug": "13625336",
-      "title": "'The club is working on it' - Iraola discusses potential for midfield arrivals in January",
-      "url": "https://www.skysports.com/football/video/13625336/andoni-iraola-confirms-liverpool-are-planning-on-midfield-incomings",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-iraola-december-presser_7436586.jpg?20261218144915",
-      "excerpt": "Liverpool manager Andoni Iraola has confirmed that the club are 'working on' bringing in some midfield options in the January transfer window.",
-      "published_label": "18 December 2026 · 14:44",
-      "published_iso": "2026-12-18T14:44:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Liverpool manager Andoni Iraola has confirmed that the club are 'working on' bringing in some midfield options in the January transfer window."
-      ]
-    },
-    {
-      "slug": "13625325",
-      "title": "Arteta confirms Odegaard talks and says Kroenkes will decide on new winger",
-      "url": "https://www.skysports.com/football/news/13625325/martin-odegaard-contract-arsenal-in-talks-with-captain-over-new-deal-with-kroenkes-to-decide-on-signing-left-winger-in-january",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-martin-odegaard_7432122.jpg?20261213153852",
-      "excerpt": "Mikel Arteta confirmed Arsenal are in talks with Martin Odegaard over a new contract and said \"that's a question for Stan and Josh [Kroenke]\" when asked if they plan to sign a left winger in January.",
-      "published_label": "18 December 2026 · 14:18",
-      "published_iso": "2026-12-18T14:18:00+00:00",
-      "byline": "Nick Wright",
-      "body": [
-        "Mikel Arteta confirmed Arsenal are in talks with Martin Odegaard over a new contract and said \"that's a question for Stan and Josh [Kroenke]\" when asked if they plan to sign a left winger in January.",
-        "Jurrien Timber became the latest member of Arsenal's squad to put pen to paper on a new deal this week and Arteta is hopeful Odegaard will also be tied down before the end of the season.",
-        "The Arsenal captain, who has made 258 appearances and scored 50 goals for the Gunners since joining from Real Madrid in 2021, is entering the final 18 months of his current contract.",
-        "\"There are talks going on,\" said Arteta. \"I leave that for the club, especially [sporting director] Andrea [Berta], owning that kind of conversation with his agents. Fernandes sums up Utd shot problem, White unlocks Arsenal Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest deals or stream games with no contract 📺"
-      ]
-    },
-    {
-      "slug": "13625253",
-      "title": "Maresca: Appeal process will not impact players wanting to join in January",
-      "url": "https://www.skysports.com/football/news/13625253/man-city-transfer-news-enzo-maresca-says-appeal-over-premier-league-charges-will-not-impact-players-wanting-to-join-in-january-window",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-enzo-maresca-man-city_7436415.jpg?20261218105046",
-      "excerpt": "Enzo Maresca says the appeal process relating to Manchester City's Premier League charges will not impact players wanting to join in January.",
-      "published_label": "18 December 2026 · 10:50",
-      "published_iso": "2026-12-18T10:50:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Enzo Maresca says the appeal process relating to Manchester City's Premier League charges will not impact players wanting to join in January.",
-        "In September, the club were found guilty of over 100 serious breaches of the Premier League's financial rules. Man City deny all wrongdoing, and an appeal has been heard in central London this week.",
-        "The outcome of that is expected before the end of January. If the guilty verdict is upheld, a sanctions hearing will then decide the punishment. This can also be appealed. Man City charges - who decides the outcome and when is it due? Andy Burnham speaks to Man City chairman at G20 Summit",
-        "It could potentially impact transfers with the winter window opening on January 1 - but Maresca does not believe the current process will stop players wanting to join the club."
-      ]
-    },
-    {
-      "slug": "13625267",
-      "title": "Birmingham vs West Ham: A nervy afternoon in store at St Andrews?",
-      "url": "https://www.skysports.com/football/video/13625267/birmingham-city-vs-west-ham-unied-a-nervy-afternoon-in-store-at-st-andrews",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-championship_7436420.jpg?20261218105332",
-      "excerpt": "Speaking on the Essential EFL podcast, Andy Hinchcliffe says he expects Birmingham against West Ham to be a nervy game with plenty on the line for both sides.",
-      "published_label": "18 December 2026 · 10:43",
-      "published_iso": "2026-12-18T10:43:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Speaking on the Essential EFL podcast, Andy Hinchcliffe says he expects Birmingham against West Ham to be a nervy game with plenty on the line for both sides."
-      ]
-    },
-    {
-      "slug": "13625243",
-      "title": "Maresca: No signings planned - but players still want to join Man City",
-      "url": "https://www.skysports.com/football/video/13625243/enzo-maresca-convinced-players-will-still-want-to-come-to-manchester-city-in-january",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-maresca-manchester-city_7436371.jpg?20261218101004",
-      "excerpt": "Enzo Maresca says no players have asked to leave but is convinced players will still want to come to Manchester City in January if they need replacements.",
-      "published_label": "18 December 2026 · 09:57",
-      "published_iso": "2026-12-18T09:57:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Enzo Maresca says no players have asked to leave but is convinced players will still want to come to Manchester City in January if they need replacements."
-      ]
-    },
-    {
-      "slug": "india-vs-sri-lanka-3rd-odi-historic-chase-pitch-report-team-news",
-      "title": "One Win From History: Sri Lanka Eye First-Ever Bilateral Series Victor",
-      "url": "https://www.sportytrader.com/en-in/news/india-vs-sri-lanka-3rd-odi-historic-chase-pitch-report-team-news/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/football/2027/sydney-fc-vs-perth-glory.webp",
-      "excerpt": "With the three-match ODI series deadlocked at 1-1 after Sri Lanka pulled off a stunning chase in Visakhapatnam and India bit back in Bengaluru, the visitors now head into",
-      "published_label": "18 December 2026 · 03:00",
-      "published_iso": "2026-12-18T03:00:00+00:00",
-      "byline": "Devesh Jaganath"
-    },
-    {
-      "slug": "13622626",
-      "title": "Arsenal stepping up Nusa interest ahead of January",
-      "url": "https://www.skysports.com/football/news/13622626/arsenal-transfer-news-antonio-nusa-interest-intensifying-ahead-of-january-transfer-window",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-antonio-nusa-rb-leipzig_7430308.jpg?20261211085312",
-      "excerpt": "Arsenal are believed to be stepping up their interest in RB Leipzig winger Antonio Nusa ahead of the January transfer window.",
-      "published_label": "11 December 2026 · 09:00",
-      "published_iso": "2026-12-11T09:00:00+00:00",
-      "byline": "Sky Sports News&#x27; Adrian Kajumba and Gary Cotterill",
-      "body": [
-        "Arsenal are believed to be stepping up their interest in RB Leipzig winger Antonio Nusa ahead of the January transfer window.",
-        "Adding a new top forward to their ranks, preferably one who operates on the left, is one of their priorities and Nusa continues to impress in Germany.",
-        "Sky Sports News revealed last month that a move for Nusa is something Arsenal are keen to progress with - and it is now understood work is intensifying towards signing the Norway international. Transfer Centre LIVE! | Arsenal news & transfers 🔴⚪ Arsenal fixtures & scores | FREE Arsenal highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
-        "Nusa came close to joining either Tottenham or Brentford in January 2024 from Club Brugge, but joined Leipzig instead the following August where his stock has risen even further."
+        "In a very rare interview with arguably the most iconic player in Premier League history, Eric Cantona and director David Tryhorn sit down with Pat Davison to promote their new film 'Flower of Evil', which you can see on Sky Sports on Sunday night."
       ]
     }
   ]
