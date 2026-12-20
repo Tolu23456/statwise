@@ -1,10 +1,70 @@
 {
-  "synced_at": "2026-12-20T08:11:27+00:00",
+  "synced_at": "2026-12-20T14:33:15+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13626062",
+      "title": "Fujino bags brace and extends Man City's lead!",
+      "url": "https://www.skysports.com/football/video/13626062/aoba-fujino-bags-brace-and-extends-manchester-citys-lead-against-everton",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13626044",
+      "title": "'Right decision!' - Everton equalise after being awarded tight penalty call",
+      "url": "https://www.skysports.com/football/video/13626044/everton-equalise-against-manchester-city-after-being-awarded-tight-penalty-call",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13626076",
+      "title": "Wamser's classy finish seals Man City's win over Everton!",
+      "url": "https://www.skysports.com/football/video/13626076/carlotta-wamsers-classy-finish-seals-manchester-citys-win-over-everton",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13626058",
+      "title": "'Wonderful passage!' - Mead makes it two for Man City!",
+      "url": "https://www.skysports.com/football/video/13626058/beth-mead-makes-it-two-for-manchester-city-against-everton",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13626053",
+      "title": "Huge deflection and own goal by Fitzgerald doubles Gunners' lead",
+      "url": "https://www.skysports.com/football/video/13626053/charlton-vs-arsenal-gunners-lead-by-two-goals-as-lucy-fitzgerald-scores-unfortunate-own-goal",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
     {
       "slug": "13625914",
       "title": "Gakpo double sees Liverpool jump to third in PL table",
@@ -435,205 +495,127 @@
       "kind": "video"
     },
     {
-      "slug": "13622822",
-      "title": "FOUR goals in 10 minutes! Chaos ensues at Goodison Park!",
-      "url": "https://www.skysports.com/football/video/13622822/everton-vs-arsenal-absolute-chaos-four-goals-in-the-space-of-ten-minutes-at-goodison-park",
+      "slug": "13626086",
+      "title": "Osorio heads home first Palace goal to put them ahead against Sunderland",
+      "url": "https://www.skysports.com/football/video/13626086/goal-d-osorio-18-sunderland-0-1-crystal-palace",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13625731",
-      "title": "Wissa's wild celebration leads to suspension... just for goal to be disallowed!",
-      "url": "https://www.skysports.com/football/video/13625731/yoane-wissa-celebrates-against-brentford-but-the-goal-is-disallowed",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-newcastle_7437765.jpg?20261219181808",
-      "excerpt": "Yoane Wissa takes his shirt off and celebrates in front of the Brentford fans... only for his goal to be disallowed for offside and he's booked!",
-      "published_label": "20 December 2026 · 00:00",
-      "published_iso": "2026-12-20T00:00:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-sunderland_7438293.jpg?20261220142427",
+      "excerpt": "Dario Osorio heads home first Crystal Palace goal to put them ahead against Sunderland!",
+      "published_label": "20 December 2026 · 14:23",
+      "published_iso": "2026-12-20T14:23:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Yoane Wissa takes his shirt off and celebrates in front of the Brentford fans... only for his goal to be disallowed for offside and he's booked!"
+        "Dario Osorio heads home first Crystal Palace goal to put them ahead against Sunderland!"
       ]
     },
     {
-      "slug": "13625963",
-      "title": "Papers: Man Utd and Arsenal in race to sign Watkins",
-      "url": "https://www.skysports.com/football/transfer-paper-talk/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk",
+      "slug": "13626024",
+      "title": "WSL: Man City thrash Everton; Russo nets in Arsenal win",
+      "url": "https://www.skysports.com/football/news/13626024/wsl-round-up-man-city-thrash-everton-arsenal-win",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
-      "excerpt": "The top stories and transfer rumours from Sunday's newspapers... PREMIER LEAGUE",
-      "published_label": "19 December 2026 · 22:30",
-      "published_iso": "2026-12-19T22:30:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-beth-mead-man-city_7438225.jpg?20261220132821",
+      "excerpt": "A brace by Aoba Fujino helped Manchester City inflict a 5-1 thrashing on Everton to stay four points behind Women's Super League leaders Chelsea going into 2027.",
+      "published_label": "20 December 2026 · 14:15",
+      "published_iso": "2026-12-20T14:15:00+00:00",
       "byline": "Sky Sports",
       "body": [
-        "The top stories and transfer rumours from Sunday's newspapers... PREMIER LEAGUE",
-        "Arsenal, Manchester United, Tottenham and Everton are all weighing up a move for Ollie Watkins , with the four clubs discussing the possibility of signing the Al-Hilal striker - Daily Mail Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW",
-        "Manchester United want to strengthen at left-back in January and have three players on their radar: Barcelona's Alejandro Balde , Villarreal's Renato Veiga , and Fulham's Antonee Robinson - Daily Mail",
-        "Manchester United target David Raum is understood to be keen on a move to the Premier League. - talkSPORT"
+        "A brace by Aoba Fujino helped Manchester City inflict a 5-1 thrashing on Everton to stay four points behind Women's Super League leaders Chelsea going into 2027.",
+        "Chelsea's hard-fought win at Brighton on Saturday put the pressure on champions City, but they responded with aplomb after a scintillating second-half display.",
+        "Fujino opened the scoring for the hosts after seven minutes, but Holly McNamara's 44th-minute penalty ensured it was level at the break.",
+        "Andre Jeglertz watched Beth Mead restore City's lead after 56 minutes before Fujino completed her brace at the Joie Stadium."
       ]
     },
     {
-      "slug": "13625936",
-      "title": "'It's a clear foul!' - Maddison and Redknapp agree on Spurs' penalty appeal",
-      "url": "https://www.skysports.com/football/video/13625936/james-maddison-claims-spurs-denied-clear-penalty-at-anfield-jamie-redknapp-its-a-penalty",
+      "slug": "13626082",
+      "title": "Man City put five past Everton in dominant display",
+      "url": "https://www.skysports.com/football/video/13626082/manchester-city-5-1-everton-womens-super-league-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-james-maddison-maddison_7437921.jpg?20261219203123",
-      "excerpt": "James Maddison claimed that Tottenham Hotspur were denied a clear penalty for a foul on Destiny Udogie by Liverpool's Bradley Barcola. in Spurs' 2-1 defeat at Anfield in the Premier League.",
-      "published_label": "19 December 2026 · 20:20",
-      "published_iso": "2026-12-19T20:20:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "James Maddison claimed that Tottenham Hotspur were denied a clear penalty for a foul on Destiny Udogie by Liverpool's Bradley Barcola. in Spurs' 2-1 defeat at Anfield in the Premier League."
-      ]
-    },
-    {
-      "slug": "13625687",
-      "title": "Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
-      "url": "https://www.skysports.com/football/news/13625687/xxxx-premier-league-hits-and-misses",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-cody-gakpo-liverpool_7437909.jpg?20261219201829",
-      "excerpt": "Asked about Spurs' reported summer pursuit of Cody Gakpo in the build-up to this game, De Zerbi said: \"It's not correct if I speak about a player and especially if you play against them, it's not right. We will see for the future.\" Liverpoo…",
-      "published_label": "19 December 2026 · 20:20",
-      "published_iso": "2026-12-19T20:20:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Asked about Spurs' reported summer pursuit of Cody Gakpo in the build-up to this game, De Zerbi said: \"It's not correct if I speak about a player and especially if you play against them, it's not right. We will see for the future.\" Liverpool 2-1 Tottenham - Match report & free highlights As it happened | Teams | Stats Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
-        "Fast forward 24 hours and Gakpo was responsible for sending De Zerbi back to north London empty-handed, scoring both goals in Liverpool's 2-1 win. That's now seven goals in his last eight appearances against Tottenham.",
-        "Gakpo's goalscoring instincts are a valuable commodity for Andoni Iraola, especially when Liverpool aren't quite functioning at their free-flowing best. Here is a player who doesn't need a huge volume of touches to decide a football match. Take note, Dominic Solanke and Omar Marmoush who have a combined goals total of three this Premier League season.",
-        "For all the money Tottenham have invested in their forward line, Gakpo is the type of man they need. Lewis Jones Donnarumma is a problem for Man City"
-      ]
-    },
-    {
-      "slug": "13625883",
-      "title": "Motherwell 2-0 Dundee",
-      "url": "https://www.skysports.com/football/video/13625883/motherwell-2-0-dundee-scottish-premiership-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/a0ef08c941e385458ded7a1578e4b4768a4a565f3ead990b7ec191e21061608a_7437798.jpg?20261219182936",
-      "excerpt": "Highlights from the Scottish Premiership match between Motherwell and Dundee",
-      "published_label": "19 December 2026 · 20:15",
-      "published_iso": "2026-12-19T20:15:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438285.jpg?20261220141655",
+      "excerpt": "Highlights of the Women's Super League match between Manchester City and Everton.",
+      "published_label": "20 December 2026 · 14:12",
+      "published_iso": "2026-12-20T14:12:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Highlights from the Scottish Premiership match between Motherwell and Dundee"
+        "Highlights of the Women's Super League match between Manchester City and Everton."
       ]
     },
     {
-      "slug": "13625884",
-      "title": "Late DRAMA as brawl sees double red for Wycombe and Doncaster!",
-      "url": "https://www.skysports.com/football/video/13625884/wycombe-vs-doncaster-drama-as-brawl-sees-double-red-for-wycombe-and-doncaster",
+      "slug": "13626077",
+      "title": "Arsenal gifted two own goals in comfortable victory",
+      "url": "https://www.skysports.com/football/video/13626077/charlton-0-3-arsenal-wsl-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-efl-red-card_7437807.jpg?20261219184115",
-      "excerpt": "There was drama between Wycombe and Doncaster as Connor Taylor and James Husband both saw red after a confrontation at the 90+9th minute.",
-      "published_label": "19 December 2026 · 18:29",
-      "published_iso": "2026-12-19T18:29:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438276.jpg?20261220141201",
+      "excerpt": "Highlights of Charlton against Arsenal in the Women's Super League.",
+      "published_label": "20 December 2026 · 14:01",
+      "published_iso": "2026-12-20T14:01:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "There was drama between Wycombe and Doncaster as Connor Taylor and James Husband both saw red after a confrontation at the 90+9th minute."
+        "Highlights of Charlton against Arsenal in the Women's Super League."
       ]
     },
     {
-      "slug": "13625827",
-      "title": "Calvert-Lewin scores twice to help Leeds beat 10-man Fulham",
-      "url": "https://www.skysports.com/football/video/13625827/leeds-3-0-fulham-premier-league-highlights",
+      "slug": "13626071",
+      "title": "Fowler fires in Man City's fourth!",
+      "url": "https://www.skysports.com/football/video/13626071/mary-fowler-fires-in-manchester-citys-fourth",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-leeds-fulham_7437662.jpg?20261219173103",
-      "excerpt": "FREE TO WATCH: Highlights from Leeds United's match against Fulham in the Premier League.",
-      "published_label": "19 December 2026 · 17:24",
-      "published_iso": "2026-12-19T17:24:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438257.jpg?20261220135604",
+      "excerpt": "Mary Fowler finds the bottom corner to give Manchester City a 4-1 lead over Everton in their Women's Super League clash.",
+      "published_label": "20 December 2026 · 13:53",
+      "published_iso": "2026-12-20T13:53:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "FREE TO WATCH: Highlights from Leeds United's match against Fulham in the Premier League."
+        "Mary Fowler finds the bottom corner to give Manchester City a 4-1 lead over Everton in their Women's Super League clash."
       ]
     },
     {
-      "slug": "13625819",
-      "title": "Haaland double enough to see Man City edge past Hull",
-      "url": "https://www.skysports.com/football/video/13625819/manchester-city-2-1-hull-city-premier-league-highlights",
+      "slug": "13621208",
+      "title": "Duran stars as Celtic cruise to win at Aberdeen",
+      "url": "https://www.skysports.com/football/news/13621208/aberdeen-0-3-celtic-scottish-premiership-champions-cruise-to-win-at-pittodrie",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-manchester-city_7437650.jpg?20261219172349",
-      "excerpt": "Highlights from the Premier League match between Manchester City and Hull City.",
-      "published_label": "19 December 2026 · 17:21",
-      "published_iso": "2026-12-19T17:21:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-celtic-aberdeen-camilo_7438159.jpg?20261220123829",
+      "excerpt": "In-form Camilo Duran struck again as Celtic won 3-0 at Aberdeen to keep the pressure on Rangers in the race for the Scottish Premiership title.",
+      "published_label": "20 December 2026 · 13:50",
+      "published_iso": "2026-12-20T13:50:00+00:00",
+      "byline": "Richard Morgan",
+      "body": [
+        "In-form Camilo Duran struck again as Celtic won 3-0 at Aberdeen to keep the pressure on Rangers in the race for the Scottish Premiership title.",
+        "The striker - brought in from Qarabag last summer - made the all-important breakthrough just before the half-hour mark at a windy Pittodrie with a thunderous near-post finish, the Colombia international's 21st in total already this season, while he has also been involved in 19 goals in his last 17 outings for the champions. As it happened | Teams | Stats Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract",
+        "Joel van den Berg - in for Celtic captain Callum McGregor, missing with a knee injury - soon doubled the visitors' advantage with an impressive near-post finish as Martin O'Neill's side led by two at the break.",
+        "Sam Johnstone's first clean sheet in seven games dating back to November 11, coupled with substitute Luke McCowan's well-taken late strike after a Stuart Armstrong error, ensured Celtic moved to the top of the standings and above Rangers by just a point ahead of their rival's home game with third-placed Hearts later on Sunday. The key moments from Pittodrie..."
+      ]
+    },
+    {
+      "slug": "13626060",
+      "title": "'Didn't need to do that!' - Charlton concede calamitous OG",
+      "url": "https://www.skysports.com/football/video/13626060/charlton-vs-arsenal-a-wonderful-finish-in-the-wrong-net-ashleigh-neville-scores-charltons-second-own-goal-against-arsenal",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438235.jpg?20261220133726",
+      "excerpt": "Charlton score an own goal against Arsenal in their WSL match, this time by Ashleigh Neville.",
+      "published_label": "20 December 2026 · 13:33",
+      "published_iso": "2026-12-20T13:33:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Highlights from the Premier League match between Manchester City and Hull City."
+        "Charlton score an own goal against Arsenal in their WSL match, this time by Ashleigh Neville."
       ]
     },
     {
-      "slug": "13625697",
-      "title": "Barnes brace helps Newcastle demolish Brentford",
-      "url": "https://www.skysports.com/football/video/13625697/brentford-1-4-newcastle-united-premier-league-highlights",
+      "slug": "13626046",
+      "title": "Russo puts Arsenal in the lead before half-time!",
+      "url": "https://www.skysports.com/football/video/13626046/charlton-vs-arsenal-alessia-russo-puts-arsenal-in-the-lead-before-half-time",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-newcastle_7437529.jpg?20261219162343",
-      "excerpt": "Highlights from the Premier League match between Brentford and Newcastle United.",
-      "published_label": "19 December 2026 · 17:15",
-      "published_iso": "2026-12-19T17:15:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438203.jpg?20261220130503",
+      "excerpt": "Alessia Russo scores Arsenal's opener before half-time against Charlton in the WSL.",
+      "published_label": "20 December 2026 · 12:52",
+      "published_iso": "2026-12-20T12:52:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Highlights from the Premier League match between Brentford and Newcastle United."
-      ]
-    },
-    {
-      "slug": "13624047",
-      "title": "Man Utd need to play 'survival football' but will that work against Arsenal?",
-      "url": "https://www.skysports.com/football/news/13624047/should-mauricio-pochettino-wait-to-change-man-utd-style-of-play-until-after-arsenal-trip",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-manchester-united_7435328.jpg?20261217103736",
-      "excerpt": "Manchester United are one bad weekend away from sitting bottom of the Premier League come Christmas Day. The only way to guarantee they aren't is to get a result away from home against the champions.",
-      "published_label": "18 December 2026 · 09:00",
-      "published_iso": "2026-12-18T09:00:00+00:00",
-      "byline": "Callum Bishop",
-      "body": [
-        "Manchester United are one bad weekend away from sitting bottom of the Premier League come Christmas Day. The only way to guarantee they aren't is to get a result away from home against the champions.",
-        "That is some task for Mauricio Pochettino, a man who knows all too well the pressure of facing Arsenal at the Emirates.",
-        "It's safe to say things haven't gone according to plan for the Argentine since swapping the United States for Old Trafford. Arguably, things have got worse . The players are yet to adapt to his style of play and it is only sinking them further into the deepest of waters.",
-        "Whether they like it or not, United are in a relegation battle. Drastic change is needed. Speaking on Monday Night Football , Jamie Carragher was clear on what that had to be ."
-      ]
-    },
-    {
-      "slug": "13624811",
-      "title": "Fernandes sums up Man Utd's shot problem as White unlocks Arsenal",
-      "url": "https://www.skysports.com/football/news/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-bruno-fernandes-ben-white_7435832.png?20261217170354",
-      "excerpt": "Welcome to The Radar , a Sky Sports column where Nick Wright blends data and opinion to shed light on need-to-know Premier League stories. This week:",
-      "published_label": "17 December 2026 · 17:25",
-      "published_iso": "2026-12-17T17:25:00+00:00",
-      "byline": "Nick Wright",
-      "body": [
-        "Welcome to The Radar , a Sky Sports column where Nick Wright blends data and opinion to shed light on need-to-know Premier League stories. This week:",
-        "🔺Fernandes tops wrong shooting metric 🔺White gives Arsenal different dimension 🔺A player to watch this weekend Fernandes shooting conundrum",
-        "Harry Maguire's poor shot choices went under the microscope after Manchester United's defeat by Crystal Palace. \"One of the worst things in football, I think, is seeing a centre-back hit the ball over the bar,\" said Jamie Carragher on Monday Night Football . Man Utd transfer Q&A: Ins, outs and Bruno Fernandes future Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest deals or stream games with no contract 📺",
-        "Maguire was culpable twice in the second half, blasting over from almost identical positions, about 25 yards from goal, with shots worth a meagre 0.05 expected goals combined. \"There is no value in taking the shot there,\" added Carragher."
-      ]
-    },
-    {
-      "slug": "13624095",
-      "title": "PL Predictions: How will your team fare on Sunday?",
-      "url": "https://www.skysports.com/football/news/13624095/premier-league-predictions-and-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/10/768x432/skysports-premier-league-predictions_7385438.jpg?20261024123906",
-      "excerpt": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no con…",
-      "published_label": "17 December 2026 · 14:00",
-      "published_iso": "2026-12-17T14:00:00+00:00",
-      "byline": "Lewis Jones",
-      "body": [
-        "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺 Play our NEW Premier League predictor! Brighton vs Ipswich, Sunday 2pm, live on Sky Sports - PLAY SUPER 6!",
-        "There is a whiff of last-chance saloon about this fixture for Gary O'Neil.",
-        "Winless in nine Premier League games, Ipswich are showing very few signs of being a team capable of dragging themselves out of trouble. It's the ease with which teams are creating chances against them that makes them such an attractive proposition to oppose.",
-        "They've shipped at least two goals in each of their last seven Premier League games and haven't kept a clean sheet in 34 Premier League matches across their last two top-tier campaigns. Failure to shut Brighton out would see them set a new outright Premier League record. Not one for the club's honours board."
+        "Alessia Russo scores Arsenal's opener before half-time against Charlton in the WSL."
       ]
     }
   ]
