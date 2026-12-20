@@ -1,10 +1,34 @@
 {
-  "synced_at": "2026-12-20T00:58:30+00:00",
+  "synced_at": "2026-12-20T08:11:27+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13625914",
+      "title": "Gakpo double sees Liverpool jump to third in PL table",
+      "url": "https://www.skysports.com/football/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13625930",
+      "title": "'His football IQ is NEXT level!' - How big is Trey Nyoni's potential?",
+      "url": "https://www.skysports.com/football/video/13625930/jamie-redknapp-and-daniel-sturridge-heap-praise-on-young-liverpool-star-trey-nyoni",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
     {
       "slug": "13625767",
       "title": "Burnley 3-3 Stoke City",
@@ -423,6 +447,21 @@
       "kind": "video"
     },
     {
+      "slug": "13625731",
+      "title": "Wissa's wild celebration leads to suspension... just for goal to be disallowed!",
+      "url": "https://www.skysports.com/football/video/13625731/yoane-wissa-celebrates-against-brentford-but-the-goal-is-disallowed",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-newcastle_7437765.jpg?20261219181808",
+      "excerpt": "Yoane Wissa takes his shirt off and celebrates in front of the Brentford fans... only for his goal to be disallowed for offside and he's booked!",
+      "published_label": "20 December 2026 · 00:00",
+      "published_iso": "2026-12-20T00:00:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Yoane Wissa takes his shirt off and celebrates in front of the Brentford fans... only for his goal to be disallowed for offside and he's booked!"
+      ]
+    },
+    {
       "slug": "13625963",
       "title": "Papers: Man Utd and Arsenal in race to sign Watkins",
       "url": "https://www.skysports.com/football/transfer-paper-talk/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk",
@@ -487,165 +526,114 @@
       ]
     },
     {
-      "slug": "13625921",
-      "title": "St Mirren 2-2 Falkirk",
-      "url": "https://www.skysports.com/football/video/13625921/st-mirren-2-2-falkirk-scottish-premiership-highlights",
+      "slug": "13625884",
+      "title": "Late DRAMA as brawl sees double red for Wycombe and Doncaster!",
+      "url": "https://www.skysports.com/football/video/13625884/wycombe-vs-doncaster-drama-as-brawl-sees-double-red-for-wycombe-and-doncaster",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/e1019b1f3afb909a75b55a81f52e4c65aea64773c55282470a5b709e928f30c6_7437894.jpg?20261219195331",
-      "excerpt": "Watch the highlights from the Scottish Premiership match between St Mirren and Falkirk.",
-      "published_label": "19 December 2026 · 20:15",
-      "published_iso": "2026-12-19T20:15:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-efl-red-card_7437807.jpg?20261219184115",
+      "excerpt": "There was drama between Wycombe and Doncaster as Connor Taylor and James Husband both saw red after a confrontation at the 90+9th minute.",
+      "published_label": "19 December 2026 · 18:29",
+      "published_iso": "2026-12-19T18:29:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Watch the highlights from the Scottish Premiership match between St Mirren and Falkirk."
+        "There was drama between Wycombe and Doncaster as Connor Taylor and James Husband both saw red after a confrontation at the 90+9th minute."
       ]
     },
     {
-      "slug": "13625895",
-      "title": "Dundee Utd 1-0 Kilmarnock",
-      "url": "https://www.skysports.com/football/video/13625895/dundee-united-1-0-kilmarnock-scottish-premiership-highlights",
+      "slug": "13625827",
+      "title": "Calvert-Lewin scores twice to help Leeds beat 10-man Fulham",
+      "url": "https://www.skysports.com/football/video/13625827/leeds-3-0-fulham-premier-league-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/2225af4da52458530560ce0b9443a1438ecfbfe6d9ce288df3c7b553caa2b8c8_7437838.jpg?20261219191021",
-      "excerpt": "Watch highlights from the Scottish Premiership match between Dundee United and Kilmarnock.",
-      "published_label": "19 December 2026 · 20:15",
-      "published_iso": "2026-12-19T20:15:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-leeds-fulham_7437662.jpg?20261219173103",
+      "excerpt": "FREE TO WATCH: Highlights from Leeds United's match against Fulham in the Premier League.",
+      "published_label": "19 December 2026 · 17:24",
+      "published_iso": "2026-12-19T17:24:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Watch highlights from the Scottish Premiership match between Dundee United and Kilmarnock."
+        "FREE TO WATCH: Highlights from Leeds United's match against Fulham in the Premier League."
       ]
     },
     {
-      "slug": "13625896",
-      "title": "Hibernian 2-2 St Johnstone",
-      "url": "https://www.skysports.com/football/video/13625896/hibernian-2-2-st-johnstone-scottish-premiership-highlights",
+      "slug": "13625819",
+      "title": "Haaland double enough to see Man City edge past Hull",
+      "url": "https://www.skysports.com/football/video/13625819/manchester-city-2-1-hull-city-premier-league-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/38283bed169a010fed954a8b75d92d25f00a1f318a14a8a772430b3039971914_7437830.jpg?20261219190301",
-      "excerpt": "Highlights from the Scottish Premiership match between Hibernian and St Johnstone.",
-      "published_label": "19 December 2026 · 20:15",
-      "published_iso": "2026-12-19T20:15:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-manchester-city_7437650.jpg?20261219172349",
+      "excerpt": "Highlights from the Premier League match between Manchester City and Hull City.",
+      "published_label": "19 December 2026 · 17:21",
+      "published_iso": "2026-12-19T17:21:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Highlights from the Scottish Premiership match between Hibernian and St Johnstone."
+        "Highlights from the Premier League match between Manchester City and Hull City."
       ]
     },
     {
-      "slug": "13625933",
-      "title": "De Zerbi: 'We will wait for the excuse' after Spurs denied penalty",
-      "url": "https://www.skysports.com/football/news/13625933/roberto-de-zerbi-demands-answers-over-spurs-penalty-decision-we-will-wait-for-the-excuse",
+      "slug": "13625697",
+      "title": "Barnes brace helps Newcastle demolish Brentford",
+      "url": "https://www.skysports.com/football/video/13625697/brentford-1-4-newcastle-united-premier-league-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-de-zerbi-spurs_7437919.jpg?20261219203032",
-      "excerpt": "James Maddison and Roberto De Zerbi were left frustrated by the decision not to award Tottenham a penalty moments before Liverpool scored their late winner in a 2-1 victory at Anfield.",
-      "published_label": "19 December 2026 · 20:09",
-      "published_iso": "2026-12-19T20:09:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "James Maddison and Roberto De Zerbi were left frustrated by the decision not to award Tottenham a penalty moments before Liverpool scored their late winner in a 2-1 victory at Anfield.",
-        "With the score at 1-1, Bradley Barcola appeared to clip Destiny Udogie inside the penalty area as the Spurs defender raced onto a pass from Maddison.",
-        "Referee Chris Kavanagh waved away Tottenham's appeals and VAR opted not to intervene before Cody Gakpo scored his second goal of the game to condemn Spurs to defeat. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "De Zerbi was left frustrated, claiming Tottenham would receive an explanation for the decision after the game, referencing previous frustrations with officiating decisions."
-      ]
-    },
-    {
-      "slug": "13625764",
-      "title": "Middlesbrough 1-0 Portsmouth",
-      "url": "https://www.skysports.com/football/video/13625764/middlesbrough-1-0-portsmouth-championship-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/e68feca20cdc1738b5d8236a18238fed4b5807ef1b79b81452f8719c726ac749_7437603.jpg?20261219170608",
-      "excerpt": "Highlights of the Sky Bet Championship match between Middlesbrough and Portsmouth.",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-newcastle_7437529.jpg?20261219162343",
+      "excerpt": "Highlights from the Premier League match between Brentford and Newcastle United.",
       "published_label": "19 December 2026 · 17:15",
       "published_iso": "2026-12-19T17:15:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Highlights of the Sky Bet Championship match between Middlesbrough and Portsmouth."
+        "Highlights from the Premier League match between Brentford and Newcastle United."
       ]
     },
     {
-      "slug": "13623815",
-      "title": "Leeds late show sinks 10-man Fulham as VAR takes centre-stage",
-      "url": "https://www.skysports.com/football/news/13623815/leeds-3-0-fulham-dominic-calvert-lewin-scores-twice-as-daniel-farkes-whites-climb-to-fifth-in-the-premier-league",
+      "slug": "13624047",
+      "title": "Man Utd need to play 'survival football' but will that work against Arsenal?",
+      "url": "https://www.skysports.com/football/news/13624047/should-mauricio-pochettino-wait-to-change-man-utd-style-of-play-until-after-arsenal-trip",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-dominic-clavert-lewin_7437562.jpg?20261219164535",
-      "excerpt": "Leeds won a fourth straight Premier League match for the first time in 25 years and climbed to fifth after beating 10-man Fulham 3-0 in a game where VAR took centre-stage again.",
-      "published_label": "19 December 2026 · 17:00",
-      "published_iso": "2026-12-19T17:00:00+00:00",
-      "byline": "Dan Long",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-manchester-united_7435328.jpg?20261217103736",
+      "excerpt": "Manchester United are one bad weekend away from sitting bottom of the Premier League come Christmas Day. The only way to guarantee they aren't is to get a result away from home against the champions.",
+      "published_label": "18 December 2026 · 09:00",
+      "published_iso": "2026-12-18T09:00:00+00:00",
+      "byline": "Callum Bishop",
       "body": [
-        "Leeds won a fourth straight Premier League match for the first time in 25 years and climbed to fifth after beating 10-man Fulham 3-0 in a game where VAR took centre-stage again.",
-        "Dominic Calvert-Lewin scored the opener, tapping in after his penalty was initially saved by Bernd Leno, and scored another in second-half stoppage time, after Dan James had made it 2-0.",
-        "But the game was memorable for other incidents away from the attacking output of the hosts. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "Nine minutes in, Rodrigo Muniz swivelled just beyond halfway and ran on, with Nico Elvedi for company. The Leeds defender appeared to push his opponent off-balance, which earned him a yellow card."
+        "Manchester United are one bad weekend away from sitting bottom of the Premier League come Christmas Day. The only way to guarantee they aren't is to get a result away from home against the champions.",
+        "That is some task for Mauricio Pochettino, a man who knows all too well the pressure of facing Arsenal at the Emirates.",
+        "It's safe to say things haven't gone according to plan for the Argentine since swapping the United States for Old Trafford. Arguably, things have got worse . The players are yet to adapt to his style of play and it is only sinking them further into the deepest of waters.",
+        "Whether they like it or not, United are in a relegation battle. Drastic change is needed. Speaking on Monday Night Football , Jamie Carragher was clear on what that had to be ."
       ]
     },
     {
-      "slug": "13621186",
-      "title": "Falkirk comeback earns draw at St Mirren",
-      "url": "https://www.skysports.com/football/news/13621186/st-mirren-2-2-falkirk-ross-maciver-and-ethan-laidlaw-earn-visitors-comeback-in-scottish-premiership-draw",
+      "slug": "13624811",
+      "title": "Fernandes sums up Man Utd's shot problem as White unlocks Arsenal",
+      "url": "https://www.skysports.com/football/news/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-ethan-laidlaw-falkirk_7437730.jpg?20261219180458",
-      "excerpt": "Falkirk substitutes Ross MacIver and Ethan Laidlaw struck to secure manager John McGlynn a thrilling comeback 2-2 draw at St Mirren on his 65th birthday.",
-      "published_label": "19 December 2026 · 17:00",
-      "published_iso": "2026-12-19T17:00:00+00:00",
-      "byline": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-bruno-fernandes-ben-white_7435832.png?20261217170354",
+      "excerpt": "Welcome to The Radar , a Sky Sports column where Nick Wright blends data and opinion to shed light on need-to-know Premier League stories. This week:",
+      "published_label": "17 December 2026 · 17:25",
+      "published_iso": "2026-12-17T17:25:00+00:00",
+      "byline": "Nick Wright",
       "body": [
-        "Falkirk substitutes Ross MacIver and Ethan Laidlaw struck to secure manager John McGlynn a thrilling comeback 2-2 draw at St Mirren on his 65th birthday.",
-        "There was little hint that the veteran manager might have something to celebrate as his team trailed 2-0 at half-time, with Fraser Taylor and Henry Fieldson on target for the Paisley hosts.",
-        "However, McGlynn's inspired changes sparked the turnaround as MacIver halved the deficit before Laidlaw levelled with his first touch after 68 minutes to keep Falkirk fourth in the William Hill Premiership.",
-        "McGlynn welcomed back top-scorer Jacob Murrell and Leon McCann from injury while St Mirren were unchanged from the victory at Dundee United, and it all clicked into place for them again immediately. Teams | Stats Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract"
+        "Welcome to The Radar , a Sky Sports column where Nick Wright blends data and opinion to shed light on need-to-know Premier League stories. This week:",
+        "🔺Fernandes tops wrong shooting metric 🔺White gives Arsenal different dimension 🔺A player to watch this weekend Fernandes shooting conundrum",
+        "Harry Maguire's poor shot choices went under the microscope after Manchester United's defeat by Crystal Palace. \"One of the worst things in football, I think, is seeing a centre-back hit the ball over the bar,\" said Jamie Carragher on Monday Night Football . Man Utd transfer Q&A: Ins, outs and Bruno Fernandes future Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest deals or stream games with no contract 📺",
+        "Maguire was culpable twice in the second half, blasting over from almost identical positions, about 25 yards from goal, with shots worth a meagre 0.05 expected goals combined. \"There is no value in taking the shot there,\" added Carragher."
       ]
     },
     {
-      "slug": "13621185",
-      "title": "Motherwell close in on top six with win against managerless Dundee",
-      "url": "https://www.skysports.com/football/news/13621185/motherwell-2-0-dundee-hosts-put-themselves-within-touching-distance-of-scottish-premiership-top-six-with-win",
+      "slug": "13624095",
+      "title": "PL Predictions: How will your team fare on Sunday?",
+      "url": "https://www.skysports.com/football/news/13624095/premier-league-predictions-and-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-motherwell-alex-lowry_7437790.jpg?20261219182702",
-      "excerpt": "Motherwell pulled themselves to within touching distance of the Scottish Premiership top six with a 2-0 home win over managerless Dundee.",
-      "published_label": "19 December 2026 · 17:00",
-      "published_iso": "2026-12-19T17:00:00+00:00",
-      "byline": "Sky Sports",
+      "image": "https://e0.365dm.com/26/10/768x432/skysports-premier-league-predictions_7385438.jpg?20261024123906",
+      "excerpt": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no con…",
+      "published_label": "17 December 2026 · 14:00",
+      "published_iso": "2026-12-17T14:00:00+00:00",
+      "byline": "Lewis Jones",
       "body": [
-        "Motherwell pulled themselves to within touching distance of the Scottish Premiership top six with a 2-0 home win over managerless Dundee.",
-        "Dundee goalkeeper Owen Goodman handed Motherwell a pre-Christmas gift as he clawed an Emmanuel Longelo shot into his own net to give them the lead in 36 minutes, and Alex Lowry bagged a second seven minutes into the second half to secure the win.",
-        "That presented the Steelmen with only their fourth home win all season, and a first in four games, while Dundee are just above the play-off zone. They are now in eighth, a point from the top six.",
-        "Longelo went on a run down the left just after the half-hour and when his shot deflected off the post, it hit the keeper and bounced into the net. Teams | Stats Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract"
-      ]
-    },
-    {
-      "slug": "13621179",
-      "title": "Diabate's stoppage-time goal earns St Johnstone draw at Hibs",
-      "url": "https://www.skysports.com/football/news/13621179/hibernian-2-2-st-johnstone-cheick-diabates-stoppage-time-goal-earns-st-johnstone-fightback-draw-in-scottish-premiership-clash",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-cheick-diabate-st-johnstone_7437754.jpg?20261219181436",
-      "excerpt": "Cheick Diabate earned St Johnstone a point in stoppage time as the visitors produced a stunning fightback to leave Hibernian shell-shocked.",
-      "published_label": "19 December 2026 · 17:00",
-      "published_iso": "2026-12-19T17:00:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Cheick Diabate earned St Johnstone a point in stoppage time as the visitors produced a stunning fightback to leave Hibernian shell-shocked.",
-        "Hibs were in command thanks to Owen Elding's first-half double, but Grant Hanley let Saints back into the game with an own goal 10 minutes from time.",
-        "Then visitors' pressure paid off in the second minute of added time when defender Diabate headed home Enes Alic's free-kick in a crowded box to earn a 2-2 draw.",
-        "It was another kick in the teeth for Hibernian following their Premier Sports Cup final loss to Rangers, although the Easter Road outfit did have the small consolation of climbing off the Scottish Premiership table on goal difference. Teams | Stats Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract"
-      ]
-    },
-    {
-      "slug": "13621175",
-      "title": "Dundee United end winless home run with Kilmarnock victory",
-      "url": "https://www.skysports.com/football/news/13621175/dundee-united-1-0-kilmarnock-hosts-end-run-of-winless-home-games-with-scottish-premiership-victory",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-dundee-united-zac-sapsford_7437809.jpg?20261219184252",
-      "excerpt": "Dundee United ended a run of successive home defeats with a 1-0 win over Kilmarnock at Tannadice.",
-      "published_label": "19 December 2026 · 17:00",
-      "published_iso": "2026-12-19T17:00:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Dundee United ended a run of successive home defeats with a 1-0 win over Kilmarnock at Tannadice.",
-        "The Terrors scored the only goal of the game through Zac Sapsford in the second half and dominated the contest, although the visitors hit the woodwork late on.",
-        "The result leaves United in fifth place in the Premiership table but Kilmarnock slip to the bottom.",
-        "The hosts made three changes to the starting line-up that lost to St Mirren last Saturday with Dylan Tait, Daniel Bennie and Abdoulaye Yoro replacing Pan Camara, Mehdi Merghem and the injured Lyall Cameron. Teams | Stats Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract"
+        "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺 Play our NEW Premier League predictor! Brighton vs Ipswich, Sunday 2pm, live on Sky Sports - PLAY SUPER 6!",
+        "There is a whiff of last-chance saloon about this fixture for Gary O'Neil.",
+        "Winless in nine Premier League games, Ipswich are showing very few signs of being a team capable of dragging themselves out of trouble. It's the ease with which teams are creating chances against them that makes them such an attractive proposition to oppose.",
+        "They've shipped at least two goals in each of their last seven Premier League games and haven't kept a clean sheet in 34 Premier League matches across their last two top-tier campaigns. Failure to shut Brighton out would see them set a new outright Premier League record. Not one for the club's honours board."
       ]
     }
   ]
