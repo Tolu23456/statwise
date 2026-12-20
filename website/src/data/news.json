@@ -1,10 +1,58 @@
 {
-  "synced_at": "2026-12-20T14:33:15+00:00",
+  "synced_at": "2026-12-20T20:05:45+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13626264",
+      "title": "'Relegation WON'T happen to Man Utd' - Keane reacts to Bruno's bold statement",
+      "url": "https://www.skysports.com/football/video/13626264/bruno-fernandes-insists-manchester-united-wont-go-down-roy-keane-agrees",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13626255",
+      "title": "Arsenal hold on to beat Man Utd despite fightback from bottom side",
+      "url": "https://www.skysports.com/football/video/13626255/arsenal-3-2-manchester-united-premier-league-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13626220",
+      "title": "'You have to be punished for being stupid!' - Keane and Wright disagree on Man Utd penalty decision",
+      "url": "https://www.skysports.com/football/video/13626220/arsenal-vs-man-utd-roy-keane-and-ian-wright-disagree-on-penalty-decision",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13626231",
+      "title": "Sutton impressed by McInnes mentality: 'Rangers are the team to beat!'",
+      "url": "https://www.skysports.com/football/video/13626231/rangers-chris-sutton-impressed-by-derek-mcinnes-mentality",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
     {
       "slug": "13626062",
       "title": "Fujino bags brace and extends Man City's lead!",
@@ -449,173 +497,131 @@
       "byline": ""
     },
     {
-      "slug": "13616465",
-      "title": "Stoke battle past West Brom",
-      "url": "https://www.skysports.com/football/news/13616465/stoke-city-1-0-west-brom-ethan-galbraith-nets-winner-for-potters",
+      "slug": "13623826",
+      "title": "Brighton thrash Ipswich to end O'Neil's tenure",
+      "url": "https://www.skysports.com/football/news/13623826/brighton-4-0-ipswich-seagulls-run-riot-to-end-gary-oneils-tenure-as-tractor-boys-boss",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-diego-gomez-brighton_7438324.jpg?20261220144447",
+      "excerpt": "Ipswich's 4-0 loss at Brighton proved to be Gary O'Neil's final game in charge as Town boss after he was sacked just hours following the defeat.",
+      "published_label": "20 December 2026 · 19:55",
+      "published_iso": "2026-12-20T19:55:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Ipswich's 4-0 loss at Brighton proved to be Gary O'Neil's final game in charge as Town boss after he was sacked just hours following the defeat.",
+        "Sunday's result proved to be the final straw for O'Neil, with the Tractor Boys now winless in 10 matches, including four defeats in a row, and stuck in the Premier League relegation zone.",
+        "Ipswich were outclassed at Brighton as Diego Gomez's double, a long-range strike from Pascal Gross and a header from sub Yankuba Minteh with his first touch secured Brighton's sixth home win of the season as the Seagulls moved up to third in the Premier League.",
+        "Ipswich have also now gone 35 top-flight games without a clean sheet - an outright Premier League record."
+      ]
     },
     {
-      "slug": "13622624",
-      "title": "Arsenal rediscover clinical edge in post-Slegers Everton thrashing",
-      "url": "https://www.skysports.com/football/news/13622624/everton-1-4-arsenal-the-gunners-dominate-in-first-wsl-game-since-renee-slegers-sacking",
+      "slug": "13626275",
+      "title": "'Cool your jets!' - Micah & Keane's HEATED debate over Rashford!",
+      "url": "https://www.skysports.com/football/video/13626275/micah-richards-and-roy-keane-get-into-heated-debate-over-man-utds-marcus-rashford",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13622830",
-      "title": "Gunners cruise to victory in thrilling goal-fest",
-      "url": "https://www.skysports.com/football/video/13622830/everton-1-4-arsenal-wsl-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13622831",
-      "title": "Spurs edge Charlton to secure three points",
-      "url": "https://www.skysports.com/football/video/13622831/tottenham-hotspur-1-0-charlton-athletic-wsl-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13626086",
-      "title": "Osorio heads home first Palace goal to put them ahead against Sunderland",
-      "url": "https://www.skysports.com/football/video/13626086/goal-d-osorio-18-sunderland-0-1-crystal-palace",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-sunderland_7438293.jpg?20261220142427",
-      "excerpt": "Dario Osorio heads home first Crystal Palace goal to put them ahead against Sunderland!",
-      "published_label": "20 December 2026 · 14:23",
-      "published_iso": "2026-12-20T14:23:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-keane-micah-rashford_7438776.jpg?20261220192845",
+      "excerpt": "Micah Richards and Roy Keane get themselves into a big heated debate over Manchester United's Marcus Rashford.",
+      "published_label": "20 December 2026 · 19:22",
+      "published_iso": "2026-12-20T19:22:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Dario Osorio heads home first Crystal Palace goal to put them ahead against Sunderland!"
+        "Micah Richards and Roy Keane get themselves into a big heated debate over Manchester United's Marcus Rashford."
       ]
     },
     {
-      "slug": "13626024",
-      "title": "WSL: Man City thrash Everton; Russo nets in Arsenal win",
-      "url": "https://www.skysports.com/football/news/13626024/wsl-round-up-man-city-thrash-everton-arsenal-win",
+      "slug": "13626271",
+      "title": "Man Utd bottom at Christmas - but can they avoid the drop?",
+      "url": "https://www.skysports.com/football/video/13626271/manchester-united-bottom-on-christmas-day-can-they-still-avoid-the-drop",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-beth-mead-man-city_7438225.jpg?20261220132821",
-      "excerpt": "A brace by Aoba Fujino helped Manchester City inflict a 5-1 thrashing on Everton to stay four points behind Women's Super League leaders Chelsea going into 2027.",
-      "published_label": "20 December 2026 · 14:15",
-      "published_iso": "2026-12-20T14:15:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "A brace by Aoba Fujino helped Manchester City inflict a 5-1 thrashing on Everton to stay four points behind Women's Super League leaders Chelsea going into 2027.",
-        "Chelsea's hard-fought win at Brighton on Saturday put the pressure on champions City, but they responded with aplomb after a scintillating second-half display.",
-        "Fujino opened the scoring for the hosts after seven minutes, but Holly McNamara's 44th-minute penalty ensured it was level at the break.",
-        "Andre Jeglertz watched Beth Mead restore City's lead after 56 minutes before Fujino completed her brace at the Joie Stadium."
-      ]
-    },
-    {
-      "slug": "13626082",
-      "title": "Man City put five past Everton in dominant display",
-      "url": "https://www.skysports.com/football/video/13626082/manchester-city-5-1-everton-womens-super-league-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438285.jpg?20261220141655",
-      "excerpt": "Highlights of the Women's Super League match between Manchester City and Everton.",
-      "published_label": "20 December 2026 · 14:12",
-      "published_iso": "2026-12-20T14:12:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-pochettino_7438764.jpg?20261220191234",
+      "excerpt": "After Manchester United find themselves rock bottom this Christmas, Sky Sports' Dave Reed reveals that other teams have managed to avoid the drop. But can the Red Devils do it?",
+      "published_label": "20 December 2026 · 19:06",
+      "published_iso": "2026-12-20T19:06:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Highlights of the Women's Super League match between Manchester City and Everton."
+        "After Manchester United find themselves rock bottom this Christmas, Sky Sports' Dave Reed reveals that other teams have managed to avoid the drop. But can the Red Devils do it?"
       ]
     },
     {
-      "slug": "13626077",
-      "title": "Arsenal gifted two own goals in comfortable victory",
-      "url": "https://www.skysports.com/football/video/13626077/charlton-0-3-arsenal-wsl-highlights",
+      "slug": "13626270",
+      "title": "Fernandes says relegation 'won't happen' to Man Utd",
+      "url": "https://www.skysports.com/football/news/13626270/bruno-fernandes-insists-relegation-wont-happen-to-man-utd-despite-club-being-bottom-of-table-at-christmas",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438276.jpg?20261220141201",
-      "excerpt": "Highlights of Charlton against Arsenal in the Women's Super League.",
-      "published_label": "20 December 2026 · 14:01",
-      "published_iso": "2026-12-20T14:01:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-bruno-fernandes-man-utd_7438720.jpg?20261220183802",
+      "excerpt": "Bruno Fernandes has insisted Manchester United will not be relegated this season despite the club sitting at the bottom of the Premier League table at Christmas.",
+      "published_label": "20 December 2026 · 19:03",
+      "published_iso": "2026-12-20T19:03:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Bruno Fernandes has insisted Manchester United will not be relegated this season despite the club sitting at the bottom of the Premier League table at Christmas.",
+        "United fell to their 12th defeat of the season across all competitions following a 3-2 loss at Arsenal.",
+        "It is only the third time in their history that United have been bottom of the top flight at Christmas. The other times were in 1930 and 1936.",
+        "Ominously, 88 per cent of the teams who have been in last place on December 25 have been relegated. That's 30 out of the 34 teams."
+      ]
+    },
+    {
+      "slug": "13626266",
+      "title": "'They're quite tasty!' - Neville discusses Man Utd's next two BIG home games",
+      "url": "https://www.skysports.com/football/video/13626266/gary-neville-discusses-manchester-uniteds-huge-fixtures-over-the-christmas-period",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-utd-neville_7438780.jpg?20261220193137",
+      "excerpt": "Gary Neville discusses Manchester United's next two Premier League fixtures against Nottingham Forest and Sunderland and just how badly they need two wins to pull them out of the relegation zone.",
+      "published_label": "20 December 2026 · 18:59",
+      "published_iso": "2026-12-20T18:59:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Highlights of Charlton against Arsenal in the Women's Super League."
+        "Gary Neville discusses Manchester United's next two Premier League fixtures against Nottingham Forest and Sunderland and just how badly they need two wins to pull them out of the relegation zone."
       ]
     },
     {
-      "slug": "13626071",
-      "title": "Fowler fires in Man City's fourth!",
-      "url": "https://www.skysports.com/football/video/13626071/mary-fowler-fires-in-manchester-citys-fourth",
+      "slug": "13623827",
+      "title": "Arsenal edge thriller to leave Man Utd bottom at Christmas",
+      "url": "https://www.skysports.com/football/news/13623827/arsenal-3-2-man-utd-kai-havertz-goal-decisive-as-gunners-leave-red-devils-bottom-of-premier-league-at-christmas",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438257.jpg?20261220135604",
-      "excerpt": "Mary Fowler finds the bottom corner to give Manchester City a 4-1 lead over Everton in their Women's Super League clash.",
-      "published_label": "20 December 2026 · 13:53",
-      "published_iso": "2026-12-20T13:53:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-kai-havertz-arsenal_7438656.jpg?20261220174625",
+      "excerpt": "Arsenal left Manchester United bottom of the table at Christmas for the first time since 1936 with a 3-2 win at the Emirates Stadium.",
+      "published_label": "20 December 2026 · 18:30",
+      "published_iso": "2026-12-20T18:30:00+00:00",
+      "byline": "Nick Wright",
+      "body": [
+        "Arsenal left Manchester United bottom of the table at Christmas for the first time since 1936 with a 3-2 win at the Emirates Stadium.",
+        "The Gunners roared into a two-goal first-half lead through Christos Tzolis and Piero Hincapie but Bruno Fernandes converted a contentious penalty before the break, then reduced the deficit for a second time after Kai Havertz had struck Arsenal's third.",
+        "Fernandes' second goal set up a nervy finale for the champions, with United inches away from equalising when Diogo Dalot struck the post. Fernandes also fired narrowly wide on a hat-trick.",
+        "But leaders Arsenal held on, despite a sloppy second-half performance, to re-open their six-point lead over second-placed Manchester City and leave United bottom at Christmas for only the third time in their history, a point behind Ipswich and Crystal Palace. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺"
+      ]
+    },
+    {
+      "slug": "13626250",
+      "title": "Llorente thunderbolt helps Atletico to victory over Celta",
+      "url": "https://www.skysports.com/football/video/13626250/celta-vigo-0-2-atletico-madrid-la-liga-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-laliga-atletico-madrid_7438771.jpg?20261220192630",
+      "excerpt": "Highlights of Celta Vigo's match against Atletico Madrid from La Liga.",
+      "published_label": "20 December 2026 · 18:22",
+      "published_iso": "2026-12-20T18:22:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Mary Fowler finds the bottom corner to give Manchester City a 4-1 lead over Everton in their Women's Super League clash."
+        "Highlights of Celta Vigo's match against Atletico Madrid from La Liga."
       ]
     },
     {
-      "slug": "13621208",
-      "title": "Duran stars as Celtic cruise to win at Aberdeen",
-      "url": "https://www.skysports.com/football/news/13621208/aberdeen-0-3-celtic-scottish-premiership-champions-cruise-to-win-at-pittodrie",
+      "slug": "13623119",
+      "title": "Ipswich sack manager O'Neil",
+      "url": "https://www.skysports.com/football/news/13623119/ipswich-sack-manager-gary-oneil-after-heavy-defeat-at-brighton-with-club-in-premier-league-relegation-zone",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-celtic-aberdeen-camilo_7438159.jpg?20261220123829",
-      "excerpt": "In-form Camilo Duran struck again as Celtic won 3-0 at Aberdeen to keep the pressure on Rangers in the race for the Scottish Premiership title.",
-      "published_label": "20 December 2026 · 13:50",
-      "published_iso": "2026-12-20T13:50:00+00:00",
-      "byline": "Richard Morgan",
-      "body": [
-        "In-form Camilo Duran struck again as Celtic won 3-0 at Aberdeen to keep the pressure on Rangers in the race for the Scottish Premiership title.",
-        "The striker - brought in from Qarabag last summer - made the all-important breakthrough just before the half-hour mark at a windy Pittodrie with a thunderous near-post finish, the Colombia international's 21st in total already this season, while he has also been involved in 19 goals in his last 17 outings for the champions. As it happened | Teams | Stats Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract",
-        "Joel van den Berg - in for Celtic captain Callum McGregor, missing with a knee injury - soon doubled the visitors' advantage with an impressive near-post finish as Martin O'Neill's side led by two at the break.",
-        "Sam Johnstone's first clean sheet in seven games dating back to November 11, coupled with substitute Luke McCowan's well-taken late strike after a Stuart Armstrong error, ensured Celtic moved to the top of the standings and above Rangers by just a point ahead of their rival's home game with third-placed Hearts later on Sunday. The key moments from Pittodrie..."
-      ]
-    },
-    {
-      "slug": "13626060",
-      "title": "'Didn't need to do that!' - Charlton concede calamitous OG",
-      "url": "https://www.skysports.com/football/video/13626060/charlton-vs-arsenal-a-wonderful-finish-in-the-wrong-net-ashleigh-neville-scores-charltons-second-own-goal-against-arsenal",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438235.jpg?20261220133726",
-      "excerpt": "Charlton score an own goal against Arsenal in their WSL match, this time by Ashleigh Neville.",
-      "published_label": "20 December 2026 · 13:33",
-      "published_iso": "2026-12-20T13:33:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-gary-o-neil-ipswich_7431312.jpg?20261212154257",
+      "excerpt": "Gary O'Neil has been sacked as Ipswich manager in the wake of Sunday’s 4-0 loss to Brighton.",
+      "published_label": "12 December 2026 · 17:23",
+      "published_iso": "2026-12-12T17:23:00+00:00",
       "byline": "Sky Sports",
-      "kind": "video",
       "body": [
-        "Charlton score an own goal against Arsenal in their WSL match, this time by Ashleigh Neville."
-      ]
-    },
-    {
-      "slug": "13626046",
-      "title": "Russo puts Arsenal in the lead before half-time!",
-      "url": "https://www.skysports.com/football/video/13626046/charlton-vs-arsenal-alessia-russo-puts-arsenal-in-the-lead-before-half-time",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438203.jpg?20261220130503",
-      "excerpt": "Alessia Russo scores Arsenal's opener before half-time against Charlton in the WSL.",
-      "published_label": "20 December 2026 · 12:52",
-      "published_iso": "2026-12-20T12:52:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Alessia Russo scores Arsenal's opener before half-time against Charlton in the WSL."
+        "Gary O'Neil has been sacked as Ipswich manager in the wake of Sunday’s 4-0 loss to Brighton.",
+        "Ipswich, who spent more than £200m on new signings in the summer following promotion, have decided to move on from O'Neil after a poor run of results has seen them slip into the Premier League relegation zone.",
+        "The club's hierarchy had kept faith with O'Neil following a 3-0 defeat by Newcastle the previous weekend in which all the goals were scored in the opening nine minutes at a stunned Portman Road.",
+        "But Sunday's result proved the final straw, with the Tractor Boys now winless in 10 matches, including four defeats in a row, and stuck in the Premier League relegation zone."
       ]
     }
   ]
