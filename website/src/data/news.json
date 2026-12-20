@@ -1,78 +1,10 @@
 {
-  "synced_at": "2026-12-19T21:19:09+00:00",
+  "synced_at": "2026-12-20T00:58:30+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
-    {
-      "slug": "13621186",
-      "title": "Falkirk comeback earns draw at St Mirren",
-      "url": "https://www.skysports.com/football/news/13621186/st-mirren-2-2-falkirk-ross-maciver-and-ethan-laidlaw-earn-visitors-comeback-in-scottish-premiership-draw",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13621185",
-      "title": "Motherwell close in on top six with win against managerless Dundee",
-      "url": "https://www.skysports.com/football/news/13621185/motherwell-2-0-dundee-hosts-put-themselves-within-touching-distance-of-scottish-premiership-top-six-with-win",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13621179",
-      "title": "Diabate's stoppage-time goal earns St Johnstone draw at Hibs",
-      "url": "https://www.skysports.com/football/news/13621179/hibernian-2-2-st-johnstone-cheick-diabates-stoppage-time-goal-earns-st-johnstone-fightback-draw-in-scottish-premiership-clash",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13625883",
-      "title": "Motherwell 2-0 Dundee",
-      "url": "https://www.skysports.com/football/video/13625883/motherwell-2-0-dundee-scottish-premiership-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13621175",
-      "title": "Dundee United end winless home run with Kilmarnock victory",
-      "url": "https://www.skysports.com/football/news/13621175/dundee-united-1-0-kilmarnock-hosts-end-run-of-winless-home-games-with-scottish-premiership-victory",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13625764",
-      "title": "Middlesbrough 1-0 Portsmouth",
-      "url": "https://www.skysports.com/football/video/13625764/middlesbrough-1-0-portsmouth-championship-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
     {
       "slug": "13625767",
       "title": "Burnley 3-3 Stoke City",
@@ -491,6 +423,23 @@
       "kind": "video"
     },
     {
+      "slug": "13625963",
+      "title": "Papers: Man Utd and Arsenal in race to sign Watkins",
+      "url": "https://www.skysports.com/football/transfer-paper-talk/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
+      "excerpt": "The top stories and transfer rumours from Sunday's newspapers... PREMIER LEAGUE",
+      "published_label": "19 December 2026 · 22:30",
+      "published_iso": "2026-12-19T22:30:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "The top stories and transfer rumours from Sunday's newspapers... PREMIER LEAGUE",
+        "Arsenal, Manchester United, Tottenham and Everton are all weighing up a move for Ollie Watkins , with the four clubs discussing the possibility of signing the Al-Hilal striker - Daily Mail Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW",
+        "Manchester United want to strengthen at left-back in January and have three players on their radar: Barcelona's Alejandro Balde , Villarreal's Renato Veiga , and Fulham's Antonee Robinson - Daily Mail",
+        "Manchester United target David Raum is understood to be keen on a move to the Premier League. - talkSPORT"
+      ]
+    },
+    {
       "slug": "13625936",
       "title": "'It's a clear foul!' - Maddison and Redknapp agree on Spurs' penalty appeal",
       "url": "https://www.skysports.com/football/video/13625936/james-maddison-claims-spurs-denied-clear-penalty-at-anfield-jamie-redknapp-its-a-penalty",
@@ -520,6 +469,21 @@
         "Fast forward 24 hours and Gakpo was responsible for sending De Zerbi back to north London empty-handed, scoring both goals in Liverpool's 2-1 win. That's now seven goals in his last eight appearances against Tottenham.",
         "Gakpo's goalscoring instincts are a valuable commodity for Andoni Iraola, especially when Liverpool aren't quite functioning at their free-flowing best. Here is a player who doesn't need a huge volume of touches to decide a football match. Take note, Dominic Solanke and Omar Marmoush who have a combined goals total of three this Premier League season.",
         "For all the money Tottenham have invested in their forward line, Gakpo is the type of man they need. Lewis Jones Donnarumma is a problem for Man City"
+      ]
+    },
+    {
+      "slug": "13625883",
+      "title": "Motherwell 2-0 Dundee",
+      "url": "https://www.skysports.com/football/video/13625883/motherwell-2-0-dundee-scottish-premiership-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/a0ef08c941e385458ded7a1578e4b4768a4a565f3ead990b7ec191e21061608a_7437798.jpg?20261219182936",
+      "excerpt": "Highlights from the Scottish Premiership match between Motherwell and Dundee",
+      "published_label": "19 December 2026 · 20:15",
+      "published_iso": "2026-12-19T20:15:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights from the Scottish Premiership match between Motherwell and Dundee"
       ]
     },
     {
@@ -585,35 +549,103 @@
       ]
     },
     {
-      "slug": "13625930",
-      "title": "'His football IQ is NEXT level!' - How big is Trey Nyoni's potential?",
-      "url": "https://www.skysports.com/football/video/13625930/jamie-redknapp-and-daniel-sturridge-heap-praise-on-young-liverpool-star-trey-nyoni",
+      "slug": "13625764",
+      "title": "Middlesbrough 1-0 Portsmouth",
+      "url": "https://www.skysports.com/football/video/13625764/middlesbrough-1-0-portsmouth-championship-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-nyoni-liverpool_7437914.jpg?20261219202453",
-      "excerpt": "Following Liverpool's 2-1 win over Tottenham Hotspur, Jamie Redknapp and Daniel Sturridge heap praise on young Liverpool star Trey Nyoni.",
-      "published_label": "19 December 2026 · 20:06",
-      "published_iso": "2026-12-19T20:06:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/e68feca20cdc1738b5d8236a18238fed4b5807ef1b79b81452f8719c726ac749_7437603.jpg?20261219170608",
+      "excerpt": "Highlights of the Sky Bet Championship match between Middlesbrough and Portsmouth.",
+      "published_label": "19 December 2026 · 17:15",
+      "published_iso": "2026-12-19T17:15:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Following Liverpool's 2-1 win over Tottenham Hotspur, Jamie Redknapp and Daniel Sturridge heap praise on young Liverpool star Trey Nyoni."
+        "Highlights of the Sky Bet Championship match between Middlesbrough and Portsmouth."
       ]
     },
     {
-      "slug": "13623823",
-      "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
-      "url": "https://www.skysports.com/football/news/13623823/liverpool-2-1-tottenham-cody-gakpo-scores-twice-to-haunt-spurs-as-reds-go-third-in-premier-league",
+      "slug": "13623815",
+      "title": "Leeds late show sinks 10-man Fulham as VAR takes centre-stage",
+      "url": "https://www.skysports.com/football/news/13623815/leeds-3-0-fulham-dominic-calvert-lewin-scores-twice-as-daniel-farkes-whites-climb-to-fifth-in-the-premier-league",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-cody-gakpo-liverpool_7437890.jpg?20261219195047",
-      "excerpt": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
-      "published_label": "19 December 2026 · 19:25",
-      "published_iso": "2026-12-19T19:25:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-dominic-clavert-lewin_7437562.jpg?20261219164535",
+      "excerpt": "Leeds won a fourth straight Premier League match for the first time in 25 years and climbed to fifth after beating 10-man Fulham 3-0 in a game where VAR took centre-stage again.",
+      "published_label": "19 December 2026 · 17:00",
+      "published_iso": "2026-12-19T17:00:00+00:00",
+      "byline": "Dan Long",
+      "body": [
+        "Leeds won a fourth straight Premier League match for the first time in 25 years and climbed to fifth after beating 10-man Fulham 3-0 in a game where VAR took centre-stage again.",
+        "Dominic Calvert-Lewin scored the opener, tapping in after his penalty was initially saved by Bernd Leno, and scored another in second-half stoppage time, after Dan James had made it 2-0.",
+        "But the game was memorable for other incidents away from the attacking output of the hosts. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
+        "Nine minutes in, Rodrigo Muniz swivelled just beyond halfway and ran on, with Nico Elvedi for company. The Leeds defender appeared to push his opponent off-balance, which earned him a yellow card."
+      ]
+    },
+    {
+      "slug": "13621186",
+      "title": "Falkirk comeback earns draw at St Mirren",
+      "url": "https://www.skysports.com/football/news/13621186/st-mirren-2-2-falkirk-ross-maciver-and-ethan-laidlaw-earn-visitors-comeback-in-scottish-premiership-draw",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-ethan-laidlaw-falkirk_7437730.jpg?20261219180458",
+      "excerpt": "Falkirk substitutes Ross MacIver and Ethan Laidlaw struck to secure manager John McGlynn a thrilling comeback 2-2 draw at St Mirren on his 65th birthday.",
+      "published_label": "19 December 2026 · 17:00",
+      "published_iso": "2026-12-19T17:00:00+00:00",
       "byline": "Sky Sports",
       "body": [
-        "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
-        "Gakpo has become somewhat of a nemesis for Spurs as he scored his fifth and sixth goals in seven games at Anfield against them as Andoni Iraola's side ended a run of two games without a win in the league.",
-        "Spurs hit back to cancel out Gakpo's opener just after half-time through James Maddison's smart finish, but the Dutchman secured all three points for the Reds seven minutes from time to move them to within five points of league leaders Arsenal. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺 Gakpo scored, Solanke didn't...",
-        "Spurs made a confident start at Anfield and could have been ahead after just 39 seconds. Sandro Tonali's through ball released Dominic Solanke, who rolled the ball under the onrushing Alisson Becker but agonisingly wide of the far post."
+        "Falkirk substitutes Ross MacIver and Ethan Laidlaw struck to secure manager John McGlynn a thrilling comeback 2-2 draw at St Mirren on his 65th birthday.",
+        "There was little hint that the veteran manager might have something to celebrate as his team trailed 2-0 at half-time, with Fraser Taylor and Henry Fieldson on target for the Paisley hosts.",
+        "However, McGlynn's inspired changes sparked the turnaround as MacIver halved the deficit before Laidlaw levelled with his first touch after 68 minutes to keep Falkirk fourth in the William Hill Premiership.",
+        "McGlynn welcomed back top-scorer Jacob Murrell and Leon McCann from injury while St Mirren were unchanged from the victory at Dundee United, and it all clicked into place for them again immediately. Teams | Stats Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract"
+      ]
+    },
+    {
+      "slug": "13621185",
+      "title": "Motherwell close in on top six with win against managerless Dundee",
+      "url": "https://www.skysports.com/football/news/13621185/motherwell-2-0-dundee-hosts-put-themselves-within-touching-distance-of-scottish-premiership-top-six-with-win",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-motherwell-alex-lowry_7437790.jpg?20261219182702",
+      "excerpt": "Motherwell pulled themselves to within touching distance of the Scottish Premiership top six with a 2-0 home win over managerless Dundee.",
+      "published_label": "19 December 2026 · 17:00",
+      "published_iso": "2026-12-19T17:00:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Motherwell pulled themselves to within touching distance of the Scottish Premiership top six with a 2-0 home win over managerless Dundee.",
+        "Dundee goalkeeper Owen Goodman handed Motherwell a pre-Christmas gift as he clawed an Emmanuel Longelo shot into his own net to give them the lead in 36 minutes, and Alex Lowry bagged a second seven minutes into the second half to secure the win.",
+        "That presented the Steelmen with only their fourth home win all season, and a first in four games, while Dundee are just above the play-off zone. They are now in eighth, a point from the top six.",
+        "Longelo went on a run down the left just after the half-hour and when his shot deflected off the post, it hit the keeper and bounced into the net. Teams | Stats Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract"
+      ]
+    },
+    {
+      "slug": "13621179",
+      "title": "Diabate's stoppage-time goal earns St Johnstone draw at Hibs",
+      "url": "https://www.skysports.com/football/news/13621179/hibernian-2-2-st-johnstone-cheick-diabates-stoppage-time-goal-earns-st-johnstone-fightback-draw-in-scottish-premiership-clash",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-cheick-diabate-st-johnstone_7437754.jpg?20261219181436",
+      "excerpt": "Cheick Diabate earned St Johnstone a point in stoppage time as the visitors produced a stunning fightback to leave Hibernian shell-shocked.",
+      "published_label": "19 December 2026 · 17:00",
+      "published_iso": "2026-12-19T17:00:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Cheick Diabate earned St Johnstone a point in stoppage time as the visitors produced a stunning fightback to leave Hibernian shell-shocked.",
+        "Hibs were in command thanks to Owen Elding's first-half double, but Grant Hanley let Saints back into the game with an own goal 10 minutes from time.",
+        "Then visitors' pressure paid off in the second minute of added time when defender Diabate headed home Enes Alic's free-kick in a crowded box to earn a 2-2 draw.",
+        "It was another kick in the teeth for Hibernian following their Premier Sports Cup final loss to Rangers, although the Easter Road outfit did have the small consolation of climbing off the Scottish Premiership table on goal difference. Teams | Stats Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract"
+      ]
+    },
+    {
+      "slug": "13621175",
+      "title": "Dundee United end winless home run with Kilmarnock victory",
+      "url": "https://www.skysports.com/football/news/13621175/dundee-united-1-0-kilmarnock-hosts-end-run-of-winless-home-games-with-scottish-premiership-victory",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-dundee-united-zac-sapsford_7437809.jpg?20261219184252",
+      "excerpt": "Dundee United ended a run of successive home defeats with a 1-0 win over Kilmarnock at Tannadice.",
+      "published_label": "19 December 2026 · 17:00",
+      "published_iso": "2026-12-19T17:00:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Dundee United ended a run of successive home defeats with a 1-0 win over Kilmarnock at Tannadice.",
+        "The Terrors scored the only goal of the game through Zac Sapsford in the second half and dominated the contest, although the visitors hit the woodwork late on.",
+        "The result leaves United in fifth place in the Premiership table but Kilmarnock slip to the bottom.",
+        "The hosts made three changes to the starting line-up that lost to St Mirren last Saturday with Dylan Tait, Daniel Bennie and Abdoulaye Yoro replacing Pan Camara, Mehdi Merghem and the injured Lyall Cameron. Teams | Stats Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract"
       ]
     }
   ]
