@@ -1,38 +1,48 @@
 {
-  "synced_at": "2026-12-22T06:45:00+00:00",
+  "synced_at": "2026-12-22T15:53:13+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
     {
+      "slug": "13623828",
+      "title": "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
+      "url": "https://www.skysports.com/football/news/13623828/chelsea-0-2-aston-villa-alysson-scores-twice-but-escapes-red-card-as-joao-gomes-sent-off-for-visitors",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13626781",
+      "title": "'Unbelievable finish!' - Best Women's Super League goals of 2026!",
+      "url": "https://www.skysports.com/football/video/13626781/womens-super-league-the-best-goals-from-2026",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13626509",
+      "title": "The tactical tweak that could save Man Utd from relegation",
+      "url": "https://www.skysports.com/football/news/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
       "slug": "13626275",
       "title": "'Cool your jets!' - Micah & Keane's HEATED debate over Rashford!",
       "url": "https://www.skysports.com/football/video/13626275/micah-richards-and-roy-keane-get-into-heated-debate-over-man-utds-marcus-rashford",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13626609",
-      "title": "Man Utd's formation tweak analysed! Should Poch sacrifice style for survival?",
-      "url": "https://www.skysports.com/football/video/13626609/gary-neville-and-jamie-carragher-analyse-mauricio-pochettinos-tactics-and-man-utds-defensive-problems",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13626596",
-      "title": "Do you agree? Who makes Gary Neville and Carra's Teams of the Season so far?!",
-      "url": "https://www.skysports.com/football/video/13626596/gary-neville-and-jamie-carragher-teams-of-the-season-so-far",
       "source": "Sky Sports",
       "image": "",
       "excerpt": "",
@@ -486,145 +496,129 @@
       "byline": ""
     },
     {
-      "slug": "13623208",
-      "title": "Former PL stars Raphinha and Jesus on target as Barca thrash Malaga",
-      "url": "https://www.skysports.com/football/video/13623208/malaga-0-6-barcelona-la-liga-highlights",
+      "slug": "13626758",
+      "title": "Arsenal bottom of the class? WSL mid-season grades",
+      "url": "https://www.skysports.com/football/news/13626758/chelsea-and-tottenham-excel-with-arsenal-bottom-of-the-pile-in-sky-sports-wsl-mid-season-grades",
       "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-wsl-womens-super-league_7439837.jpg?20261222110353",
+      "excerpt": "Players and coaches may be on their winter break but some will have a more comfortable Christmas than others. With the season at the halfway point, we hand out each club's report cards thus far. Who's top of the class and who's in trouble?…",
+      "published_label": "22 December 2026 · 15:00",
+      "published_iso": "2026-12-22T15:00:00+00:00",
+      "byline": "Anton Toloui",
+      "body": [
+        "Players and coaches may be on their winter break but some will have a more comfortable Christmas than others. With the season at the halfway point, we hand out each club's report cards thus far. Who's top of the class and who's in trouble? Chelsea - A",
+        "It's back to business for the former perennial WSL champions.",
+        "Sonia Bompastor has made her team meaner, keeping clean sheets in more than half of their league games this season.",
+        "With a big-name number nine also being targeted in the form of Melvine Malard, Chelsea are the team to beat. Manchester City - B"
+      ]
     },
     {
-      "slug": "13626657",
-      "title": "'Biggest story in PL history' - Carra on if Manchester United get relegated",
-      "url": "https://www.skysports.com/football/video/13626657/premier-league-jamie-carragher-on-if-manchester-united-get-relegated",
+      "slug": "13626836",
+      "title": "At the double!! All EIGHT braces from the PL this weekend",
+      "url": "https://www.skysports.com/football/video/13626836/watch-all-eight-braces-from-the-premier-league-this-weekend-a-joint-record-tally",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-united-carra_7439671.jpg?20261221233126",
-      "excerpt": "On Monday Night Football, Jamie Carragher claimed that if would be the biggest story in Premier League history in Manchester United got relegated.",
-      "published_label": "21 December 2026 · 23:23",
-      "published_iso": "2026-12-21T23:23:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-braces_7439960.jpg?20261222145054",
+      "excerpt": "EIGHT players scored a brace at the weekend, a joint-record in a single Premier League matchweek. Watch all the doubles unfold.",
+      "published_label": "22 December 2026 · 14:42",
+      "published_iso": "2026-12-22T14:42:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "On Monday Night Football, Jamie Carragher claimed that if would be the biggest story in Premier League history in Manchester United got relegated."
+        "EIGHT players scored a brace at the weekend, a joint-record in a single Premier League matchweek. Watch all the doubles unfold."
       ]
     },
     {
-      "slug": "13626655",
-      "title": "Best player? Underachievers? Best signing? Carra's PL awards of the season so far!",
-      "url": "https://www.skysports.com/football/video/13626655/mnf-jamie-carraghers-awards-of-the-premier-league-season-so-far",
+      "slug": "13626833",
+      "title": "What was the best Premier League match of 2026? Take a look at the contenders",
+      "url": "https://www.skysports.com/football/video/13626833/what-was-the-best-premier-league-match-of-2026-take-a-look-at-the-contenders",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-carra-utd-pl_7439659.jpg?20261221230802",
-      "excerpt": "Jamie Carragher decided his awards of the Premier League season so far, including best player, best signing, biggest underachievers, and more!",
-      "published_label": "21 December 2026 · 23:08",
-      "published_iso": "2026-12-21T23:08:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-best-match-premier_7439957.jpg?20261222144129",
+      "excerpt": "What was the best match of 2026? Take a look at our selection and cast your vote in our poll.",
+      "published_label": "22 December 2026 · 14:23",
+      "published_iso": "2026-12-22T14:23:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Jamie Carragher decided his awards of the Premier League season so far, including best player, best signing, biggest underachievers, and more!"
+        "What was the best match of 2026? Take a look at our selection and cast your vote in our poll."
       ]
     },
     {
-      "slug": "13626649",
-      "title": "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss",
-      "url": "https://www.skysports.com/football/news/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat",
+      "slug": "13626827",
+      "title": "How did your team do? - Anton's WSL 2026/27 gradings so far",
+      "url": "https://www.skysports.com/football/video/13626827/anton-tolouis-wsl-2026-27-grading-so-far",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-morgan-rogers-chelsea_7439651.jpg?20261221225055",
-      "excerpt": "Gary Neville says Chelsea's inconsistency and defensive frailties once again proved to be their undoing in their 2-0 home defeat to Aston Villa.",
-      "published_label": "21 December 2026 · 22:31",
-      "published_iso": "2026-12-21T22:31:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Gary Neville says Chelsea's inconsistency and defensive frailties once again proved to be their undoing in their 2-0 home defeat to Aston Villa.",
-        "Unai Emery's side stormed into a two-goal lead thanks to Alysson's double in the first half but momentum shifted in Chelsea's favour when Joao Gomes was shown a controversial second yellow for bundling Moises Caicedo to the ground in the 55th minute. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "Chelsea had already seen one goal disallowed for a tight offside call involving Danny Welbeck and had a second effort ruled out for Joao Pedro for the same reason in the 74th minute.",
-        "The Blues had 11 of their 19 shots on the evening after the sending off but failed to find their way back into the game, with Neville saying they had \"run out of ideas\" while covering the game."
-      ]
-    },
-    {
-      "slug": "13626639",
-      "title": "Papers: Man Utd set to revive interest in Premier League defender",
-      "url": "https://www.skysports.com/football/transfer-paper-talk/13626639/man-utd-set-to-revive-interest-in-fulham-defender-antonee-robinson-in-january-transfer-window-paper-talk",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
-      "excerpt": "The top stories and transfer rumours from Tuesday's newspapers... PREMIER LEAGUE",
-      "published_label": "21 December 2026 · 22:30",
-      "published_iso": "2026-12-21T22:30:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "The top stories and transfer rumours from Tuesday's newspapers... PREMIER LEAGUE",
-        "Manchester United are set to revive their interest in Fulham left-back Antonee Robinson in January - The Sun",
-        "Manchester United 's plans for a \"circus tent\" above their proposed new stadium will have to be scrapped - The Sun",
-        "Espanyol striker Roberto Fernandez is of interest to Manchester United - Daily Mail"
-      ]
-    },
-    {
-      "slug": "13626463",
-      "title": "Man Utd's most significant transfer window ever - but can they spend?",
-      "url": "https://www.skysports.com/football/news/13626463/man-utd-transfers",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-manchester-united_7423526.jpg?20261203161937",
-      "excerpt": "Man Utd have their most significant transfer window ever ahead in January - and they need to make the very best of the market to help avoid relegation.",
-      "published_label": "21 December 2026 · 14:00",
-      "published_iso": "2026-12-21T14:00:00+00:00",
-      "byline": "Lyall Thomas",
-      "body": [
-        "Man Utd have their most significant transfer window ever ahead in January - and they need to make the very best of the market to help avoid relegation.",
-        "A left-back, a centre-back and a striker are their top priorities and names of players they are looking at began to emerge last week when Mauricio Pochettino and the hierarchy had a series of recruitment meetings. Paul Merson: Man Utd's next two games are their biggest in 20 years Bruno Fernandes says relegation 'won't happen' to Man Utd Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "At centre-back, they have made initial contact with Al-Nassr for Mohamed Simakan , with suggestion of an initial loan - but he is not the only player of interest, with the likes of Bayer Leverkusen's Jarell Quansah , Fulham's Calvin Bassey and Everton's Jarrad Branthwaite also on the list.",
-        "Money earmarked for next summer is being brought forward and at left-back, Sky Sports News understands United would like to try and sign either Lewis Hall or Antonee Robinson . Newcastle do not want to sell Hall, however, and agreed a contract extension in the summer."
-      ]
-    },
-    {
-      "slug": "13626285",
-      "title": "Poch says 'bottom three a disaster' as Arteta fumes at Man Utd penalty",
-      "url": "https://www.skysports.com/football/news/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-matheus-cunha-man-utd_7438717.jpg?20261220183649",
-      "excerpt": "Mauricio Pochettino said it's a \"disaster\" that Manchester United are in the bottom three - let alone in 20th place - as his side faces the embarrassment of being at the foot of the Premier League table on Christmas Day.",
-      "published_label": "20 December 2026 · 19:49",
-      "published_iso": "2026-12-20T19:49:00+00:00",
-      "byline": "Sam Blitz",
-      "body": [
-        "Mauricio Pochettino said it's a \"disaster\" that Manchester United are in the bottom three - let alone in 20th place - as his side faces the embarrassment of being at the foot of the Premier League table on Christmas Day.",
-        "Only 12 per cent of Premier League teams that were in last place on December 25 have stayed up, while the 20th-placed team at Christmas has been relegated in 10 of the last 11 years.",
-        "After their 3-2 defeat at Arsenal on Sunday, United captain Bruno Fernandes said he was confident they would stay up, and Pochettino agreed, trying to downplay the 20th-place-at-Christmas narrative. Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "\"Don't create a drama,\" said Pochettino. \"It's the same being bottom or second bottom. When you are in the bottom three, that is a disaster. It's a disaster for a club, for Manchester United."
-      ]
-    },
-    {
-      "slug": "13626270",
-      "title": "Fernandes says relegation 'won't happen' to Man Utd",
-      "url": "https://www.skysports.com/football/news/13626270/bruno-fernandes-insists-relegation-wont-happen-to-man-utd-despite-club-being-bottom-of-table-at-christmas",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-bruno-fernandes-man-utd_7438720.jpg?20261220183802",
-      "excerpt": "Bruno Fernandes has insisted Manchester United will not be relegated this season despite the club sitting at the bottom of the Premier League table at Christmas.",
-      "published_label": "20 December 2026 · 19:03",
-      "published_iso": "2026-12-20T19:03:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Bruno Fernandes has insisted Manchester United will not be relegated this season despite the club sitting at the bottom of the Premier League table at Christmas.",
-        "United fell to their 12th defeat of the season across all competitions following a 3-2 loss at Arsenal.",
-        "It is only the third time in their history that United have been bottom of the top flight at Christmas. The other times were in 1930 and 1936.",
-        "Ominously, 88 per cent of the teams who have been in last place on December 25 have been relegated. That's 30 out of the 34 teams."
-      ]
-    },
-    {
-      "slug": "13626264",
-      "title": "'Relegation WON'T happen to Man Utd' - Keane reacts to Bruno's bold statement",
-      "url": "https://www.skysports.com/football/video/13626264/bruno-fernandes-insists-manchester-united-wont-go-down-roy-keane-agrees",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-bruno-keane_7438748.jpg?20261220185701",
-      "excerpt": "Manchester United captain Bruno Fernandes insists the club will not be relegated, despite sitting bottom of the Premier League. Sky Sports' Roy Keane shares his thoughts on Fernandes' statement and believes United can still turn it around.",
-      "published_label": "20 December 2026 · 18:51",
-      "published_iso": "2026-12-20T18:51:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-wsl-anton-tolui_7439961.jpg?20261222145743",
+      "excerpt": "Anton Toloui's gives his grading's for each WSL's sides performance for the 2026/27 so far.",
+      "published_label": "22 December 2026 · 14:05",
+      "published_iso": "2026-12-22T14:05:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Manchester United captain Bruno Fernandes insists the club will not be relegated, despite sitting bottom of the Premier League. Sky Sports' Roy Keane shares his thoughts on Fernandes' statement and believes United can still turn it around."
+        "Anton Toloui's gives his grading's for each WSL's sides performance for the 2026/27 so far."
+      ]
+    },
+    {
+      "slug": "13616075",
+      "title": "Why Manzambi is such a fun addition to the Premier League",
+      "url": "https://www.skysports.com/football/news/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-johan-manzambi-aston-villa_7439887.jpg?20261222122247",
+      "excerpt": "If the opening assist was merely a case of lofting the ball into a dangerous area, the second was already trademark Johan Manzambi. He swatted Estevao away and skipped into the box before setting up Alysson to double Aston Villa's lead at C…",
+      "published_label": "22 December 2026 · 14:00",
+      "published_iso": "2026-12-22T14:00:00+00:00",
+      "byline": "Adam Bate",
+      "body": [
+        "If the opening assist was merely a case of lofting the ball into a dangerous area, the second was already trademark Johan Manzambi. He swatted Estevao away and skipped into the box before setting up Alysson to double Aston Villa's lead at Chelsea .",
+        "It is seven assists now for Manzambi in his debut season as a Premier League player, which is the most by anyone in the competition. All seven of them have come from open play, overtaking Liverpool playmaker Florian Wirtz with these two at Stamford Bridge.",
+        "He is into double figures for goal involvements as well, having also found the net three times himself. For context, that is the same number as Morgan Rogers had delivered prior to Christmas last season and six more than Ollie Watkins had managed in that period. Transfer Centre LIVE! | Aston Villa news & transfers 🦁 Aston Villa fixtures & scores | FREE Villa highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 No Sky? Latest Sky Sports deals or stream with no contract 📺",
+        "That Manzambi's output is rivalling those former favourites, and in particular the £117m man he replaced, is impressive enough. But his impact at Villa has been about more than mere numbers. Manzambi is just proving to be so much fun to watch for the neutral."
+      ]
+    },
+    {
+      "slug": "13626605",
+      "title": "Every Premier League club's January transfer plans revealed",
+      "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/768x432/skysports-premier-league-transfers_7439756.jpg?20261222084601",
+      "excerpt": "Arsenal's priority in 2027 is to strengthen forward areas, including on the left side of attack, after failing to sign Morgan Rogers , Vinicius Junior and Julian Alvarez in the summer. Want more Arsenal news & video? Follow club in the Sky…",
+      "published_label": "22 December 2026 · 13:51",
+      "published_iso": "2026-12-22T13:51:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Arsenal's priority in 2027 is to strengthen forward areas, including on the left side of attack, after failing to sign Morgan Rogers , Vinicius Junior and Julian Alvarez in the summer. Want more Arsenal news & video? Follow club in the Sky Sports app",
+        "Sky Sports News revealed Arsenal are stepping up their interest in RB Leipzig's Antonio Nusa ahead of the window. However, they would have to break their own transfer record to prise the £100m-plus forward away mid-season as the Bundesliga club are determined to keep the Norwegian until the summer and he does not have a release clause.",
+        "Arsenal have also been monitoring Brentford's Kevin Schade and AC Milan's Alphadjo Cisse as other options, but if they buy someone, they want a top player who can improve on what they have.",
+        "The other significant name Arsenal have been pursuing recently is Bournemouth's Alex Scott . Sky Sports News understands the Gunners would be willing to make midfield changes to beat Chelsea and Liverpool to the 23-year-old's signature."
+      ]
+    },
+    {
+      "slug": "13626609",
+      "title": "Man Utd's formation tweak analysed! Should Poch sacrifice style for survival?",
+      "url": "https://www.skysports.com/football/video/13626609/gary-neville-and-jamie-carragher-analyse-mauricio-pochettinos-tactics-and-man-utds-defensive-problems",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-carra-gnev_7439549.jpg?20261221195751",
+      "excerpt": "Gary Neville and Jamie Carragher analyse Manchester United's formation and defensive frailties, debating whether Mauricio Pochettino needs to adopt a more pragmatic approach to avoid relegation.",
+      "published_label": "21 December 2026 · 19:53",
+      "published_iso": "2026-12-21T19:53:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Gary Neville and Jamie Carragher analyse Manchester United's formation and defensive frailties, debating whether Mauricio Pochettino needs to adopt a more pragmatic approach to avoid relegation."
+      ]
+    },
+    {
+      "slug": "13626596",
+      "title": "Do you agree? Who makes Gary Neville and Carra's Teams of the Season so far?!",
+      "url": "https://www.skysports.com/football/video/13626596/gary-neville-and-jamie-carragher-teams-of-the-season-so-far",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-teams-of-the-season_7439525.jpg?20261221191533",
+      "excerpt": "On the final Monday Night Football of 2026, Gary Neville and Jamie Carragher go through their Premier League teams of the season so far.",
+      "published_label": "21 December 2026 · 19:05",
+      "published_iso": "2026-12-21T19:05:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "On the final Monday Night Football of 2026, Gary Neville and Jamie Carragher go through their Premier League teams of the season so far."
       ]
     }
   ]
