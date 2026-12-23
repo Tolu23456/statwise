@@ -1,55 +1,10 @@
 {
-  "synced_at": "2026-12-22T21:28:36+00:00",
+  "synced_at": "2026-12-23T02:21:28+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
-    {
-      "slug": "13624995",
-      "title": "Carabao Cup semis confirmed as four HUGE fixture pile-ups revealed",
-      "url": "https://www.skysports.com/football/news/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13623828",
-      "title": "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
-      "url": "https://www.skysports.com/football/news/13623828/chelsea-0-2-aston-villa-alysson-scores-twice-but-escapes-red-card-as-joao-gomes-sent-off-for-visitors",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13626781",
-      "title": "'Unbelievable finish!' - Best Women's Super League goals of 2026!",
-      "url": "https://www.skysports.com/football/video/13626781/womens-super-league-the-best-goals-from-2026",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13626509",
-      "title": "The tactical tweak that could save Man Utd from relegation",
-      "url": "https://www.skysports.com/football/news/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
     {
       "slug": "13626275",
       "title": "'Cool your jets!' - Micah & Keane's HEATED debate over Rashford!",
@@ -496,6 +451,23 @@
       "byline": ""
     },
     {
+      "slug": "13626922",
+      "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
+      "url": "https://www.skysports.com/football/transfer-paper-talk/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
+      "excerpt": "The top stories and transfer rumours from Wednesday's newspapers... TRANSFERS",
+      "published_label": "22 December 2026 · 22:51",
+      "published_iso": "2026-12-22T22:51:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "The top stories and transfer rumours from Wednesday's newspapers... TRANSFERS",
+        "Espanyol striker Roberto Fernandez is a leading striker target for Manchester United - Daily Mail .",
+        "Jean-Philippe Mateta , Ivan Toney and Roberto Fernández are all on Manchester United's striker shortlist before the January transfer window - The Times .",
+        "Manchester United would entertain offers for Amad Diallo in January and AC Milan and Atletico Madrid have made checks on his situation - Daily Mail ."
+      ]
+    },
+    {
       "slug": "13626911",
       "title": "Transfer News: Premier League club-by-club round-up",
       "url": "https://www.skysports.com/football/video/13626911/transfer-news-premier-league-club-by-club-round-up",
@@ -508,6 +480,23 @@
       "kind": "video",
       "body": [
         "As part of The Transfer Show Christmas special, we take a look at the latest transfer news from all 20 Premier League clubs."
+      ]
+    },
+    {
+      "slug": "13626869",
+      "title": "PL Predictions: How will your team fare on Boxing Day?",
+      "url": "https://www.skysports.com/football/news/13626869/premier-league-predictions-and-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/10/2048x1152/skysports-premier-league-predictions_7385438.jpg?20261024123906",
+      "excerpt": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no con…",
+      "published_label": "22 December 2026 · 19:00",
+      "published_iso": "2026-12-22T19:00:00+00:00",
+      "byline": "Lewis Jones",
+      "body": [
+        "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺 Play our NEW Premier League predictor! Aston Villa vs Leeds, Boxing Day 12.30pm",
+        "Just like Father Christmas, Unai Emery always delivers in December.",
+        "Since the start of 2023, no Premier League team has picked up more points in the month of December than Aston Villa (49). That is no coincidence, either.",
+        "When the schedule becomes relentless and the importance of coaching, squad management and tactical preparation is amplified, Emery really comes into his own. His ability to find solutions with minimal time on the training pitch gives Villa an edge over plenty of their Premier League rivals at this time of year."
       ]
     },
     {
@@ -560,67 +549,99 @@
       ]
     },
     {
-      "slug": "13626865",
-      "title": "'He likes a challenge!' - Could 'outstanding' Toney return to the PL with Man Utd?",
-      "url": "https://www.skysports.com/football/video/13626865/manchester-united-transfer-update-could-ivan-toney-return-to-the-premier-league-and-help-mauricio-pochettinos-side-in-january",
+      "slug": "13626833",
+      "title": "What was the best PL match of 2026? Take a look at the contenders",
+      "url": "https://www.skysports.com/football/video/13626833/what-was-the-best-premier-league-match-of-2026-take-a-look-at-the-contenders",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-toney_7440028.jpg?20261222163019",
-      "excerpt": "Sky Sports News' Danyal Khan provides the latest transfer update on Manchester United's search for a striker, with Clinton Morrison admitting Mauricio Pochettino's side need a forward like Ivan Toney.",
-      "published_label": "22 December 2026 · 16:14",
-      "published_iso": "2026-12-22T16:14:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-best-match-premier_7439957.jpg?20261222144129",
+      "excerpt": "What was the best match of 2026? Take a look at our selection and cast your vote in our poll.",
+      "published_label": "22 December 2026 · 14:23",
+      "published_iso": "2026-12-22T14:23:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Sky Sports News' Danyal Khan provides the latest transfer update on Manchester United's search for a striker, with Clinton Morrison admitting Mauricio Pochettino's side need a forward like Ivan Toney."
+        "What was the best match of 2026? Take a look at our selection and cast your vote in our poll."
       ]
     },
     {
-      "slug": "13626854",
-      "title": "Man Utd consider Toney move as January striker search intensifies",
-      "url": "https://www.skysports.com/football/news/13626854/man-utd-transfer-news-ivan-toney-among-striker-targets-as-united-consider-january-move-for-al-ahli-forward",
+      "slug": "13626827",
+      "title": "How did your team do? Anton's WSL 2026/27 gradings so far",
+      "url": "https://www.skysports.com/football/video/13626827/anton-tolouis-wsl-2026-27-grading-so-far",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-ivan-toney-al-ahli_7439993.jpg?20261222155134",
-      "excerpt": "Manchester United are considering a January move for England striker Ivan Toney as they look to strengthen their attacking options.",
-      "published_label": "22 December 2026 · 16:00",
-      "published_iso": "2026-12-22T16:00:00+00:00",
-      "byline": "Rob Dorsett and Dan Khan",
-      "body": [
-        "Manchester United are considering a January move for England striker Ivan Toney as they look to strengthen their attacking options.",
-        "United have identified a striker and centre-back as their main priorities for the upcoming transfer window, with Al Ahli forward Toney, 30, among the names under consideration.",
-        "In an interview with Sky Sports News, Mauricio Pochettino confirmed United are aiming to be active from the start of the window to strengthen a squad battling relegation. Transfer Centre LIVE! | Man Utd news & transfers 🔴 Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
-        "\"In theory, yes [we need to strengthen quickly] - that is the most important thing, to be active from the beginning, because we don't have too much time,\" Pochettino said. \"We don't have too much time - sometimes you can manage and sometimes you cannot manage because sometimes you depend on different circumstances. \"We will try to do everything from the beginning (of the window) to achieve what we want.\""
-      ]
-    },
-    {
-      "slug": "13626844",
-      "title": "Three years of INEOS - What are the positives and negatives for Man Utd?",
-      "url": "https://www.skysports.com/football/video/13626844/three-years-of-ineos-what-are-the-positives-and-negatives-for-manchester-united",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-barrada_7440040.jpg?20261222170704",
-      "excerpt": "Kaveh Solhekol takes a look back at the three years since INEOS took over Manchester United and lists the positives and negatives.",
-      "published_label": "22 December 2026 · 15:29",
-      "published_iso": "2026-12-22T15:29:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-wsl-anton-tolui_7439961.jpg?20261222145743",
+      "excerpt": "Anton Toloui's gives his gradings for each Women's Super League club performances for the 2026/27 so far.",
+      "published_label": "22 December 2026 · 14:05",
+      "published_iso": "2026-12-22T14:05:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Kaveh Solhekol takes a look back at the three years since INEOS took over Manchester United and lists the positives and negatives."
+        "Anton Toloui's gives his gradings for each Women's Super League club performances for the 2026/27 so far."
       ]
     },
     {
-      "slug": "13626463",
-      "title": "Man Utd's most significant transfer window ever - but can they spend?",
-      "url": "https://www.skysports.com/football/news/13626463/man-utd-transfers",
+      "slug": "13626781",
+      "title": "'Unbelievable finish!' - Best Women's Super League goals of 2026!",
+      "url": "https://www.skysports.com/football/video/13626781/womens-super-league-the-best-goals-from-2026",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-manchester-united_7423526.jpg?20261203161937",
-      "excerpt": "Man Utd have their most significant transfer window ever ahead in January - and they need to make the very best of the market to help avoid relegation.",
-      "published_label": "21 December 2026 · 14:00",
-      "published_iso": "2026-12-21T14:00:00+00:00",
-      "byline": "Lyall Thomas",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7439877.jpg?20261222121106",
+      "excerpt": "As 2026 comes to an end, we take a look at the best goals from the Women's Super League this year.",
+      "published_label": "22 December 2026 · 11:49",
+      "published_iso": "2026-12-22T11:49:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
       "body": [
-        "Man Utd have their most significant transfer window ever ahead in January - and they need to make the very best of the market to help avoid relegation.",
-        "A left-back, a centre-back and a striker are their top priorities and names of players they are looking at began to emerge last week when Mauricio Pochettino and the hierarchy had a series of recruitment meetings. Paul Merson: Man Utd's next two games are their biggest in 20 years Bruno Fernandes says relegation 'won't happen' to Man Utd Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "At centre-back, they have made initial contact with Al Nassr for Mohamed Simakan , with suggestion of an initial loan - but he is not the only player of interest, with the likes of Bayer Leverkusen's Jarell Quansah , Fulham's Calvin Bassey and Everton's Jarrad Branthwaite also on the list.",
-        "Ideally, United would sign a centre-back who can cover left-back, which is why they have explored players such as Bassey and Branthwaite."
+        "As 2026 comes to an end, we take a look at the best goals from the Women's Super League this year."
+      ]
+    },
+    {
+      "slug": "13626509",
+      "title": "The tactical tweak that could save Man Utd from relegation",
+      "url": "https://www.skysports.com/football/news/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-bruno-fernandes-man-utd_7438661.jpg?20261220174841",
+      "excerpt": "There were marked differences in Manchester United's performance at Arsenal at the weekend. The first half was horribly erratic and open - and essentially cost them the game. But the second period at least hinted at a way out of this mess.",
+      "published_label": "22 December 2026 · 11:34",
+      "published_iso": "2026-12-22T11:34:00+00:00",
+      "byline": "Laura Hunter",
+      "body": [
+        "There were marked differences in Manchester United's performance at Arsenal at the weekend. The first half was horribly erratic and open - and essentially cost them the game. But the second period at least hinted at a way out of this mess.",
+        "\"In the second half we were much better than Arsenal,\" Mauricio Pochettino told reporters, with genuine sincerity. He was right to speak with such conviction.",
+        "Statistically, United blew Arsenal away after the break - without actually scoring the equalising goal their pressure merited. What sparked such an improvement?",
+        "Despite Pochettino's protestations to the contrary, a positional reading points to him switching to a 3-4-3 in and out of possession after Patrick Dorgu was introduced in place of Mason Mount at half-time."
+      ]
+    },
+    {
+      "slug": "13623828",
+      "title": "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
+      "url": "https://www.skysports.com/football/news/13623828/chelsea-0-2-aston-villa-alysson-scores-twice-but-escapes-red-card-as-joao-gomes-sent-off-for-visitors",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-alysson-aston-villa_7439583.jpg?20261221204516",
+      "excerpt": "Alysson scored twice before having his red card controversially overturned as 10-man Aston Villa won 2-0 at Chelsea after Joao Gomes was contentiously sent off.",
+      "published_label": "21 December 2026 · 22:00",
+      "published_iso": "2026-12-21T22:00:00+00:00",
+      "byline": "Declan Olley",
+      "body": [
+        "Alysson scored twice before having his red card controversially overturned as 10-man Aston Villa won 2-0 at Chelsea after Joao Gomes was contentiously sent off.",
+        "In a chaotic Christmas cracker at Stamford Bridge, Chelsea had two second-half goals disallowed for offside with Villa leading 2-0 after the in-form Alysson had struck a first-half double to make it four goals in two games.",
+        "But Villa's win, which saw them climb above 10th-placed Chelsea into seventh and extend their unbeaten league run to 12 games, was not without drama. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
+        "The visitors were reduced to 10 men in the 55th minute when Joao Gomes was shown a second yellow card for a foul on Moises Caicedo, which Sky Sports' Gary Neville called \"extremely soft\"."
+      ]
+    },
+    {
+      "slug": "13624995",
+      "title": "Carabao Cup semis confirmed as four HUGE fixture pile-ups revealed",
+      "url": "https://www.skysports.com/football/news/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-carabao-cup-trophy_7311954.jpg?20260801184714",
+      "excerpt": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
+      "published_label": "17 December 2026 · 22:21",
+      "published_iso": "2026-12-17T22:21:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
+        "In the two-legged last four ties, Everton will host holders Manchester City at the Hill Dickinson Stadium in the early January first leg, before playing the second leg at the Etihad Stadium in February.",
+        "In the other tie, Liverpool will host Crystal Palace at Anfield first up, before playing the second leg in Selhurst Park. Both ties will be live on Sky Sports .",
+        "The first legs will be played in the midweek of January 12-13 with the second legs on February 3-4."
       ]
     }
   ]
