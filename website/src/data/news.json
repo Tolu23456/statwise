@@ -1,34 +1,10 @@
 {
-  "synced_at": "2026-12-23T11:29:24+00:00",
+  "synced_at": "2026-12-23T19:00:29+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
-    {
-      "slug": "13626865",
-      "title": "'He likes a challenge!' - Could 'outstanding' Toney return to the PL with Man Utd?",
-      "url": "https://www.skysports.com/football/video/13626865/manchester-united-transfer-update-could-ivan-toney-return-to-the-premier-league-and-help-mauricio-pochettinos-side-in-january",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13626275",
-      "title": "'Cool your jets!' - Micah & Keane's HEATED debate over Rashford!",
-      "url": "https://www.skysports.com/football/video/13626275/micah-richards-and-roy-keane-get-into-heated-debate-over-man-utds-marcus-rashford",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
     {
       "slug": "13626623",
       "title": "'This boy is on fire!' Alysson nets his second to extend Villa lead",
@@ -463,6 +439,100 @@
       "byline": ""
     },
     {
+      "slug": "13627113",
+      "title": "Who scored the best Premier League goal of 2026?",
+      "url": "https://www.skysports.com/football/video/13627113/who-scored-your-premier-league-goal-of-2026",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-premier-league_7440657.jpg?20261223160528",
+      "excerpt": "Who would get your vote for best Premier League goal of 2026?",
+      "published_label": "23 December 2026 · 15:45",
+      "published_iso": "2026-12-23T15:45:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Who would get your vote for best Premier League goal of 2026?"
+      ]
+    },
+    {
+      "slug": "13627103",
+      "title": "Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates",
+      "url": "https://www.skysports.com/football/news/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-arsenal-havertz-nwaneri_7440614.jpg?20261223151955",
+      "excerpt": "Mikel Arteta has given a transfer update about his Arsenal squad, hinting he wants Kai Havertz to sign a new deal - and talked up a potential return for Ethan Nwaneri in January.",
+      "published_label": "23 December 2026 · 14:55",
+      "published_iso": "2026-12-23T14:55:00+00:00",
+      "byline": "Sam Blitz",
+      "body": [
+        "Mikel Arteta has given a transfer update about his Arsenal squad, hinting he wants Kai Havertz to sign a new deal - and talked up a potential return for Ethan Nwaneri in January.",
+        "Arsenal are facing a pivotal January transfer window. Not only are they looking to boost their attack, most notably the left wing area, but Arteta has also faced certain headaches in terms of picking his matchday squad.",
+        "Arsenal left out both Cristhian Mosquera and Myles Lewis-Skelly from the 20-man squad to face Manchester United due to the Gunners having too many players. Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest deals or stream games with no contract 📺",
+        "With Bukayo Saka set to return from injury , Arsenal are set to go into the January transfer window without any injuries at all - so potential outgoings were on the agenda in Wednesday's press conference, as well as incomings."
+      ]
+    },
+    {
+      "slug": "13627096",
+      "title": "Iraola quizzed on Rio links to Bayern Munich",
+      "url": "https://www.skysports.com/football/video/13627096/andoni-iraola-quizzed-on-rio-ngumoha-links-to-bayern-munich",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-liverpool-rio-ngumoha_7440597.jpg?20261223150133",
+      "excerpt": "Liverpool boss Andoni Iraola was questioned on the future of Rio Ngumoha, with Bayern Munich reportedly linked to the England forward.",
+      "published_label": "23 December 2026 · 14:48",
+      "published_iso": "2026-12-23T14:48:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Liverpool boss Andoni Iraola was questioned on the future of Rio Ngumoha, with Bayern Munich reportedly linked to the England forward."
+      ]
+    },
+    {
+      "slug": "13627092",
+      "title": "'It can!' - Alonso goes full Mick McCarthy in Chelsea press conference",
+      "url": "https://www.skysports.com/football/video/13627092/xabi-alonso-goes-full-mick-mccarthy-in-chelsea-press-conference",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-xabi-alonso-alonso_7440593.jpg?20261223144912",
+      "excerpt": "Xabi Alonso went full Mick McCarthy during his Chelsea press conference after being told about the famous clip just minutes earlier!",
+      "published_label": "23 December 2026 · 14:35",
+      "published_iso": "2026-12-23T14:35:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Xabi Alonso went full Mick McCarthy during his Chelsea press conference after being told about the famous clip just minutes earlier!"
+      ]
+    },
+    {
+      "slug": "13627091",
+      "title": "'He's adamant to come back!' - Arteta provides update on Saka",
+      "url": "https://www.skysports.com/football/video/13627091/mikel-arteta-provides-update-on-bukayo-saka-hes-adamant-to-come-back",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-arsenal-mikel-arteta_7440586.jpg?20261223143717",
+      "excerpt": "Mikel Arteta provides a fresh update on the fitness of Bukayo Saka, with the Gunners set to face Crystal Palace on Sunday.",
+      "published_label": "23 December 2026 · 14:30",
+      "published_iso": "2026-12-23T14:30:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Mikel Arteta provides a fresh update on the fitness of Bukayo Saka, with the Gunners set to face Crystal Palace on Sunday."
+      ]
+    },
+    {
+      "slug": "13627087",
+      "title": "Edinburgh derby win would be 'massive step forward' for Hibs, says Allan",
+      "url": "https://www.skysports.com/football/news/13627087/hearts-vs-hibernian-marink-reedijk-would-take-massive-step-forward-with-edinburgh-derby-win-says-scott-allan",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-marink-reedijk-hibernian_7424279.jpg?20261204143739",
+      "excerpt": "Former Hibernian midfielder Scott Allan believes a derby win against Hearts, live on Sky Sports, would be a \"massive step forward\" for the Scottish Premiership strugglers.",
+      "published_label": "23 December 2026 · 13:52",
+      "published_iso": "2026-12-23T13:52:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Former Hibernian midfielder Scott Allan believes a derby win against Hearts, live on Sky Sports, would be a \"massive step forward\" for the Scottish Premiership strugglers.",
+        "The Easter Road side are level on 18 points at the bottom of the table with Aberdeen and Kilmarnock, while Wouter Vrancken's Hearts side have almost double that total in third and have knockout European football after Christmas.",
+        "Head coach Marink Reedijk has won just four of his 13 games in charge, one of which was their Scottish League Cup semi-final triumph against their city rivals. Scottish Premiership fixtures | Table | Live on Sky Sports Got Sky? Watch Scottish Premiership games on your phone Not got Sky? Stream Scottish Premiership games flexibly on your phone",
+        "\"Yes, they have beaten Hearts,\" Allan told Sky Sports News . \"But it's a completely different atmosphere when you go to Tynecastle."
+      ]
+    },
+    {
       "slug": "13627036",
       "title": "Robertson shares Trent's cheeky response to matching his PL assist record",
       "url": "https://www.skysports.com/football/video/13627036/andy-robertson-reveals-trent-alexander-arnolds-sarcastic-reaction-to-him-equalling-his-premier-league-assist-record",
@@ -538,91 +608,33 @@
       ]
     },
     {
-      "slug": "13626946",
-      "title": "'It makes me really proud' - Bellingham 'humbled' after being granted freedom of Dudley",
-      "url": "https://www.skysports.com/football/video/13626946/jude-bellingham-humbled-after-being-granted-freedom-of-dudley",
+      "slug": "13626865",
+      "title": "'He likes a challenge!' - Could 'outstanding' Toney return to the PL with Man Utd?",
+      "url": "https://www.skysports.com/football/video/13626865/manchester-united-transfer-update-could-ivan-toney-return-to-the-premier-league-and-help-mauricio-pochettinos-side-in-january",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-jude-bellingham-freedom_7440217.jpg?20261223061946",
-      "excerpt": "England and Real Madrid star Jude Bellingham has received the freedom of his home borough of Dudley at an emotional ceremony after a 20-minute kickabout with schoolchildren, including pupils from his old primary school.",
-      "published_label": "23 December 2026 · 06:13",
-      "published_iso": "2026-12-23T06:13:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-toney_7440028.jpg?20261222163019",
+      "excerpt": "Sky Sports News' Danyal Khan provides the latest transfer update on Manchester United's search for a striker, with Clinton Morrison admitting Mauricio Pochettino's side need a forward like Ivan Toney.",
+      "published_label": "22 December 2026 · 16:14",
+      "published_iso": "2026-12-22T16:14:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "England and Real Madrid star Jude Bellingham has received the freedom of his home borough of Dudley at an emotional ceremony after a 20-minute kickabout with schoolchildren, including pupils from his old primary school."
+        "Sky Sports News' Danyal Khan provides the latest transfer update on Manchester United's search for a striker, with Clinton Morrison admitting Mauricio Pochettino's side need a forward like Ivan Toney."
       ]
     },
     {
-      "slug": "zamalek-vs-el-gaish-motamed-gamal-warning-egyptian-premier-league",
-      "title": "Zamalek vs El Gaish: Motamed Gamal Demands Clinical Edge to End Title-",
-      "url": "https://www.sportytrader.com/en/news/zamalek-vs-el-gaish-motamed-gamal-warning-egyptian-premier-league/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/football/2027/ola-aina-transfer.webp",
-      "excerpt": "As Zamalek SC prepare to face El Gaish at Ismailia’s Suez Canal Authority Stadium tonight at 20:00 EET, head coach Motamed Gamal has underlined the need to translate his",
-      "published_label": "23 December 2026 · 02:00",
-      "published_iso": "2026-12-23T02:00:00+00:00",
-      "byline": "Devesh Jaganath"
-    },
-    {
-      "slug": "ola-aina-transfer-news-everton-chelsea-west-ham-january-move",
-      "title": "Transfer News: Everton, Chelsea and West Ham Eye January Move for Supe",
-      "url": "https://www.sportytrader.com/en-ng/news/ola-aina-transfer-news-everton-chelsea-west-ham-january-move/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/cricket/ind-vs-sri-lanka-shreyas-iyer.webp",
-      "excerpt": "With the January 2027 transfer window set to open in just over a week, Super Eagles and Nottingham Forest defender Ola Aina could find himself at the centre of a three-wa",
-      "published_label": "23 December 2026 · 01:30",
-      "published_iso": "2026-12-23T01:30:00+00:00",
-      "byline": "Devesh Jaganath"
-    },
-    {
-      "slug": "13626922",
-      "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
-      "url": "https://www.skysports.com/football/transfer-paper-talk/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
+      "slug": "13626275",
+      "title": "'Cool your jets!' - Micah & Keane's HEATED debate over Rashford!",
+      "url": "https://www.skysports.com/football/video/13626275/micah-richards-and-roy-keane-get-into-heated-debate-over-man-utds-marcus-rashford",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
-      "excerpt": "The top stories and transfer rumours from Wednesday's newspapers... TRANSFERS",
-      "published_label": "22 December 2026 · 22:51",
-      "published_iso": "2026-12-22T22:51:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-keane-micah-rashford_7438776.jpg?20261220192845",
+      "excerpt": "Micah Richards and Roy Keane get themselves into a big heated debate over Manchester United's Marcus Rashford.",
+      "published_label": "20 December 2026 · 19:22",
+      "published_iso": "2026-12-20T19:22:00+00:00",
       "byline": "Sky Sports",
+      "kind": "video",
       "body": [
-        "The top stories and transfer rumours from Wednesday's newspapers... TRANSFERS",
-        "Espanyol striker Roberto Fernandez is a leading striker target for Manchester United - Daily Mail .",
-        "Jean-Philippe Mateta , Ivan Toney and Roberto Fernández are all on Manchester United's striker shortlist before the January transfer window - The Times .",
-        "Manchester United would entertain offers for Amad Diallo in January and AC Milan and Atletico Madrid have made checks on his situation - Daily Mail ."
-      ]
-    },
-    {
-      "slug": "13626758",
-      "title": "Arsenal bottom of the class? WSL mid-season grades",
-      "url": "https://www.skysports.com/football/news/13626758/chelsea-and-tottenham-excel-with-arsenal-bottom-of-the-pile-in-sky-sports-wsl-mid-season-grades",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-wsl-womens-super-league_7439837.jpg?20261222110353",
-      "excerpt": "Players and coaches may be on their winter break but some will have a more comfortable Christmas than others. With the season at the halfway point, we hand out each club's report cards thus far. Who's top of the class and who's in trouble?…",
-      "published_label": "22 December 2026 · 15:00",
-      "published_iso": "2026-12-22T15:00:00+00:00",
-      "byline": "Anton Toloui",
-      "body": [
-        "Players and coaches may be on their winter break but some will have a more comfortable Christmas than others. With the season at the halfway point, we hand out each club's report cards thus far. Who's top of the class and who's in trouble? Chelsea - A",
-        "It's back to business for the former perennial WSL champions.",
-        "Sonia Bompastor has made her team meaner, keeping clean sheets in more than half of their league games this season.",
-        "With a big-name number nine also being targeted in the form of Melvine Malard, Chelsea are the team to beat. Manchester City - B"
-      ]
-    },
-    {
-      "slug": "13626605",
-      "title": "Every Premier League club's January transfer plans revealed",
-      "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-transfer-transfers_7440404.jpg?20261223094903",
-      "excerpt": "Arsenal's priority in 2027 is to strengthen forward areas, including on the left side of attack, after failing to sign Morgan Rogers , Vinicius Junior and Julian Alvarez in the summer. Want more Arsenal news & video? Follow club in the Sky…",
-      "published_label": "22 December 2026 · 13:51",
-      "published_iso": "2026-12-22T13:51:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Arsenal's priority in 2027 is to strengthen forward areas, including on the left side of attack, after failing to sign Morgan Rogers , Vinicius Junior and Julian Alvarez in the summer. Want more Arsenal news & video? Follow club in the Sky Sports app",
-        "Sky Sports News revealed Arsenal are stepping up their interest in RB Leipzig's Antonio Nusa ahead of the window. However, they would have to break their own transfer record to prise the £100m-plus forward away mid-season as the Bundesliga club are determined to keep the Norwegian until the summer and he does not have a release clause.",
-        "Arsenal have also been monitoring Brentford's Kevin Schade and AC Milan's Alphadjo Cisse as other options, but if they buy someone, they want a top player who can improve on what they have.",
-        "The other significant name Arsenal have been pursuing recently is Bournemouth's Alex Scott . Sky Sports News understands the Gunners would be willing to make midfield changes to beat Chelsea and Liverpool to the 23-year-old's signature."
+        "Micah Richards and Roy Keane get themselves into a big heated debate over Manchester United's Marcus Rashford."
       ]
     }
   ]
