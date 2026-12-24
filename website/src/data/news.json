@@ -1,94 +1,10 @@
 {
-  "synced_at": "2026-12-24T17:16:24+00:00",
+  "synced_at": "2026-12-24T22:56:04+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
-    {
-      "slug": "13627273",
-      "title": "Who could Ipswich turn to after Barry deal collapses?",
-      "url": "https://www.skysports.com/football/video/13627273/ipswich-fail-to-reach-agreement-qith-england-assistant-anthony-barry",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13626255",
-      "title": "Arsenal hold on to beat Man Utd despite fightback from bottom side",
-      "url": "https://www.skysports.com/football/video/13626255/arsenal-3-2-manchester-united-premier-league-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13626231",
-      "title": "Sutton impressed by McInnes mentality: 'Rangers are the team to beat!'",
-      "url": "https://www.skysports.com/football/video/13626231/rangers-chris-sutton-impressed-by-derek-mcinnes-mentality",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13626062",
-      "title": "Fujino bags brace and extends Man City's lead!",
-      "url": "https://www.skysports.com/football/video/13626062/aoba-fujino-bags-brace-and-extends-manchester-citys-lead-against-everton",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13626044",
-      "title": "'Right decision!' - Everton equalise after being awarded tight penalty call",
-      "url": "https://www.skysports.com/football/video/13626044/everton-equalise-against-manchester-city-after-being-awarded-tight-penalty-call",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13626076",
-      "title": "Wamser's classy finish seals Man City's win over Everton!",
-      "url": "https://www.skysports.com/football/video/13626076/carlotta-wamsers-classy-finish-seals-manchester-citys-win-over-everton",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13626058",
-      "title": "'Wonderful passage!' - Mead makes it two for Man City!",
-      "url": "https://www.skysports.com/football/video/13626058/beth-mead-makes-it-two-for-manchester-city-against-everton",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
     {
       "slug": "13626053",
       "title": "Huge deflection and own goal by Fitzgerald doubles Gunners' lead",
@@ -435,6 +351,21 @@
       ]
     },
     {
+      "slug": "13627273",
+      "title": "Who could Ipswich turn to after Barry deal collapses?",
+      "url": "https://www.skysports.com/football/video/13627273/ipswich-fail-to-reach-agreement-qith-england-assistant-anthony-barry",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-barry-deal-off_7441009.jpg?20261224132042",
+      "excerpt": "Ipswich have failed to reach an agreement with Anthony Barry to become the club's new head coach and are now turning their attention to other candidates.",
+      "published_label": "24 December 2026 · 13:19",
+      "published_iso": "2026-12-24T13:19:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Ipswich have failed to reach an agreement with Anthony Barry to become the club's new head coach and are now turning their attention to other candidates."
+      ]
+    },
+    {
       "slug": "13627265",
       "title": "Merson: Man Utd relegation would be biggest shock ever!",
       "url": "https://www.skysports.com/football/video/13627265/man-utd-relegation-will-be-biggest-sports-shock-ever-says-paul-merson",
@@ -563,21 +494,6 @@
       ]
     },
     {
-      "slug": "13627072",
-      "title": "'We need to be active' - Pochettino lays out plans for January transfer window",
-      "url": "https://www.skysports.com/football/video/13627072/manchester-utd-latest-mauricio-pochettino-lays-out-plans-for-january-transfer-window",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-manchester-united_7440513.jpg?20261223124122",
-      "excerpt": "With Manchester United sitting at the bottom of the table and the transfer window just around the corner, what needs to change at Old Trafford? Danyal Khan catches up with Mauricio Pochettino to discuss what 2027 could look like.",
-      "published_label": "24 December 2026 · 06:00",
-      "published_iso": "2026-12-24T06:00:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "With Manchester United sitting at the bottom of the table and the transfer window just around the corner, what needs to change at Old Trafford? Danyal Khan catches up with Mauricio Pochettino to discuss what 2027 could look like."
-      ]
-    },
-    {
       "slug": "13626528",
       "title": "'You should be BANGING heads!' Best of Roy Keane in 2026!",
       "url": "https://www.skysports.com/football/video/13626528/roy-keanes-best-bits-of-2026-live-on-sky-sports",
@@ -590,6 +506,21 @@
       "kind": "video",
       "body": [
         "As 2026 draws to a close, we take a look back at Roy Keane's best bits from the year as a pundit on Sky Sports."
+      ]
+    },
+    {
+      "slug": "13627072",
+      "title": "'We need to be active' - Pochettino lays out plans for January transfer window",
+      "url": "https://www.skysports.com/football/video/13627072/manchester-utd-latest-mauricio-pochettino-lays-out-plans-for-january-transfer-window",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-manchester-united_7440513.jpg?20261223124122",
+      "excerpt": "With Manchester United sitting at the bottom of the table and the transfer window just around the corner, what needs to change at Old Trafford? Danyal Khan catches up with Mauricio Pochettino to discuss what 2027 could look like.",
+      "published_label": "24 December 2026 · 06:00",
+      "published_iso": "2026-12-24T06:00:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "With Manchester United sitting at the bottom of the table and the transfer window just around the corner, what needs to change at Old Trafford? Danyal Khan catches up with Mauricio Pochettino to discuss what 2027 could look like."
       ]
     },
     {
@@ -623,37 +554,121 @@
       ]
     },
     {
-      "slug": "13627151",
-      "title": "Papers: Man Utd linked with 'Mick Jagger lookalike'",
-      "url": "https://www.skysports.com/football/transfer-paper-talk/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk",
+      "slug": "2027-world-darts-championship-round-2-results-last-32-draw",
+      "title": "Littler, Humphries, Van Gerwen and Van Veen Cruise Into Round 3 as Nin",
+      "url": "https://www.sportytrader.com/en/news/2027-world-darts-championship-round-2-results-last-32-draw/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/football/2027/zamalek-motamed-gamal.webp",
+      "excerpt": "The 2027 PDC World Darts Championship heads into its traditional three-day Christmas break with the tournament’s biggest title favourites looking firmly in control - even",
+      "published_label": "24 December 2026 · 05:00",
+      "published_iso": "2026-12-24T05:00:00+00:00",
+      "byline": "Devesh Jaganath"
+    },
+    {
+      "slug": "13626869",
+      "title": "PL Predictions: How will your team fare on Boxing Day?",
+      "url": "https://www.skysports.com/football/news/13626869/premier-league-predictions-and-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
-      "excerpt": "The top stories and transfer rumours from Thursday's newspapers... TRANSFERS",
-      "published_label": "23 December 2026 · 22:15",
-      "published_iso": "2026-12-23T22:15:00+00:00",
-      "byline": "Sky Sports",
+      "image": "https://e0.365dm.com/26/10/2048x1152/skysports-premier-league-predictions_7385438.jpg?20261024123906",
+      "excerpt": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no con…",
+      "published_label": "22 December 2026 · 19:00",
+      "published_iso": "2026-12-22T19:00:00+00:00",
+      "byline": "Lewis Jones",
       "body": [
-        "The top stories and transfer rumours from Thursday's newspapers... TRANSFERS",
-        "Manchester United are one of several European clubs eyeing up a move for Boca Junior youngster Facundo Herrera , nicknamed 'Jagger' due to being dubbed a Mick Jagger lookalike - AS",
-        "Barcelona defender Alejandro Balde is said to prefer a move to Liverpool than struggling Manchester United - Sport (Spanish)",
-        "Arsenal are set to recall Ethan Nwaneri from his loan with Borussia Dortmund - The Times"
+        "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺 Play our NEW Premier League predictor! Aston Villa vs Leeds, Boxing Day 12.30pm",
+        "Just like Father Christmas, Unai Emery always delivers in December.",
+        "Since the start of 2023, no Premier League team has picked up more points in the month of December than Aston Villa (49). That is no coincidence, either.",
+        "When the schedule becomes relentless and the importance of coaching, squad management and tactical preparation is amplified, Emery really comes into his own. His ability to find solutions with minimal time on the training pitch gives Villa an edge over plenty of their Premier League rivals at this time of year."
       ]
     },
     {
-      "slug": "13626460",
-      "title": "Merson: Man Utd's next two games are their biggest in 20 years",
-      "url": "https://www.skysports.com/football/news/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
+      "slug": "13626255",
+      "title": "Arsenal hold on to beat Man Utd despite fightback from bottom side",
+      "url": "https://www.skysports.com/football/video/13626255/arsenal-3-2-manchester-united-premier-league-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-pochettino-man-utd_7439223.jpg?20261221115901",
-      "excerpt": "Paul Merson says Man Utd's next two games are their biggest in two decades.",
-      "published_label": "21 December 2026 · 12:00",
-      "published_iso": "2026-12-21T12:00:00+00:00",
-      "byline": "Paul Merson",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-arsenal_7438721.jpg?20261220183920",
+      "excerpt": "FREE TO WATCH: Highlights from the Premier League match between Arsenal and Manchester United.",
+      "published_label": "20 December 2026 · 18:37",
+      "published_iso": "2026-12-20T18:37:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
       "body": [
-        "Paul Merson says Man Utd's next two games are their biggest in two decades.",
-        "United sit bottom of the table with 11 points from 16 games, two points from safety, having suffered a ninth league defeat of the season against Arsenal on Sunday.",
-        "On December 27, Mauricio Pochettino's side face Nottingham Forest, live on Sky Sports , and three days later they take on Sunderland. Bruno Fernandes says relegation 'won't happen' to Man Utd Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "Ahead of a huge Old Trafford double-header, read what Merson has had to say about arguably one of the most important festive periods in Man Utd's history. 'Man Utd have got to win under pressure'"
+        "FREE TO WATCH: Highlights from the Premier League match between Arsenal and Manchester United."
+      ]
+    },
+    {
+      "slug": "13626231",
+      "title": "Sutton impressed by McInnes mentality: 'Rangers are the team to beat!'",
+      "url": "https://www.skysports.com/football/video/13626231/rangers-chris-sutton-impressed-by-derek-mcinnes-mentality",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/image_7438665.jpg?20261220175100",
+      "excerpt": "Chris Sutton believe Rangers have been rewarded for showing patience in Derek McInnes and his honest approach has made them strong contenders.",
+      "published_label": "20 December 2026 · 17:50",
+      "published_iso": "2026-12-20T17:50:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Chris Sutton believe Rangers have been rewarded for showing patience in Derek McInnes and his honest approach has made them strong contenders."
+      ]
+    },
+    {
+      "slug": "13626076",
+      "title": "Wamser's classy finish seals Man City's win over Everton!",
+      "url": "https://www.skysports.com/football/video/13626076/carlotta-wamsers-classy-finish-seals-manchester-citys-win-over-everton",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438270.jpg?20261220140312",
+      "excerpt": "Carlotta Wamser's great finish makes it 5-1 Manchester City in their WSL clash with Everton.",
+      "published_label": "20 December 2026 · 14:00",
+      "published_iso": "2026-12-20T14:00:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Carlotta Wamser's great finish makes it 5-1 Manchester City in their WSL clash with Everton."
+      ]
+    },
+    {
+      "slug": "13626062",
+      "title": "Fujino bags brace and extends Man City's lead!",
+      "url": "https://www.skysports.com/football/video/13626062/aoba-fujino-bags-brace-and-extends-manchester-citys-lead-against-everton",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438234.jpg?20261220133536",
+      "excerpt": "Aoba Fujino grabs her second goal of the game and makes it 3-1 to Manchester City in their Women's Super League clash with Everton.",
+      "published_label": "20 December 2026 · 13:33",
+      "published_iso": "2026-12-20T13:33:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Aoba Fujino grabs her second goal of the game and makes it 3-1 to Manchester City in their Women's Super League clash with Everton."
+      ]
+    },
+    {
+      "slug": "13626058",
+      "title": "'Wonderful passage!' - Mead makes it two for Man City!",
+      "url": "https://www.skysports.com/football/video/13626058/beth-mead-makes-it-two-for-manchester-city-against-everton",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438222.jpg?20261220132629",
+      "excerpt": "Beth Mead's classy strike puts Manchester City back in the lead against Everton.",
+      "published_label": "20 December 2026 · 13:24",
+      "published_iso": "2026-12-20T13:24:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Beth Mead's classy strike puts Manchester City back in the lead against Everton."
+      ]
+    },
+    {
+      "slug": "13626044",
+      "title": "'Right decision!' - Everton equalise after being awarded tight penalty call",
+      "url": "https://www.skysports.com/football/video/13626044/everton-equalise-against-manchester-city-after-being-awarded-tight-penalty-call",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438190.jpg?20261220125406",
+      "excerpt": "Everton equalise against Manchester City just before half-time after being awarded a tight penalty shout.",
+      "published_label": "20 December 2026 · 12:50",
+      "published_iso": "2026-12-20T12:50:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Everton equalise against Manchester City just before half-time after being awarded a tight penalty shout."
       ]
     }
   ]
