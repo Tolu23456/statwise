@@ -1,45 +1,10 @@
 {
-  "synced_at": "2026-12-23T19:00:29+00:00",
+  "synced_at": "2026-12-24T00:22:41+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
-    {
-      "slug": "13626623",
-      "title": "'This boy is on fire!' Alysson nets his second to extend Villa lead",
-      "url": "https://www.skysports.com/football/video/13626623/alysson-fires-in-aston-villa-second-after-brilliant-counter",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13626456",
-      "title": "Man City charges Q&A: What happens now the appeal hearing is done?",
-      "url": "https://www.skysports.com/football/news/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13626617",
-      "title": "Alysson rises to score Villa opener against Chelsea!",
-      "url": "https://www.skysports.com/football/video/13626617/alysson-rises-to-give-villa-lead-at-chelsea",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
     {
       "slug": "13626460",
       "title": "Merson: Man Utd's next two games are their biggest in 20 years",
@@ -439,6 +404,53 @@
       "byline": ""
     },
     {
+      "slug": "13627151",
+      "title": "Papers: Man Utd linked with 'Mick Jagger lookalike'",
+      "url": "https://www.skysports.com/football/transfer-paper-talk/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
+      "excerpt": "The top stories and transfer rumours from Thursday's newspapers... TRANSFERS",
+      "published_label": "23 December 2026 · 22:15",
+      "published_iso": "2026-12-23T22:15:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "The top stories and transfer rumours from Thursday's newspapers... TRANSFERS",
+        "Manchester United are one of several European clubs eyeing up a move for Boca Junior youngster Facundo Herrera , nicknamed 'Jagger' due to being dubbed a Mick Jagger lookalike - AS",
+        "Barcelona defender Alejandro Balde is said to prefer a move to Liverpool than struggling Manchester United - Sport (Spanish)",
+        "Arsenal are set to recall Ethan Nwaneri from his loan with Borussia Dortmund - The Times"
+      ]
+    },
+    {
+      "slug": "13627146",
+      "title": "Man Utd transfer targets clash! Simakan pleads for Toney red card",
+      "url": "https://www.skysports.com/football/video/13627146/saudi-super-cup-mohamed-simakan-pleads-for-ivan-toney-red-card",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-toney-simakan_7440729.jpg?20261223203714",
+      "excerpt": "Manchester United transfer targets, Ivan Toney and Mohamed Simakan, had an altercation during the Saudi Super Cup final between Al Ahli and Al Nassr.",
+      "published_label": "23 December 2026 · 20:31",
+      "published_iso": "2026-12-23T20:31:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Manchester United transfer targets, Ivan Toney and Mohamed Simakan, had an altercation during the Saudi Super Cup final between Al Ahli and Al Nassr."
+      ]
+    },
+    {
+      "slug": "13627140",
+      "title": "Ronaldo scores as Al Nassr beat Toney's Al Ahli in Super Cup final",
+      "url": "https://www.skysports.com/football/video/13627140/al-ahli-1-3-al-nassr-saudi-super-cup-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-highlights-saudi_7440717.jpg?20261223195313",
+      "excerpt": "Highlights of the Saudi Super Cup final between Al Ahli and Al Nassr.",
+      "published_label": "23 December 2026 · 19:39",
+      "published_iso": "2026-12-23T19:39:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Saudi Super Cup final between Al Ahli and Al Nassr."
+      ]
+    },
+    {
       "slug": "13627113",
       "title": "Who scored the best Premier League goal of 2026?",
       "url": "https://www.skysports.com/football/video/13627113/who-scored-your-premier-league-goal-of-2026",
@@ -563,78 +575,84 @@
       ]
     },
     {
-      "slug": "13627027",
-      "title": "'That's a few things!' - McInnes reveals his Rangers Christmas list",
-      "url": "https://www.skysports.com/football/video/13627027/rangers-derek-mcinnes-reveals-his-christmas-wish-list-thats-a-few-things",
+      "slug": "13626605",
+      "title": "Every Premier League club's January transfer plans revealed",
+      "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-mcinnes-rangers-derek_7423008.jpg?20261203003027",
-      "excerpt": "Rangers are top of the Scottish Premiership for Christmas, but what else does manager Derek McInnes have on his wish list?",
-      "published_label": "23 December 2026 · 09:48",
-      "published_iso": "2026-12-23T09:48:00+00:00",
+      "image": "https://e0.365dm.com/26/08/768x432/skysports-premier-league-transfer_7336559.jpg?20260831131039",
+      "excerpt": "Arsenal's priority in 2027 is to strengthen forward areas, including on the left side of attack, after failing to sign Morgan Rogers , Vinicius Junior and Julian Alvarez in the summer. Want more Arsenal news & video? Follow club in the Sky…",
+      "published_label": "22 December 2026 · 13:51",
+      "published_iso": "2026-12-22T13:51:00+00:00",
       "byline": "Sky Sports",
-      "kind": "video",
       "body": [
-        "Rangers are top of the Scottish Premiership for Christmas, but what else does manager Derek McInnes have on his wish list?"
+        "Arsenal's priority in 2027 is to strengthen forward areas, including on the left side of attack, after failing to sign Morgan Rogers , Vinicius Junior and Julian Alvarez in the summer. Want more Arsenal news & video? Follow club in the Sky Sports app",
+        "Sky Sports News revealed Arsenal are stepping up their interest in RB Leipzig's Antonio Nusa ahead of the window. However, they would have to break their own transfer record to prise the £100m-plus forward away mid-season as the Bundesliga club are determined to keep the Norwegian until the summer and he does not have a release clause.",
+        "Arsenal have also been monitoring Brentford's Kevin Schade and AC Milan's Alphadjo Cisse as other options, but if they buy someone, they want a top player who can improve on what they have.",
+        "The other significant name Arsenal have been pursuing recently is Bournemouth's Alex Scott . Sky Sports News understands the Gunners would be willing to make midfield changes to beat Chelsea and Liverpool to the 23-year-old's signature."
       ]
     },
     {
-      "slug": "13624457",
-      "title": "'Decorations up in October... EMBARRASSING!' - PL pundits answer Xmas questions!",
-      "url": "https://www.skysports.com/football/video/13624457/decorations-up-in-october-embarrasing-premier-league-pundits-answer-xmas-questions-jamie-carragher-micah-richards-and-more",
+      "slug": "13626623",
+      "title": "'This boy is on fire!' Alysson nets his second to extend Villa lead",
+      "url": "https://www.skysports.com/football/video/13626623/alysson-fires-in-aston-villa-second-after-brilliant-counter",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-pundit-football_7434572.jpg?20261216130837",
-      "excerpt": "Take a look as Sky Sports' Premier League pundits answer some important Christmas related questions, including Jamie Carragher, Micah Richards and more.",
-      "published_label": "23 December 2026 · 07:00",
-      "published_iso": "2026-12-23T07:00:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-aston-villa-alysson_7439580.jpg?20261221204216",
+      "excerpt": "Alysson fires in Aston Villa second after brilliant counter.",
+      "published_label": "21 December 2026 · 20:44",
+      "published_iso": "2026-12-21T20:44:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Take a look as Sky Sports' Premier League pundits answer some important Christmas related questions, including Jamie Carragher, Micah Richards and more."
+        "Alysson fires in Aston Villa second after brilliant counter."
       ]
     },
     {
-      "slug": "13626947",
-      "title": "'I can see positive changes' - Lammens says Poch already having an effect at Man Utd",
-      "url": "https://www.skysports.com/football/video/13626947/manchester-utd-latest-senne-lammens-says-mauricio-pochettino-already-having-an-effect-at-old-trafford",
+      "slug": "13626456",
+      "title": "Man City charges Q&A: What happens now the appeal hearing is done?",
+      "url": "https://www.skysports.com/football/news/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-utd-senne-lammens_7440227.jpg?20261223063058",
-      "excerpt": "Manchester United are facing up to the reality of spending Christmas Day bottom of the Premier League - but goalkeeper Senne Lammens can see positive changes under Mauricio Pochettino.",
-      "published_label": "23 December 2026 · 06:15",
-      "published_iso": "2026-12-23T06:15:00+00:00",
+      "image": "https://e0.365dm.com/25/07/2048x1152/skysports-premier-league-manchester-city_6978987.jpg?20250731135029",
+      "excerpt": "Manchester City's appeal hearing into their guilty verdict of over 100 charges related to breaches of Premier League financial rules has come to an end. Sky Sports News explains what happens now... What was the appeals process?",
+      "published_label": "21 December 2026 · 20:23",
+      "published_iso": "2026-12-21T20:23:00+00:00",
       "byline": "Sky Sports",
-      "kind": "video",
       "body": [
-        "Manchester United are facing up to the reality of spending Christmas Day bottom of the Premier League - but goalkeeper Senne Lammens can see positive changes under Mauricio Pochettino."
+        "Manchester City's appeal hearing into their guilty verdict of over 100 charges related to breaches of Premier League financial rules has come to an end. Sky Sports News explains what happens now... What was the appeals process?",
+        "Manchester City appealed against the ruling on October 1 and their appeal hearing started on December 14 in central London. The appeal process had to take place in one block of five days.",
+        "Neither new evidence nor witness testimony could be introduced. The original 10-week independent commission hearing from 2024 also could not be re-run.",
+        "The three-person appeal board was selected by Sir Gary Hickinbottom, who is the chair of the Premier League's independent judicial panel. It was a different three-person independent panel to the one that found City guilty in September."
       ]
     },
     {
-      "slug": "13626865",
-      "title": "'He likes a challenge!' - Could 'outstanding' Toney return to the PL with Man Utd?",
-      "url": "https://www.skysports.com/football/video/13626865/manchester-united-transfer-update-could-ivan-toney-return-to-the-premier-league-and-help-mauricio-pochettinos-side-in-january",
+      "slug": "13626617",
+      "title": "Alysson rises to score Villa opener against Chelsea!",
+      "url": "https://www.skysports.com/football/video/13626617/alysson-rises-to-give-villa-lead-at-chelsea",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-toney_7440028.jpg?20261222163019",
-      "excerpt": "Sky Sports News' Danyal Khan provides the latest transfer update on Manchester United's search for a striker, with Clinton Morrison admitting Mauricio Pochettino's side need a forward like Ivan Toney.",
-      "published_label": "22 December 2026 · 16:14",
-      "published_iso": "2026-12-22T16:14:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-villa-alysson_7439568.jpg?20261221201728",
+      "excerpt": "Alysson rises to give Villa lead at Chelsea!",
+      "published_label": "21 December 2026 · 20:15",
+      "published_iso": "2026-12-21T20:15:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Sky Sports News' Danyal Khan provides the latest transfer update on Manchester United's search for a striker, with Clinton Morrison admitting Mauricio Pochettino's side need a forward like Ivan Toney."
+        "Alysson rises to give Villa lead at Chelsea!"
       ]
     },
     {
-      "slug": "13626275",
-      "title": "'Cool your jets!' - Micah & Keane's HEATED debate over Rashford!",
-      "url": "https://www.skysports.com/football/video/13626275/micah-richards-and-roy-keane-get-into-heated-debate-over-man-utds-marcus-rashford",
+      "slug": "13626444",
+      "title": "Does being top or bottom of Premiership at Christmas mean triumph and misery?",
+      "url": "https://www.skysports.com/football/news/13626444/scottish-premiership-rangers-top-for-christmas-kilmarnock-bottom-but-does-that-mean-triumph-and-misery",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-keane-micah-rashford_7438776.jpg?20261220192845",
-      "excerpt": "Micah Richards and Roy Keane get themselves into a big heated debate over Manchester United's Marcus Rashford.",
-      "published_label": "20 December 2026 · 19:22",
-      "published_iso": "2026-12-20T19:22:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-scottish-premiership_7439289.jpg?20261221133640",
+      "excerpt": "Rangers sit at the top of the tree while Kilmarnock are bottom this Christmas, but how much does that matter?",
+      "published_label": "21 December 2026 · 15:00",
+      "published_iso": "2026-12-21T15:00:00+00:00",
+      "byline": "Alison Conroy",
       "body": [
-        "Micah Richards and Roy Keane get themselves into a big heated debate over Manchester United's Marcus Rashford."
+        "Rangers sit at the top of the tree while Kilmarnock are bottom this Christmas, but how much does that matter?",
+        "The Ibrox side are two points clear of Celtic for Santa arriving, with Hearts now a further eight points behind.",
+        "At the other end, while Killie are propping up the table, they are only three points off sixth-place St Johnstone. European football, play-offs or relegation? Who could predict who will finish where! Scottish Premiership fixtures | Table | Live on Sky Sports Got Sky? Watch Scottish Premiership games on your phone Not got Sky? Stream Scottish Premiership games flexibly on your phone",
+        "We are not even at the halfway point in the season, but what do the ghosts of Christmas past tell us about the chances for success and survival? Rangers rejoicing"
       ]
     }
   ]
