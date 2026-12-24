@@ -1,20 +1,21 @@
 {
-  "synced_at": "2026-12-24T08:52:44+00:00",
+  "synced_at": "2026-12-24T17:16:24+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
     {
-      "slug": "13626460",
-      "title": "Merson: Man Utd's next two games are their biggest in 20 years",
-      "url": "https://www.skysports.com/football/news/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
+      "slug": "13627273",
+      "title": "Who could Ipswich turn to after Barry deal collapses?",
+      "url": "https://www.skysports.com/football/video/13627273/ipswich-fail-to-reach-agreement-qith-england-assistant-anthony-barry",
       "source": "Sky Sports",
       "image": "",
       "excerpt": "",
       "published_label": "",
       "published_iso": "",
-      "byline": ""
+      "byline": "",
+      "kind": "video"
     },
     {
       "slug": "13626255",
@@ -404,20 +405,97 @@
       "byline": ""
     },
     {
-      "slug": "13624988",
-      "title": "Take the Sky Sports football Christmas quiz!",
-      "url": "https://www.skysports.com/football/news/13624988/sky-sports-football-christmas-quiz-test-your-knowledge-on-premier-league-transfers-world-cup-and-more-from-2026",
+      "slug": "13627283",
+      "title": "Flying form, Christmas prep and unusual exercises - Maisie Adam visits Leeds training!",
+      "url": "https://www.skysports.com/football/video/13627283/maisie-adams-visits-leeds-training-ground",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-eoy-eoy-2026-end-of-year_7435780.jpg?20261217161419",
-      "excerpt": "The festive season is upon us - but how much can you remember from football over the last 12 months?",
-      "published_label": "24 December 2026 · 07:00",
-      "published_iso": "2026-12-24T07:00:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-leeds-maisie-adam_7441030.jpg?20261224143114",
+      "excerpt": "Christmas has come early at Leeds! They're in the European places and only Erling Haaland has scored more than Dominic Calvert-Lewin. We sent comedian Maisie Adam to check in on team spirit!",
+      "published_label": "24 December 2026 · 14:05",
+      "published_iso": "2026-12-24T14:05:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Christmas has come early at Leeds! They're in the European places and only Erling Haaland has scored more than Dominic Calvert-Lewin. We sent comedian Maisie Adam to check in on team spirit!"
+      ]
+    },
+    {
+      "slug": "13627274",
+      "title": "PL struggles, injuries and transfer plans! Where do Fulham stand at Christmas?",
+      "url": "https://www.skysports.com/football/video/13627274/where-do-fulham-stand-going-into-christmas-premier-league-struggles-injuries-and-transfer-plans",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-fulham-cole_7441016.jpg?20261224134512",
+      "excerpt": "Sky Sports' James Cole looks ahead to Fulham's busy Christmas period.",
+      "published_label": "24 December 2026 · 13:32",
+      "published_iso": "2026-12-24T13:32:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Sky Sports' James Cole looks ahead to Fulham's busy Christmas period."
+      ]
+    },
+    {
+      "slug": "13627265",
+      "title": "Merson: Man Utd relegation would be biggest shock ever!",
+      "url": "https://www.skysports.com/football/video/13627265/man-utd-relegation-will-be-biggest-sports-shock-ever-says-paul-merson",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-merson-united_7440999.jpg?20261224124909",
+      "excerpt": "Paul Merson believes Manchester United getting relegated would be the biggest sports shock ever.",
+      "published_label": "24 December 2026 · 12:44",
+      "published_iso": "2026-12-24T12:44:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Paul Merson believes Manchester United getting relegated would be the biggest sports shock ever."
+      ]
+    },
+    {
+      "slug": "13627261",
+      "title": "Merson: Vini Jr signing would be box office!",
+      "url": "https://www.skysports.com/football/video/13627261/arsenal-signing-vini-jnr-would-be-box-office-says-paul-merson",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-merson-vini-jnr_7440988.jpg?20261224123428",
+      "excerpt": "Paul Merson thinks Arsenal bringing Vinicius Jr to the club would not only be great for them but also a fantastic addition to the Premier League.",
+      "published_label": "24 December 2026 · 12:28",
+      "published_iso": "2026-12-24T12:28:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Paul Merson thinks Arsenal bringing Vinicius Jr to the club would not only be great for them but also a fantastic addition to the Premier League."
+      ]
+    },
+    {
+      "slug": "13627258",
+      "title": "Ipswich fail to reach agreement with England's Barry as new head coach",
+      "url": "https://www.skysports.com/football/news/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-anthony-barry-ipswich_7440168.jpg?20261222225216",
+      "excerpt": "Ipswich have failed to reach an agreement with Anthony Barry to become the club's new head coach and are now turning their attention to other candidates.",
+      "published_label": "24 December 2026 · 11:55",
+      "published_iso": "2026-12-24T11:55:00+00:00",
       "byline": "Sky Sports",
       "body": [
-        "The festive season is upon us - but how much can you remember from football over the last 12 months?",
-        "There was plenty to get stuck in to in 2026 - from Arsenal's Premier League win and Alexia Putellas' star arrival in the WSL to a huge World Cup in the USA, Mexico and Canada. Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
-        "There have also been some bumper transfer windows, with incomings and outgoings of players, managers and teams, with Sky Sports bringing you all the action.",
-        "This Christmas, test your knowledge from the last year with our festive football quiz..."
+        "Ipswich have failed to reach an agreement with Anthony Barry to become the club's new head coach and are now turning their attention to other candidates.",
+        "Barry was previously in advanced talks with the Tractor Boys to become their next head coach following the sacking of Gary O'Neil last weekend after Ipswich were thrashed 4-0 by Brighton.",
+        "Discussions around Barry's continued involvement with the England coaching setup are believed to have been among the sticking points. Transfer Centre LIVE! | Ipswich news & transfers Ipswich fixtures & scores | FREE Ipswich highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
+        "With Ipswich in a relegation fight and an international break in March, this obviously would have taken his attention away from coaching the team for some time, had he joined the club while continuing as Thomas Tuchel's assistant."
+      ]
+    },
+    {
+      "slug": "13627209",
+      "title": "Arsenal may reignite Vinicius Jr interest in January",
+      "url": "https://www.skysports.com/football/news/13627209/arsenal-transfer-news-real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/10/2048x1152/skysports-vinicius-jr-real-madrid_7379399.jpg?20261017202815",
+      "excerpt": "Arsenal could revive their interest in Real Madrid forward Vinicius Jr in January, Sky Sports News understands.",
+      "published_label": "24 December 2026 · 09:31",
+      "published_iso": "2026-12-24T09:31:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Arsenal could revive their interest in Real Madrid forward Vinicius Jr in January, Sky Sports News understands.",
+        "RB Leipzig winger Antonio Nusa remains the club's priority target and Arsenal are hopeful of doing a deal with the German club in 2027.",
+        "However, Vinicius Jr is believed to remain a name on Arsenal's list after they were interested in signing him in the summer. Transfer Centre LIVE! | Latest on YOUR PL club! Premier League fixtures & scores | FREE PL highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest deals or stream games with no contract 📺",
+        "It is also understood Real would be open to an offer for the Brazil international next month, including a deal featuring an initial loan."
       ]
     },
     {
@@ -435,6 +513,23 @@
         "Arsenal ended their agonising 22-year wait to become Premier League champions once again, England were subjected to familiar World Cup failings and Manchester City brought Chelsea's seemingly never-ending hold on the WSL title to an end.",
         "Rory McIlroy joined an elite club to become only the fourth man to win back-to-back Masters titles at Augusta, and Bryson DeChambeau was embroiled in unforgettable drama at The Open.",
         "Ben Stokes was at the centre of cricketing drama, receiving a 4-1 away Ashes drubbing in January before sensationally announcing his international retirement mid-match against New Zealand in the summer."
+      ]
+    },
+    {
+      "slug": "13624988",
+      "title": "Take the Sky Sports football Christmas quiz!",
+      "url": "https://www.skysports.com/football/news/13624988/sky-sports-football-christmas-quiz-test-your-knowledge-on-premier-league-transfers-world-cup-and-more-from-2026",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/768x432/skysports-eoy-eoy-2026-end-of-year_7435780.jpg?20261217161419",
+      "excerpt": "The festive season is upon us - but how much can you remember from football over the last 12 months?",
+      "published_label": "24 December 2026 · 07:00",
+      "published_iso": "2026-12-24T07:00:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "The festive season is upon us - but how much can you remember from football over the last 12 months?",
+        "There was plenty to get stuck in to in 2026 - from Arsenal's Premier League win and Alexia Putellas' star arrival in the WSL to a huge World Cup in the USA, Mexico and Canada. Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
+        "There have also been some bumper transfer windows, with incomings and outgoings of players, managers and teams, with Sky Sports bringing you all the action.",
+        "This Christmas, test your knowledge from the last year with our festive football quiz..."
       ]
     },
     {
@@ -465,6 +560,21 @@
       "kind": "video",
       "body": [
         "Hibernian manager Marink Reedijk wants to replicate their League Cup win over Hearts when the teams meet in Sunday's Edinburgh derby in the Scottish Premiership - live on Sky Sports."
+      ]
+    },
+    {
+      "slug": "13627072",
+      "title": "'We need to be active' - Pochettino lays out plans for January transfer window",
+      "url": "https://www.skysports.com/football/video/13627072/manchester-utd-latest-mauricio-pochettino-lays-out-plans-for-january-transfer-window",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-manchester-united_7440513.jpg?20261223124122",
+      "excerpt": "With Manchester United sitting at the bottom of the table and the transfer window just around the corner, what needs to change at Old Trafford? Danyal Khan catches up with Mauricio Pochettino to discuss what 2027 could look like.",
+      "published_label": "24 December 2026 · 06:00",
+      "published_iso": "2026-12-24T06:00:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "With Manchester United sitting at the bottom of the table and the transfer window just around the corner, what needs to change at Old Trafford? Danyal Khan catches up with Mauricio Pochettino to discuss what 2027 could look like."
       ]
     },
     {
@@ -530,127 +640,20 @@
       ]
     },
     {
-      "slug": "13627146",
-      "title": "Man Utd transfer targets clash! Simakan pleads for Toney red card",
-      "url": "https://www.skysports.com/football/video/13627146/saudi-super-cup-mohamed-simakan-pleads-for-ivan-toney-red-card",
+      "slug": "13626460",
+      "title": "Merson: Man Utd's next two games are their biggest in 20 years",
+      "url": "https://www.skysports.com/football/news/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-toney-simakan_7440729.jpg?20261223203714",
-      "excerpt": "Manchester United transfer targets, Ivan Toney and Mohamed Simakan, had an altercation during the Saudi Super Cup final between Al Ahli and Al Nassr.",
-      "published_label": "23 December 2026 · 20:31",
-      "published_iso": "2026-12-23T20:31:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-pochettino-man-utd_7439223.jpg?20261221115901",
+      "excerpt": "Paul Merson says Man Utd's next two games are their biggest in two decades.",
+      "published_label": "21 December 2026 · 12:00",
+      "published_iso": "2026-12-21T12:00:00+00:00",
+      "byline": "Paul Merson",
       "body": [
-        "Manchester United transfer targets, Ivan Toney and Mohamed Simakan, had an altercation during the Saudi Super Cup final between Al Ahli and Al Nassr."
-      ]
-    },
-    {
-      "slug": "13627140",
-      "title": "Ronaldo scores as Al Nassr beat Toney's Al Ahli in Super Cup final",
-      "url": "https://www.skysports.com/football/video/13627140/al-ahli-1-3-al-nassr-saudi-super-cup-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-highlights-saudi_7440717.jpg?20261223195313",
-      "excerpt": "Highlights of the Saudi Super Cup final between Al Ahli and Al Nassr.",
-      "published_label": "23 December 2026 · 19:39",
-      "published_iso": "2026-12-23T19:39:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Highlights of the Saudi Super Cup final between Al Ahli and Al Nassr."
-      ]
-    },
-    {
-      "slug": "13627113",
-      "title": "Who scored the best Premier League goal of 2026?",
-      "url": "https://www.skysports.com/football/video/13627113/who-scored-your-premier-league-goal-of-2026",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-premier-league_7440657.jpg?20261223160528",
-      "excerpt": "Who would get your vote for best Premier League goal of 2026?",
-      "published_label": "23 December 2026 · 15:45",
-      "published_iso": "2026-12-23T15:45:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Who would get your vote for best Premier League goal of 2026?"
-      ]
-    },
-    {
-      "slug": "13627103",
-      "title": "Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates",
-      "url": "https://www.skysports.com/football/news/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-arsenal-havertz-nwaneri_7440614.jpg?20261223151955",
-      "excerpt": "Mikel Arteta has given a transfer update about his Arsenal squad, hinting he wants Kai Havertz to sign a new deal - and talked up a potential return for Ethan Nwaneri in January.",
-      "published_label": "23 December 2026 · 14:55",
-      "published_iso": "2026-12-23T14:55:00+00:00",
-      "byline": "Sam Blitz",
-      "body": [
-        "Mikel Arteta has given a transfer update about his Arsenal squad, hinting he wants Kai Havertz to sign a new deal - and talked up a potential return for Ethan Nwaneri in January.",
-        "Arsenal are facing a pivotal January transfer window. Not only are they looking to boost their attack, most notably the left wing area, but Arteta has also faced certain headaches in terms of picking his matchday squad.",
-        "Arsenal left out both Cristhian Mosquera and Myles Lewis-Skelly from the 20-man squad to face Manchester United due to the Gunners having too many players. Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest deals or stream games with no contract 📺",
-        "With Bukayo Saka set to return from injury , Arsenal are set to go into the January transfer window without any injuries at all - so potential outgoings were on the agenda in Wednesday's press conference, as well as incomings."
-      ]
-    },
-    {
-      "slug": "13627096",
-      "title": "Iraola quizzed on Rio links to Bayern Munich",
-      "url": "https://www.skysports.com/football/video/13627096/andoni-iraola-quizzed-on-rio-ngumoha-links-to-bayern-munich",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-liverpool-rio-ngumoha_7440597.jpg?20261223150133",
-      "excerpt": "Liverpool boss Andoni Iraola was questioned on the future of Rio Ngumoha, with Bayern Munich reportedly linked to the England forward.",
-      "published_label": "23 December 2026 · 14:48",
-      "published_iso": "2026-12-23T14:48:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Liverpool boss Andoni Iraola was questioned on the future of Rio Ngumoha, with Bayern Munich reportedly linked to the England forward."
-      ]
-    },
-    {
-      "slug": "13627092",
-      "title": "'It can!' - Alonso goes full Mick McCarthy in Chelsea press conference",
-      "url": "https://www.skysports.com/football/video/13627092/xabi-alonso-goes-full-mick-mccarthy-in-chelsea-press-conference",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-xabi-alonso-alonso_7440593.jpg?20261223144912",
-      "excerpt": "Xabi Alonso went full Mick McCarthy during his Chelsea press conference after being told about the famous clip just minutes earlier!",
-      "published_label": "23 December 2026 · 14:35",
-      "published_iso": "2026-12-23T14:35:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Xabi Alonso went full Mick McCarthy during his Chelsea press conference after being told about the famous clip just minutes earlier!"
-      ]
-    },
-    {
-      "slug": "13627091",
-      "title": "'He's adamant to come back!' - Arteta provides update on Saka",
-      "url": "https://www.skysports.com/football/video/13627091/mikel-arteta-provides-update-on-bukayo-saka-hes-adamant-to-come-back",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-arsenal-mikel-arteta_7440586.jpg?20261223143717",
-      "excerpt": "Mikel Arteta provides a fresh update on the fitness of Bukayo Saka, with the Gunners set to face Crystal Palace on Sunday.",
-      "published_label": "23 December 2026 · 14:30",
-      "published_iso": "2026-12-23T14:30:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Mikel Arteta provides a fresh update on the fitness of Bukayo Saka, with the Gunners set to face Crystal Palace on Sunday."
-      ]
-    },
-    {
-      "slug": "13626869",
-      "title": "PL Predictions: How will your team fare on Boxing Day?",
-      "url": "https://www.skysports.com/football/news/13626869/premier-league-predictions-and-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/10/2048x1152/skysports-premier-league-predictions_7385438.jpg?20261024123906",
-      "excerpt": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no con…",
-      "published_label": "22 December 2026 · 19:00",
-      "published_iso": "2026-12-22T19:00:00+00:00",
-      "byline": "Lewis Jones",
-      "body": [
-        "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺 Play our NEW Premier League predictor! Aston Villa vs Leeds, Boxing Day 12.30pm",
-        "Just like Father Christmas, Unai Emery always delivers in December.",
-        "Since the start of 2023, no Premier League team has picked up more points in the month of December than Aston Villa (49). That is no coincidence, either.",
-        "When the schedule becomes relentless and the importance of coaching, squad management and tactical preparation is amplified, Emery really comes into his own. His ability to find solutions with minimal time on the training pitch gives Villa an edge over plenty of their Premier League rivals at this time of year."
+        "Paul Merson says Man Utd's next two games are their biggest in two decades.",
+        "United sit bottom of the table with 11 points from 16 games, two points from safety, having suffered a ninth league defeat of the season against Arsenal on Sunday.",
+        "On December 27, Mauricio Pochettino's side face Nottingham Forest, live on Sky Sports , and three days later they take on Sunderland. Bruno Fernandes says relegation 'won't happen' to Man Utd Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
+        "Ahead of a huge Old Trafford double-header, read what Merson has had to say about arguably one of the most important festive periods in Man Utd's history. 'Man Utd have got to win under pressure'"
       ]
     }
   ]
