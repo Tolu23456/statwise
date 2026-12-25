@@ -1,92 +1,10 @@
 {
-  "synced_at": "2026-12-25T13:48:19+00:00",
+  "synced_at": "2026-12-25T19:50:59+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
-    {
-      "slug": "13624590",
-      "title": "990 or 991? Ronaldo moves closer to 1000 - but was this October goal his or an OG?",
-      "url": "https://www.skysports.com/football/video/13624590/cristiano-ronaldo-moves-closer-to-1000-but-was-this-goal-his-or-an-og",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13624271",
-      "title": "Colchester 2-1 Port Vale",
-      "url": "https://www.skysports.com/football/video/13624271/colchester-united-2-1-port-vale-league-two-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13624270",
-      "title": "Peterborough 1-4 Notts County",
-      "url": "https://www.skysports.com/football/video/13624270/peterborough-united-1-4-notts-county-league-one-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13623731",
-      "title": "Doncaster 1-0 Oxford",
-      "url": "https://www.skysports.com/football/news/13623731/doncaster-1-0-oxford",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13623732",
-      "title": "Barnsley 1-1 MK Dons",
-      "url": "https://www.skysports.com/football/news/13623732/barnsley-1-1-mk-dons",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13624269",
-      "title": "Doncaster 1-0 Oxford",
-      "url": "https://www.skysports.com/football/video/13624269/doncaster-rovers-1-0-oxford-united-league-one-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13624268",
-      "title": "Barnsley 1-1 MK Dons",
-      "url": "https://www.skysports.com/football/video/13624268/barnsley-1-1-mk-dons-league-one-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
     {
       "slug": "13623971",
       "title": "Last-minute penalty and red card chaos in LaLiga",
@@ -213,6 +131,23 @@
       "published_label": "",
       "published_iso": "",
       "byline": ""
+    },
+    {
+      "slug": "13627396",
+      "title": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
+      "url": "https://www.skysports.com/football/transfer-paper-talk/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
+      "excerpt": "The top stories and transfer rumours from Saturday's newspapers... TRANSFERS",
+      "published_label": "25 December 2026 · 16:35",
+      "published_iso": "2026-12-25T16:35:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "The top stories and transfer rumours from Saturday's newspapers... TRANSFERS",
+        "Manchester United are interested in reuniting Mauricio Pochettino and Monaco striker Folarin Balogun during the January transfer window - Daily Mirror",
+        "Manchester United have held talks with Crystal Palace star Jean-Philippe Mateta's camp and the striker is \"very open\" to joining the Premier League relegation strugglers - The Sun",
+        "Manchester United have made an approach to sign Brazilian striker Kaio Jorge as they expand their search for a new striker in January - Metro"
+      ]
     },
     {
       "slug": "13627358",
@@ -636,50 +571,134 @@
       "byline": "Thobelani Moyo"
     },
     {
-      "slug": "13624857",
-      "title": "'That is just incredible!' - The 10 best Scottish Premiership goals in 2026",
-      "url": "https://www.skysports.com/football/video/13624857/spfl-the-10-best-goals-in-2026",
+      "slug": "south-africa-vs-england-1st-test-result-joe-root-218-run-win",
+      "title": "South Africa vs England 1st Test Result: Joe Root Powers Tourists to V",
+      "url": "https://www.sportytrader.com/en-gb/news/south-africa-vs-england-1st-test-result-joe-root-218-run-win/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/football/2027/arsenal-vs-man-utd-md16.webp",
+      "excerpt": "England kicked off the Stephen Fleming era with a statement victory at Johannesburg’s Wanderers Stadium on Sunday, dismantling the reigning world champions South Africa b",
+      "published_label": "21 December 2026 · 03:30",
+      "published_iso": "2026-12-21T03:30:00+00:00",
+      "byline": "Devesh Jaganath"
+    },
+    {
+      "slug": "arsenal-vs-man-utd-red-devils-risk-christmas-rock-bottom-premier-league",
+      "title": "Arsenal vs Manchester United: Red Devils Risk Heading Into Christmas R",
+      "url": "https://www.sportytrader.com/en/news/arsenal-vs-man-utd-red-devils-risk-christmas-rock-bottom-premier-league/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/football/2027/odegaard_arsenal_cele.webp",
+      "excerpt": "Manchester United head to the Emirates today for a showdown against league leaders Arsenal, with Mauricio Pochettino’s men battling to save face in a fierce rivalry and a",
+      "published_label": "20 December 2026 · 02:30",
+      "published_iso": "2026-12-20T02:30:00+00:00",
+      "byline": "Devesh Jaganath"
+    },
+    {
+      "slug": "13624590",
+      "title": "990 or 991? Ronaldo moves closer to 1000 - but was this October goal his or an OG?",
+      "url": "https://www.skysports.com/football/video/13624590/cristiano-ronaldo-moves-closer-to-1000-but-was-this-goal-his-or-an-og",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-spfl_7435476.jpg?20261217123150",
-      "excerpt": "As 2026 comes to an end, we take a look at the 10 best goals from the Scottish Premiership this year.",
-      "published_label": "17 December 2026 · 12:23",
-      "published_iso": "2026-12-17T12:23:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-ronaldo-cristiano_7434922.jpg?20261216201925",
+      "excerpt": "Cristiano Ronaldo scored a brace in Al Nassr's 4-2 win over Al-Fayha to move closer to 1000 career goals, but was this October goal against Al Faisaly his or an own goal?",
+      "published_label": "16 December 2026 · 20:09",
+      "published_iso": "2026-12-16T20:09:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "As 2026 comes to an end, we take a look at the 10 best goals from the Scottish Premiership this year."
+        "Cristiano Ronaldo scored a brace in Al Nassr's 4-2 win over Al-Fayha to move closer to 1000 career goals, but was this October goal against Al Faisaly his or an own goal?"
       ]
     },
     {
-      "slug": "13624614",
-      "title": "Ronaldo edges closer to 1,000 career goals with double for Al Nassr",
-      "url": "https://www.skysports.com/football/video/13624614/cristiano-ronaldo-edges-closer-to-1000-career-goals-with-brace-for-al-nassr",
+      "slug": "13624271",
+      "title": "Colchester 2-1 Port Vale",
+      "url": "https://www.skysports.com/football/video/13624271/colchester-united-2-1-port-vale-league-two-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-ronaldo-cristiano_7434991.jpg?20261216212404",
-      "excerpt": "Cristiano Ronaldo scored twice for Al Nassr in their 4-2 win over Al-Fayha",
-      "published_label": "16 December 2026 · 21:16",
-      "published_iso": "2026-12-16T21:16:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/7054b8f1b1c879077a97ff48bf51976a02015141467d3b27769130250fef6a05_7434170.jpg?20261215230621",
+      "excerpt": "Highlights of the Sky Bet League Two match between Colchester United and Port Vale.",
+      "published_label": "15 December 2026 · 23:04",
+      "published_iso": "2026-12-15T23:04:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Cristiano Ronaldo scored twice for Al Nassr in their 4-2 win over Al-Fayha"
+        "Highlights of the Sky Bet League Two match between Colchester United and Port Vale."
       ]
     },
     {
-      "slug": "13624035",
-      "title": "Expect the unexpected: Why the Premier League has become so unpredictable",
-      "url": "https://www.skysports.com/football/news/13624035/how-the-premier-league-became-more-competitive-and-less-predictable-as-upsets-reign-and-underdogs-flourish",
+      "slug": "13624270",
+      "title": "Peterborough 1-4 Notts County",
+      "url": "https://www.skysports.com/football/video/13624270/peterborough-united-1-4-notts-county-league-one-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-bruno-fernandes-man-utd_7433662.png?20261215112910",
-      "excerpt": "One of the lessons of this Premier League season is to expect the unexpected. The top two positions may be occupied by Arsenal and Manchester City. But that's where the predictability ends.",
-      "published_label": "16 December 2026 · 13:30",
-      "published_iso": "2026-12-16T13:30:00+00:00",
-      "byline": "Nick Wright and Adam Smith",
+      "image": "https://e0.365dm.com/26/12/2048x1152/c111d5112f21906dec24aa151ed5ea03953ccc43a9d7705ce6d0f2d701029417_7434167.jpg?20261215230408",
+      "excerpt": "Highlights of the Sky Bet League One match between Peterborough United and Notts County.",
+      "published_label": "15 December 2026 · 22:59",
+      "published_iso": "2026-12-15T22:59:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
       "body": [
-        "One of the lessons of this Premier League season is to expect the unexpected. The top two positions may be occupied by Arsenal and Manchester City. But that's where the predictability ends.",
-        "In the latest round of games, Spurs lost to newly-promoted Hull, who have gone from being on the longest winless run in the league to being on the longest unbeaten run, while Manchester United lost to Crystal Palace, who hadn't won in eight games previously.",
-        "Chelsea have beaten Liverpool by three goals and yet also lost to Leeds and Brentford by the same margin. Brighton have beaten both Arsenal and Manchester City and yet failed to win in four against Hull, Newcastle, Bournemouth and Nottingham Forest.",
-        "Forest have beaten Aston Villa, Manchester City and Chelsea and yet lost to Coventry and Crystal Palace. Manchester United are 19th. Hull are sixth. Arsenal are runaway leaders despite having just endured their worst run of form in seven years under Mikel Arteta. Brighton might be their strongest title challengers. Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest deals or stream games with no contract 📺 More shocks and smaller margins"
+        "Highlights of the Sky Bet League One match between Peterborough United and Notts County."
+      ]
+    },
+    {
+      "slug": "13624269",
+      "title": "Doncaster 1-0 Oxford",
+      "url": "https://www.skysports.com/football/video/13624269/doncaster-rovers-1-0-oxford-united-league-one-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/fcba6f19b4b45a137758a62b72058761fc829cfa7afbb7dd47d85c53a1a0ea67_7434164.jpg?20261215225115",
+      "excerpt": "Highlights of the Sky Bet League One match between Doncaster Rovers and Oxford United.",
+      "published_label": "15 December 2026 · 22:48",
+      "published_iso": "2026-12-15T22:48:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Sky Bet League One match between Doncaster Rovers and Oxford United."
+      ]
+    },
+    {
+      "slug": "13624268",
+      "title": "Barnsley 1-1 MK Dons",
+      "url": "https://www.skysports.com/football/video/13624268/barnsley-1-1-mk-dons-league-one-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/80e8f5debd8dd3dfa6ca99b48d1a114b5c1476450b9a3e6d18923ad5b5b59926_7434160.jpg?20261215224815",
+      "excerpt": "Highlights of the Sky Bet League One match between Barnsley and MK Dons.",
+      "published_label": "15 December 2026 · 22:44",
+      "published_iso": "2026-12-15T22:44:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Sky Bet League One match between Barnsley and MK Dons."
+      ]
+    },
+    {
+      "slug": "13623731",
+      "title": "Doncaster 1-0 Oxford",
+      "url": "https://www.skysports.com/football/news/13623731/doncaster-1-0-oxford",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/23/01/2048x1152/skysports-efl-league-one-gholam_6025969.jpg?20230116150021",
+      "excerpt": "Jack Senior's stunning strike ended Oxford's unbeaten run at 15 matches as Doncaster collected a deserved 1-0 win.",
+      "published_label": "15 December 2026 · 21:30",
+      "published_iso": "2026-12-15T21:30:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Jack Senior's stunning strike ended Oxford's unbeaten run at 15 matches as Doncaster collected a deserved 1-0 win.",
+        "The full-back drilled into the top corner from the edge of the box on 70 minutes to put daylight between Doncaster and the division's bottom four.",
+        "Oxford - who missed the opportunity to move top of the table - were unsettled throughout by the intensity of Doncaster's press but did show threat.",
+        "Kai Andrews should have put them ahead early after being played clean through but was denied by Tommy Simkin."
+      ]
+    },
+    {
+      "slug": "13623732",
+      "title": "Barnsley 1-1 MK Dons",
+      "url": "https://www.skysports.com/football/news/13623732/barnsley-1-1-mk-dons",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/23/01/2048x1152/skysports-efl-league-one-gholam_6025969.jpg?20230116150021",
+      "excerpt": "The spoils were shared at Oakwell as MK Dons came from behind to draw 1-1 at League One basement boys Barnsley.",
+      "published_label": "15 December 2026 · 21:30",
+      "published_iso": "2026-12-15T21:30:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "The spoils were shared at Oakwell as MK Dons came from behind to draw 1-1 at League One basement boys Barnsley.",
+        "The Reds remain bottom and without a league win since September after Ben Hamed Toure's opener was cancelled out by Jack Sanders.",
+        "Barnsley thought they had taken the lead when Vimal Yoganathan's shot was turned home by Toure just two yards out, only for the flag to go up for offside.",
+        "Barnsley continued to pile on the pressure and came close again through Toure and Connor O'Riordan and it was the Ivorian who opened the scoring in the 43rd minute when he fired into the top corner after some good work by Yoganathan."
       ]
     }
   ]
