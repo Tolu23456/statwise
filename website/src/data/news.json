@@ -1,93 +1,10 @@
 {
-  "synced_at": "2026-12-24T22:56:04+00:00",
+  "synced_at": "2026-12-25T06:00:25+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
-    {
-      "slug": "13626053",
-      "title": "Huge deflection and own goal by Fitzgerald doubles Gunners' lead",
-      "url": "https://www.skysports.com/football/video/13626053/charlton-vs-arsenal-gunners-lead-by-two-goals-as-lucy-fitzgerald-scores-unfortunate-own-goal",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13625914",
-      "title": "Gakpo double sees Liverpool jump to third in PL table",
-      "url": "https://www.skysports.com/football/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13625930",
-      "title": "'His football IQ is NEXT level!' - How big is Trey Nyoni's potential?",
-      "url": "https://www.skysports.com/football/video/13625930/jamie-redknapp-and-daniel-sturridge-heap-praise-on-young-liverpool-star-trey-nyoni",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13625767",
-      "title": "Burnley 3-3 Stoke City",
-      "url": "https://www.skysports.com/football/video/13625767/burnley-3-3-stoke-city-championship-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13625676",
-      "title": "What a game! SEVEN goals, a red card & 96th-minute winner in Yorkshire derby epic",
-      "url": "https://www.skysports.com/football/video/13625676/barnsley-3-4-huddersfield-town-league-one-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13625685",
-      "title": "Millwall 1-1 Charlton",
-      "url": "https://www.skysports.com/football/video/13625685/millwall-1-1-charlton-athletic-championship-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13624532",
-      "title": "Kirby: Would I celebrate against Chelsea? We've got to get past them first!",
-      "url": "https://www.skysports.com/football/news/13624532/fran-kirby-brighton-women-midfielder-on-chelsea-women-career-and-seagulls-progress-ahead-of-wsl-clash",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
     {
       "slug": "13624035",
       "title": "Expect the unexpected: Why the Premier League has become so unpredictable",
@@ -430,6 +347,17 @@
       ]
     },
     {
+      "slug": "2027-world-darts-championship-round-2-results-last-32-draw",
+      "title": "Littler, Humphries, Van Gerwen and Van Veen Cruise Into Round 3 as Nin",
+      "url": "https://www.sportytrader.com/en/news/2027-world-darts-championship-round-2-results-last-32-draw/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/football/2027/zamalek-motamed-gamal.webp",
+      "excerpt": "The 2027 PDC World Darts Championship heads into its traditional three-day Christmas break with the tournament’s biggest title favourites looking firmly in control - even",
+      "published_label": "24 December 2026 · 08:00",
+      "published_iso": "2026-12-24T08:00:00+00:00",
+      "byline": "Devesh Jaganath"
+    },
+    {
       "slug": "13626883",
       "title": "Sky Sports' big quiz of the year: How much can you remember from 2026?",
       "url": "https://www.skysports.com/football/news/13626883/sky-sports-big-quiz-of-the-year-test-your-2026-knowledge-and-see-how-much-you-can-remember",
@@ -554,14 +482,25 @@
       ]
     },
     {
-      "slug": "2027-world-darts-championship-round-2-results-last-32-draw",
-      "title": "Littler, Humphries, Van Gerwen and Van Veen Cruise Into Round 3 as Nin",
-      "url": "https://www.sportytrader.com/en/news/2027-world-darts-championship-round-2-results-last-32-draw/",
+      "slug": "zamalek-vs-el-gaish-motamed-gamal-warning-egyptian-premier-league",
+      "title": "Zamalek vs El Gaish: Motamed Gamal Demands Clinical Edge to End Title-",
+      "url": "https://www.sportytrader.com/en/news/zamalek-vs-el-gaish-motamed-gamal-warning-egyptian-premier-league/",
       "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/football/2027/zamalek-motamed-gamal.webp",
-      "excerpt": "The 2027 PDC World Darts Championship heads into its traditional three-day Christmas break with the tournament’s biggest title favourites looking firmly in control - even",
-      "published_label": "24 December 2026 · 05:00",
-      "published_iso": "2026-12-24T05:00:00+00:00",
+      "image": "https://static.sportytrader.com/images/news/football/2027/ola-aina-transfer.webp",
+      "excerpt": "As Zamalek SC prepare to face El Gaish at Ismailia’s Suez Canal Authority Stadium tonight at 20:00 EET, head coach Motamed Gamal has underlined the need to translate his",
+      "published_label": "23 December 2026 · 05:00",
+      "published_iso": "2026-12-23T05:00:00+00:00",
+      "byline": "Devesh Jaganath"
+    },
+    {
+      "slug": "ola-aina-transfer-news-everton-chelsea-west-ham-january-move",
+      "title": "Transfer News: Everton, Chelsea and West Ham Eye January Move for Supe",
+      "url": "https://www.sportytrader.com/en-ng/news/ola-aina-transfer-news-everton-chelsea-west-ham-january-move/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/cricket/ind-vs-sri-lanka-shreyas-iyer.webp",
+      "excerpt": "With the January 2027 transfer window set to open in just over a week, Super Eagles and Nottingham Forest defender Ola Aina could find himself at the centre of a three-wa",
+      "published_label": "23 December 2026 · 04:30",
+      "published_iso": "2026-12-23T04:30:00+00:00",
       "byline": "Devesh Jaganath"
     },
     {
@@ -582,93 +521,160 @@
       ]
     },
     {
-      "slug": "13626255",
-      "title": "Arsenal hold on to beat Man Utd despite fightback from bottom side",
-      "url": "https://www.skysports.com/football/video/13626255/arsenal-3-2-manchester-united-premier-league-highlights",
+      "slug": "india-vs-sri-lanka-1st-t20i-iyer-sooryavanshi",
+      "title": "Benched in the ODIs, Back in Charge Today: Iyer Leads India’s New-Look",
+      "url": "https://www.sportytrader.com/en-in/news/india-vs-sri-lanka-1st-t20i-iyer-sooryavanshi/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/football/2027/morgan_rogers_pl.webp",
+      "excerpt": "After watching all three matches of India’s 2-1 ODI series victory from the sidelines - and losing his 50-over vice-captaincy to KL Rahul without public explanation - Shr",
+      "published_label": "22 December 2026 · 01:00",
+      "published_iso": "2026-12-22T01:00:00+00:00",
+      "byline": "Devesh Jaganath"
+    },
+    {
+      "slug": "13626460",
+      "title": "Merson: Man Utd's next two games are their biggest in 20 years",
+      "url": "https://www.skysports.com/football/news/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-arsenal_7438721.jpg?20261220183920",
-      "excerpt": "FREE TO WATCH: Highlights from the Premier League match between Arsenal and Manchester United.",
-      "published_label": "20 December 2026 · 18:37",
-      "published_iso": "2026-12-20T18:37:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-pochettino-man-utd_7439223.jpg?20261221115901",
+      "excerpt": "Paul Merson says Man Utd's next two games are their biggest in two decades.",
+      "published_label": "21 December 2026 · 12:00",
+      "published_iso": "2026-12-21T12:00:00+00:00",
+      "byline": "Paul Merson",
       "body": [
-        "FREE TO WATCH: Highlights from the Premier League match between Arsenal and Manchester United."
+        "Paul Merson says Man Utd's next two games are their biggest in two decades.",
+        "United sit bottom of the table with 11 points from 16 games, two points from safety, having suffered a ninth league defeat of the season against Arsenal on Sunday.",
+        "On December 27, Mauricio Pochettino's side face Nottingham Forest, live on Sky Sports , and three days later they take on Sunderland. Bruno Fernandes says relegation 'won't happen' to Man Utd Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
+        "Ahead of a huge Old Trafford double-header, read what Merson has had to say about arguably one of the most important festive periods in Man Utd's history. 'Man Utd have got to win under pressure'"
       ]
     },
     {
-      "slug": "13626231",
-      "title": "Sutton impressed by McInnes mentality: 'Rangers are the team to beat!'",
-      "url": "https://www.skysports.com/football/video/13626231/rangers-chris-sutton-impressed-by-derek-mcinnes-mentality",
+      "slug": "chelsea-vs-aston-villa-unbeaten-villans-threaten-chelsea-s-stamford-bridge-stronghold",
+      "title": "Chelsea vs. Aston Villa: Unbeaten Villans Threaten Chelsea's Stamford",
+      "url": "https://www.sportytrader.com/en/news/chelsea-vs-aston-villa-unbeaten-villans-threaten-chelsea-s-stamford-bridge-stronghold/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/cricket/rsa-vs-eng-1st-test.webp",
+      "excerpt": "Monday has set up a mouth-watering clash in the Premier League as Chelsea take on Aston Villa at Stamford Bridge on matchday 16. The Villans could leapfrog the Blues with",
+      "published_label": "21 December 2026 · 08:00",
+      "published_iso": "2026-12-21T08:00:00+00:00",
+      "byline": "Thobelani Moyo"
+    },
+    {
+      "slug": "south-africa-vs-england-1st-test-result-joe-root-218-run-win",
+      "title": "South Africa vs England 1st Test Result: Joe Root Powers Tourists to V",
+      "url": "https://www.sportytrader.com/en-gb/news/south-africa-vs-england-1st-test-result-joe-root-218-run-win/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/football/2027/arsenal-vs-man-utd-md16.webp",
+      "excerpt": "England kicked off the Stephen Fleming era with a statement victory at Johannesburg’s Wanderers Stadium on Sunday, dismantling the reigning world champions South Africa b",
+      "published_label": "21 December 2026 · 06:30",
+      "published_iso": "2026-12-21T06:30:00+00:00",
+      "byline": "Devesh Jaganath"
+    },
+    {
+      "slug": "13626053",
+      "title": "Huge deflection and own goal by Fitzgerald doubles Gunners' lead",
+      "url": "https://www.skysports.com/football/video/13626053/charlton-vs-arsenal-gunners-lead-by-two-goals-as-lucy-fitzgerald-scores-unfortunate-own-goal",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/image_7438665.jpg?20261220175100",
-      "excerpt": "Chris Sutton believe Rangers have been rewarded for showing patience in Derek McInnes and his honest approach has made them strong contenders.",
-      "published_label": "20 December 2026 · 17:50",
-      "published_iso": "2026-12-20T17:50:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438212.jpg?20261220131813",
+      "excerpt": "Charlton's Lucy Fitzgerald scores an own goal which puts Arsenal ahead by two goals to nil in their WSL clash.",
+      "published_label": "20 December 2026 · 13:12",
+      "published_iso": "2026-12-20T13:12:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Chris Sutton believe Rangers have been rewarded for showing patience in Derek McInnes and his honest approach has made them strong contenders."
+        "Charlton's Lucy Fitzgerald scores an own goal which puts Arsenal ahead by two goals to nil in their WSL clash."
       ]
     },
     {
-      "slug": "13626076",
-      "title": "Wamser's classy finish seals Man City's win over Everton!",
-      "url": "https://www.skysports.com/football/video/13626076/carlotta-wamsers-classy-finish-seals-manchester-citys-win-over-everton",
+      "slug": "13625930",
+      "title": "'His football IQ is NEXT level!' - How big is Trey Nyoni's potential?",
+      "url": "https://www.skysports.com/football/video/13625930/jamie-redknapp-and-daniel-sturridge-heap-praise-on-young-liverpool-star-trey-nyoni",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438270.jpg?20261220140312",
-      "excerpt": "Carlotta Wamser's great finish makes it 5-1 Manchester City in their WSL clash with Everton.",
-      "published_label": "20 December 2026 · 14:00",
-      "published_iso": "2026-12-20T14:00:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-nyoni-liverpool_7437914.jpg?20261219202453",
+      "excerpt": "Following Liverpool's 2-1 win over Tottenham Hotspur, Jamie Redknapp and Daniel Sturridge heap praise on young Liverpool star Trey Nyoni.",
+      "published_label": "19 December 2026 · 20:06",
+      "published_iso": "2026-12-19T20:06:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Carlotta Wamser's great finish makes it 5-1 Manchester City in their WSL clash with Everton."
+        "Following Liverpool's 2-1 win over Tottenham Hotspur, Jamie Redknapp and Daniel Sturridge heap praise on young Liverpool star Trey Nyoni."
       ]
     },
     {
-      "slug": "13626062",
-      "title": "Fujino bags brace and extends Man City's lead!",
-      "url": "https://www.skysports.com/football/video/13626062/aoba-fujino-bags-brace-and-extends-manchester-citys-lead-against-everton",
+      "slug": "13625914",
+      "title": "Gakpo double sees Liverpool jump to third in PL table",
+      "url": "https://www.skysports.com/football/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438234.jpg?20261220133536",
-      "excerpt": "Aoba Fujino grabs her second goal of the game and makes it 3-1 to Manchester City in their Women's Super League clash with Everton.",
-      "published_label": "20 December 2026 · 13:33",
-      "published_iso": "2026-12-20T13:33:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/sky-sports-premier-league-liverpool_7437867.jpg?20261219194131",
+      "excerpt": "FREE TO WATCH: Highlights from the Premier League match between Liverpool and Tottenham Hotspur.",
+      "published_label": "19 December 2026 · 19:39",
+      "published_iso": "2026-12-19T19:39:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Aoba Fujino grabs her second goal of the game and makes it 3-1 to Manchester City in their Women's Super League clash with Everton."
+        "FREE TO WATCH: Highlights from the Premier League match between Liverpool and Tottenham Hotspur."
       ]
     },
     {
-      "slug": "13626058",
-      "title": "'Wonderful passage!' - Mead makes it two for Man City!",
-      "url": "https://www.skysports.com/football/video/13626058/beth-mead-makes-it-two-for-manchester-city-against-everton",
+      "slug": "13625767",
+      "title": "Burnley 3-3 Stoke City",
+      "url": "https://www.skysports.com/football/video/13625767/burnley-3-3-stoke-city-championship-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438222.jpg?20261220132629",
-      "excerpt": "Beth Mead's classy strike puts Manchester City back in the lead against Everton.",
-      "published_label": "20 December 2026 · 13:24",
-      "published_iso": "2026-12-20T13:24:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/044ff9f680d3c5a5c4be4552c4fce1d99bf368f1ab7e420cc4692b90b313c9dc_7437595.jpg?20261219170439",
+      "excerpt": "Highlights of the Sky Bet Championship match between Burnley and Stoke City.",
+      "published_label": "19 December 2026 · 17:15",
+      "published_iso": "2026-12-19T17:15:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Beth Mead's classy strike puts Manchester City back in the lead against Everton."
+        "Highlights of the Sky Bet Championship match between Burnley and Stoke City."
       ]
     },
     {
-      "slug": "13626044",
-      "title": "'Right decision!' - Everton equalise after being awarded tight penalty call",
-      "url": "https://www.skysports.com/football/video/13626044/everton-equalise-against-manchester-city-after-being-awarded-tight-penalty-call",
+      "slug": "13625685",
+      "title": "Millwall 1-1 Charlton",
+      "url": "https://www.skysports.com/football/video/13625685/millwall-1-1-charlton-athletic-championship-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438190.jpg?20261220125406",
-      "excerpt": "Everton equalise against Manchester City just before half-time after being awarded a tight penalty shout.",
-      "published_label": "20 December 2026 · 12:50",
-      "published_iso": "2026-12-20T12:50:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-millwall-charlton_7437500.jpg?20261219160501",
+      "excerpt": "Highlights of the Sky Bet Championship match between Millwall and Charlton Athletic.",
+      "published_label": "19 December 2026 · 14:47",
+      "published_iso": "2026-12-19T14:47:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Everton equalise against Manchester City just before half-time after being awarded a tight penalty shout."
+        "Highlights of the Sky Bet Championship match between Millwall and Charlton Athletic."
+      ]
+    },
+    {
+      "slug": "13625676",
+      "title": "What a game! SEVEN goals, a red card & 96th-minute winner in Yorkshire derby epic",
+      "url": "https://www.skysports.com/football/video/13625676/barnsley-3-4-huddersfield-town-league-one-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-barnsley-huddersfield_7437508.jpg?20261219161026",
+      "excerpt": "Highlights of the Sky Bet League One match between Barnsley and Huddersfield Town.",
+      "published_label": "19 December 2026 · 14:43",
+      "published_iso": "2026-12-19T14:43:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Sky Bet League One match between Barnsley and Huddersfield Town."
+      ]
+    },
+    {
+      "slug": "13624532",
+      "title": "Kirby: Would I celebrate against Chelsea? We've got to get past them first!",
+      "url": "https://www.skysports.com/football/news/13624532/fran-kirby-brighton-women-midfielder-on-chelsea-women-career-and-seagulls-progress-ahead-of-wsl-clash",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-wsl-womens-super-league_7435193.jpg?20261217090417",
+      "excerpt": "Back in October 2015, when a 22-year-old new Chelsea signing by the name Fran Kirby took to the pitch and scored twice to help secure her side a first WSL title, you had an inkling something special was beginning.",
+      "published_label": "17 December 2026 · 10:30",
+      "published_iso": "2026-12-17T10:30:00+00:00",
+      "byline": "Sky Sports News&#x27; Uma Gurav",
+      "body": [
+        "Back in October 2015, when a 22-year-old new Chelsea signing by the name Fran Kirby took to the pitch and scored twice to help secure her side a first WSL title, you had an inkling something special was beginning.",
+        "Just days later, when she scored Chelsea's first ever goal in the Women's Champions League, there was absolutely no doubt.",
+        "And by the time she scored a brace against Benfica in December 2020 that would earn her the mantle of Chelsea's top goalscorer in the modern era, it had become clear Kirby would go down as one of the greats. Transfer Centre LIVE! | WSL latest news and transfers WSL scores & fixtures | FREE WSL highlights Got Sky? Watch WSL games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream WSL games with no contract 📺",
+        "Nine years later, the affectionately dubbed 'Super Fran' bid farewell to the club where she had achieved so very much. She swapped the streets of London for the shores of the south coast, where the next chapter of her incredible story is being written with Brighton."
       ]
     }
   ]
