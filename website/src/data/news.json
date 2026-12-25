@@ -1,33 +1,10 @@
 {
-  "synced_at": "2026-12-25T06:00:25+00:00",
+  "synced_at": "2026-12-25T13:48:19+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
-    {
-      "slug": "13624035",
-      "title": "Expect the unexpected: Why the Premier League has become so unpredictable",
-      "url": "https://www.skysports.com/football/news/13624035/how-the-premier-league-became-more-competitive-and-less-predictable-as-upsets-reign-and-underdogs-flourish",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13624614",
-      "title": "Ronaldo edges closer to 1,000 career goals with double for Al Nassr",
-      "url": "https://www.skysports.com/football/video/13624614/cristiano-ronaldo-edges-closer-to-1000-career-goals-with-brace-for-al-nassr",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
     {
       "slug": "13624590",
       "title": "990 or 991? Ronaldo moves closer to 1000 - but was this October goal his or an OG?",
@@ -238,6 +215,90 @@
       "byline": ""
     },
     {
+      "slug": "13627358",
+      "title": "Transfer 360: Paul Merson",
+      "url": "https://www.skysports.com/football/video/13627358/transfer-360-paul-merson",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-merson-transfer-360_7441250.jpg?20261225102026",
+      "excerpt": "Paul Merson and a host of former colleagues look back on the transfers and decisions that defined his illustrious career.",
+      "published_label": "25 December 2026 · 12:00",
+      "published_iso": "2026-12-25T12:00:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Paul Merson and a host of former colleagues look back on the transfers and decisions that defined his illustrious career."
+      ]
+    },
+    {
+      "slug": "13619995",
+      "title": "The stories that defined sport in 2026",
+      "url": "https://www.skysports.com/football/news/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-eoy-eoy-2026-end-of-year_7428551.jpg?20261209093138",
+      "excerpt": "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting year. Here, Sky Sports looks back at some of the biggest stories…",
+      "published_label": "25 December 2026 · 08:00",
+      "published_iso": "2026-12-25T08:00:00+00:00",
+      "byline": "Sky Sports writers",
+      "body": [
+        "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting year. Here, Sky Sports looks back at some of the biggest stories that shaped sport in 2026... England come up short at the World Cup",
+        "A recap of 2026 would not be complete without delving into England's World Cup travails - not that any of us want to.",
+        "A stellar campaign, spearheaded by the goals of Harry Kane and Jude Bellingham, gave England fans so many moments to remember. Kane's wonderstrike against DR Congo, THAT night at the Azteca, and Bellingham's extra-time heroics against Norway, to name just a few.",
+        "But it ended in the most painful way. After head coach Thomas Tuchel's much-maligned substitution - bringing goalscorer and winger Anthony Gordon off for centre-back Ezri Konsa - Argentina piled on the pressure, and Lionel Messi manufactured two goals in seven minutes, consigning England to a 2-1 loss and preventing them from reaching a first World Cup final since 1966."
+      ]
+    },
+    {
+      "slug": "13626561",
+      "title": "Premier League players and managers tell us how they celebrate Christmas!",
+      "url": "https://www.skysports.com/football/video/13626561/premier-league-players-and-managers-tell-us-how-they-celebrate-christmas",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-pl_7439456.jpg?20261221165741",
+      "excerpt": "Players and managers from the Premier League explain how they choose to celebrate Christmas!",
+      "published_label": "25 December 2026 · 06:00",
+      "published_iso": "2026-12-25T06:00:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Players and managers from the Premier League explain how they choose to celebrate Christmas!"
+      ]
+    },
+    {
+      "slug": "13622399",
+      "title": "BEST Premier League goals of 2026: Cherki, Szoboszlai and more!",
+      "url": "https://www.skysports.com/football/video/13622399/sensational-the-best-premier-league-goals-of-2026-rayan-cherki-dominik-szoboszlai-and-more",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-best-goal-2026-pl_7429725.jpg?20261210145309",
+      "excerpt": "Take a look at our picks of the best Premier League goals of 2026, including strikes from Rayan Cherki, Dominik Szoboszlai and more.",
+      "published_label": "25 December 2026 · 06:00",
+      "published_iso": "2026-12-25T06:00:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Take a look at our picks of the best Premier League goals of 2026, including strikes from Rayan Cherki, Dominik Szoboszlai and more."
+      ]
+    },
+    {
+      "slug": "south-africa-vs-englad-boxing-day-test-centurion",
+      "title": "Boxing Day Test: Can Proteas’ Centurion Fortress Save Series Against E",
+      "url": "https://www.sportytrader.com/en-za/news/south-africa-vs-englad-boxing-day-test-centurion/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/basketball/2026-nba-christmas-games.webp",
+      "excerpt": "South Africa captain Temba Bavuma will lead the reigning World Test Champions into their Boxing Day Test against England at SuperSport Park in Centurion tomorrow, with th",
+      "published_label": "25 December 2026 · 03:00",
+      "published_iso": "2026-12-25T03:00:00+00:00",
+      "byline": "Devesh Jaganath"
+    },
+    {
+      "slug": "nba-christmas-games-2026-schedule-tip-off-times",
+      "title": "NBA Christmas Games 2026: Five Blockbuster Matches, One Unmissable Day",
+      "url": "https://www.sportytrader.com/en/news/nba-christmas-games-2026-schedule-tip-off-times/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/darts/2027-world-champs-round-3.webp",
+      "excerpt": "The NBA will stage its traditional Christmas Day showcase today, Friday, December 25, with five games scheduled across a bumper-to-bumper 12-hour window, including a cham",
+      "published_label": "25 December 2026 · 01:00",
+      "published_iso": "2026-12-25T01:00:00+00:00",
+      "byline": "Devesh Jaganath"
+    },
+    {
       "slug": "13627283",
       "title": "Flying form, Christmas prep and unusual exercises - Maisie Adam visits Leeds training!",
       "url": "https://www.skysports.com/football/video/13627283/maisie-adams-visits-leeds-training-ground",
@@ -345,17 +406,6 @@
         "However, Vinicius Jr is believed to remain a name on Arsenal's list after they were interested in signing him in the summer. Transfer Centre LIVE! | Latest on YOUR PL club! Premier League fixtures & scores | FREE PL highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest deals or stream games with no contract 📺",
         "It is also understood Real would be open to an offer for the Brazil international next month, including a deal featuring an initial loan."
       ]
-    },
-    {
-      "slug": "2027-world-darts-championship-round-2-results-last-32-draw",
-      "title": "Littler, Humphries, Van Gerwen and Van Veen Cruise Into Round 3 as Nin",
-      "url": "https://www.sportytrader.com/en/news/2027-world-darts-championship-round-2-results-last-32-draw/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/football/2027/zamalek-motamed-gamal.webp",
-      "excerpt": "The 2027 PDC World Darts Championship heads into its traditional three-day Christmas break with the tournament’s biggest title favourites looking firmly in control - even",
-      "published_label": "24 December 2026 · 08:00",
-      "published_iso": "2026-12-24T08:00:00+00:00",
-      "byline": "Devesh Jaganath"
     },
     {
       "slug": "13626883",
@@ -482,14 +532,25 @@
       ]
     },
     {
+      "slug": "2027-world-darts-championship-round-2-results-last-32-draw",
+      "title": "Littler, Humphries, Van Gerwen and Van Veen Cruise Into Round 3 as Nin",
+      "url": "https://www.sportytrader.com/en/news/2027-world-darts-championship-round-2-results-last-32-draw/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/football/2027/zamalek-motamed-gamal.webp",
+      "excerpt": "The 2027 PDC World Darts Championship heads into its traditional three-day Christmas break with the tournament’s biggest title favourites looking firmly in control - even",
+      "published_label": "24 December 2026 · 05:00",
+      "published_iso": "2026-12-24T05:00:00+00:00",
+      "byline": "Devesh Jaganath"
+    },
+    {
       "slug": "zamalek-vs-el-gaish-motamed-gamal-warning-egyptian-premier-league",
       "title": "Zamalek vs El Gaish: Motamed Gamal Demands Clinical Edge to End Title-",
       "url": "https://www.sportytrader.com/en/news/zamalek-vs-el-gaish-motamed-gamal-warning-egyptian-premier-league/",
       "source": "SportyTrader",
       "image": "https://static.sportytrader.com/images/news/football/2027/ola-aina-transfer.webp",
       "excerpt": "As Zamalek SC prepare to face El Gaish at Ismailia’s Suez Canal Authority Stadium tonight at 20:00 EET, head coach Motamed Gamal has underlined the need to translate his",
-      "published_label": "23 December 2026 · 05:00",
-      "published_iso": "2026-12-23T05:00:00+00:00",
+      "published_label": "23 December 2026 · 02:00",
+      "published_iso": "2026-12-23T02:00:00+00:00",
       "byline": "Devesh Jaganath"
     },
     {
@@ -499,8 +560,8 @@
       "source": "SportyTrader",
       "image": "https://static.sportytrader.com/images/news/cricket/ind-vs-sri-lanka-shreyas-iyer.webp",
       "excerpt": "With the January 2027 transfer window set to open in just over a week, Super Eagles and Nottingham Forest defender Ola Aina could find himself at the centre of a three-wa",
-      "published_label": "23 December 2026 · 04:30",
-      "published_iso": "2026-12-23T04:30:00+00:00",
+      "published_label": "23 December 2026 · 01:30",
+      "published_iso": "2026-12-23T01:30:00+00:00",
       "byline": "Devesh Jaganath"
     },
     {
@@ -521,14 +582,29 @@
       ]
     },
     {
+      "slug": "13626781",
+      "title": "'Unbelievable finish!' - Best Women's Super League goals of 2026!",
+      "url": "https://www.skysports.com/football/video/13626781/womens-super-league-the-best-goals-from-2026",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7439877.jpg?20261222121106",
+      "excerpt": "As 2026 comes to an end, we take a look at the best goals from the Women's Super League this year.",
+      "published_label": "22 December 2026 · 11:49",
+      "published_iso": "2026-12-22T11:49:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "As 2026 comes to an end, we take a look at the best goals from the Women's Super League this year."
+      ]
+    },
+    {
       "slug": "india-vs-sri-lanka-1st-t20i-iyer-sooryavanshi",
       "title": "Benched in the ODIs, Back in Charge Today: Iyer Leads India’s New-Look",
       "url": "https://www.sportytrader.com/en-in/news/india-vs-sri-lanka-1st-t20i-iyer-sooryavanshi/",
       "source": "SportyTrader",
       "image": "https://static.sportytrader.com/images/news/football/2027/morgan_rogers_pl.webp",
       "excerpt": "After watching all three matches of India’s 2-1 ODI series victory from the sidelines - and losing his 50-over vice-captaincy to KL Rahul without public explanation - Shr",
-      "published_label": "22 December 2026 · 01:00",
-      "published_iso": "2026-12-22T01:00:00+00:00",
+      "published_label": "21 December 2026 · 22:00",
+      "published_iso": "2026-12-21T22:00:00+00:00",
       "byline": "Devesh Jaganath"
     },
     {
@@ -555,126 +631,55 @@
       "source": "SportyTrader",
       "image": "https://static.sportytrader.com/images/news/cricket/rsa-vs-eng-1st-test.webp",
       "excerpt": "Monday has set up a mouth-watering clash in the Premier League as Chelsea take on Aston Villa at Stamford Bridge on matchday 16. The Villans could leapfrog the Blues with",
-      "published_label": "21 December 2026 · 08:00",
-      "published_iso": "2026-12-21T08:00:00+00:00",
+      "published_label": "21 December 2026 · 05:00",
+      "published_iso": "2026-12-21T05:00:00+00:00",
       "byline": "Thobelani Moyo"
     },
     {
-      "slug": "south-africa-vs-england-1st-test-result-joe-root-218-run-win",
-      "title": "South Africa vs England 1st Test Result: Joe Root Powers Tourists to V",
-      "url": "https://www.sportytrader.com/en-gb/news/south-africa-vs-england-1st-test-result-joe-root-218-run-win/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/football/2027/arsenal-vs-man-utd-md16.webp",
-      "excerpt": "England kicked off the Stephen Fleming era with a statement victory at Johannesburg’s Wanderers Stadium on Sunday, dismantling the reigning world champions South Africa b",
-      "published_label": "21 December 2026 · 06:30",
-      "published_iso": "2026-12-21T06:30:00+00:00",
-      "byline": "Devesh Jaganath"
-    },
-    {
-      "slug": "13626053",
-      "title": "Huge deflection and own goal by Fitzgerald doubles Gunners' lead",
-      "url": "https://www.skysports.com/football/video/13626053/charlton-vs-arsenal-gunners-lead-by-two-goals-as-lucy-fitzgerald-scores-unfortunate-own-goal",
+      "slug": "13624857",
+      "title": "'That is just incredible!' - The 10 best Scottish Premiership goals in 2026",
+      "url": "https://www.skysports.com/football/video/13624857/spfl-the-10-best-goals-in-2026",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7438212.jpg?20261220131813",
-      "excerpt": "Charlton's Lucy Fitzgerald scores an own goal which puts Arsenal ahead by two goals to nil in their WSL clash.",
-      "published_label": "20 December 2026 · 13:12",
-      "published_iso": "2026-12-20T13:12:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-spfl_7435476.jpg?20261217123150",
+      "excerpt": "As 2026 comes to an end, we take a look at the 10 best goals from the Scottish Premiership this year.",
+      "published_label": "17 December 2026 · 12:23",
+      "published_iso": "2026-12-17T12:23:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Charlton's Lucy Fitzgerald scores an own goal which puts Arsenal ahead by two goals to nil in their WSL clash."
+        "As 2026 comes to an end, we take a look at the 10 best goals from the Scottish Premiership this year."
       ]
     },
     {
-      "slug": "13625930",
-      "title": "'His football IQ is NEXT level!' - How big is Trey Nyoni's potential?",
-      "url": "https://www.skysports.com/football/video/13625930/jamie-redknapp-and-daniel-sturridge-heap-praise-on-young-liverpool-star-trey-nyoni",
+      "slug": "13624614",
+      "title": "Ronaldo edges closer to 1,000 career goals with double for Al Nassr",
+      "url": "https://www.skysports.com/football/video/13624614/cristiano-ronaldo-edges-closer-to-1000-career-goals-with-brace-for-al-nassr",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-nyoni-liverpool_7437914.jpg?20261219202453",
-      "excerpt": "Following Liverpool's 2-1 win over Tottenham Hotspur, Jamie Redknapp and Daniel Sturridge heap praise on young Liverpool star Trey Nyoni.",
-      "published_label": "19 December 2026 · 20:06",
-      "published_iso": "2026-12-19T20:06:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-ronaldo-cristiano_7434991.jpg?20261216212404",
+      "excerpt": "Cristiano Ronaldo scored twice for Al Nassr in their 4-2 win over Al-Fayha",
+      "published_label": "16 December 2026 · 21:16",
+      "published_iso": "2026-12-16T21:16:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Following Liverpool's 2-1 win over Tottenham Hotspur, Jamie Redknapp and Daniel Sturridge heap praise on young Liverpool star Trey Nyoni."
+        "Cristiano Ronaldo scored twice for Al Nassr in their 4-2 win over Al-Fayha"
       ]
     },
     {
-      "slug": "13625914",
-      "title": "Gakpo double sees Liverpool jump to third in PL table",
-      "url": "https://www.skysports.com/football/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
+      "slug": "13624035",
+      "title": "Expect the unexpected: Why the Premier League has become so unpredictable",
+      "url": "https://www.skysports.com/football/news/13624035/how-the-premier-league-became-more-competitive-and-less-predictable-as-upsets-reign-and-underdogs-flourish",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/sky-sports-premier-league-liverpool_7437867.jpg?20261219194131",
-      "excerpt": "FREE TO WATCH: Highlights from the Premier League match between Liverpool and Tottenham Hotspur.",
-      "published_label": "19 December 2026 · 19:39",
-      "published_iso": "2026-12-19T19:39:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-bruno-fernandes-man-utd_7433662.png?20261215112910",
+      "excerpt": "One of the lessons of this Premier League season is to expect the unexpected. The top two positions may be occupied by Arsenal and Manchester City. But that's where the predictability ends.",
+      "published_label": "16 December 2026 · 13:30",
+      "published_iso": "2026-12-16T13:30:00+00:00",
+      "byline": "Nick Wright and Adam Smith",
       "body": [
-        "FREE TO WATCH: Highlights from the Premier League match between Liverpool and Tottenham Hotspur."
-      ]
-    },
-    {
-      "slug": "13625767",
-      "title": "Burnley 3-3 Stoke City",
-      "url": "https://www.skysports.com/football/video/13625767/burnley-3-3-stoke-city-championship-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/044ff9f680d3c5a5c4be4552c4fce1d99bf368f1ab7e420cc4692b90b313c9dc_7437595.jpg?20261219170439",
-      "excerpt": "Highlights of the Sky Bet Championship match between Burnley and Stoke City.",
-      "published_label": "19 December 2026 · 17:15",
-      "published_iso": "2026-12-19T17:15:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Highlights of the Sky Bet Championship match between Burnley and Stoke City."
-      ]
-    },
-    {
-      "slug": "13625685",
-      "title": "Millwall 1-1 Charlton",
-      "url": "https://www.skysports.com/football/video/13625685/millwall-1-1-charlton-athletic-championship-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-millwall-charlton_7437500.jpg?20261219160501",
-      "excerpt": "Highlights of the Sky Bet Championship match between Millwall and Charlton Athletic.",
-      "published_label": "19 December 2026 · 14:47",
-      "published_iso": "2026-12-19T14:47:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Highlights of the Sky Bet Championship match between Millwall and Charlton Athletic."
-      ]
-    },
-    {
-      "slug": "13625676",
-      "title": "What a game! SEVEN goals, a red card & 96th-minute winner in Yorkshire derby epic",
-      "url": "https://www.skysports.com/football/video/13625676/barnsley-3-4-huddersfield-town-league-one-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-barnsley-huddersfield_7437508.jpg?20261219161026",
-      "excerpt": "Highlights of the Sky Bet League One match between Barnsley and Huddersfield Town.",
-      "published_label": "19 December 2026 · 14:43",
-      "published_iso": "2026-12-19T14:43:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Highlights of the Sky Bet League One match between Barnsley and Huddersfield Town."
-      ]
-    },
-    {
-      "slug": "13624532",
-      "title": "Kirby: Would I celebrate against Chelsea? We've got to get past them first!",
-      "url": "https://www.skysports.com/football/news/13624532/fran-kirby-brighton-women-midfielder-on-chelsea-women-career-and-seagulls-progress-ahead-of-wsl-clash",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-wsl-womens-super-league_7435193.jpg?20261217090417",
-      "excerpt": "Back in October 2015, when a 22-year-old new Chelsea signing by the name Fran Kirby took to the pitch and scored twice to help secure her side a first WSL title, you had an inkling something special was beginning.",
-      "published_label": "17 December 2026 · 10:30",
-      "published_iso": "2026-12-17T10:30:00+00:00",
-      "byline": "Sky Sports News&#x27; Uma Gurav",
-      "body": [
-        "Back in October 2015, when a 22-year-old new Chelsea signing by the name Fran Kirby took to the pitch and scored twice to help secure her side a first WSL title, you had an inkling something special was beginning.",
-        "Just days later, when she scored Chelsea's first ever goal in the Women's Champions League, there was absolutely no doubt.",
-        "And by the time she scored a brace against Benfica in December 2020 that would earn her the mantle of Chelsea's top goalscorer in the modern era, it had become clear Kirby would go down as one of the greats. Transfer Centre LIVE! | WSL latest news and transfers WSL scores & fixtures | FREE WSL highlights Got Sky? Watch WSL games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream WSL games with no contract 📺",
-        "Nine years later, the affectionately dubbed 'Super Fran' bid farewell to the club where she had achieved so very much. She swapped the streets of London for the shores of the south coast, where the next chapter of her incredible story is being written with Brighton."
+        "One of the lessons of this Premier League season is to expect the unexpected. The top two positions may be occupied by Arsenal and Manchester City. But that's where the predictability ends.",
+        "In the latest round of games, Spurs lost to newly-promoted Hull, who have gone from being on the longest winless run in the league to being on the longest unbeaten run, while Manchester United lost to Crystal Palace, who hadn't won in eight games previously.",
+        "Chelsea have beaten Liverpool by three goals and yet also lost to Leeds and Brentford by the same margin. Brighton have beaten both Arsenal and Manchester City and yet failed to win in four against Hull, Newcastle, Bournemouth and Nottingham Forest.",
+        "Forest have beaten Aston Villa, Manchester City and Chelsea and yet lost to Coventry and Crystal Palace. Manchester United are 19th. Hull are sixth. Arsenal are runaway leaders despite having just endured their worst run of form in seven years under Mikel Arteta. Brighton might be their strongest title challengers. Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest deals or stream games with no contract 📺 More shocks and smaller margins"
       ]
     }
   ]
