@@ -1,10 +1,101 @@
 {
-  "synced_at": "2026-12-26T13:04:39+00:00",
+  "synced_at": "2026-12-26T18:52:23+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13621235",
+      "title": "Celtic need late Donovan strike to deny Motherwell",
+      "url": "https://www.skysports.com/football/news/13621235/celtic-1-1-motherwell-colby-donovans-first-hoops-goal-rescues-point-for-scottish-premiership-champions",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/768x432/skysports-scottish-premiership_7441874.jpg?20261226165941",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13627691",
+      "title": "Crawley 2-2 Gillingham",
+      "url": "https://www.skysports.com/football/video/13627691/crawley-town-2-2-gillingham-league-two-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13627286",
+      "title": "Crawley 2-2 Gillingham",
+      "url": "https://www.skysports.com/football/news/13627286/crawley-2-2-gillingham",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13627687",
+      "title": "Chesterfield 3-0 Northampton",
+      "url": "https://www.skysports.com/football/video/13627687/chesterfield-3-0-northampton-town-league-two-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13627669",
+      "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
+      "url": "https://www.skysports.com/football/news/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13627685",
+      "title": "Oldham 5-1 York City",
+      "url": "https://www.skysports.com/football/video/13627685/oldham-5-1-york-city-league-two-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13627291",
+      "title": "Oldham 5-1 York",
+      "url": "https://www.skysports.com/football/news/13627291/oldham-vs-york",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13627256",
+      "title": "Chesterfield 3-0 Northampton",
+      "url": "https://www.skysports.com/football/news/13627256/chesterfield-vs-northampton",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
     {
       "slug": "13626448",
       "title": "BIZARRE Premier League red cards in 2026!",
@@ -16,6 +107,132 @@
       "published_iso": "",
       "byline": "",
       "kind": "video"
+    },
+    {
+      "slug": "13627694",
+      "title": "Cheltenham 1-1 Port Vale",
+      "url": "https://www.skysports.com/football/video/13627694/cheltenham-town-1-1-port-vale-league-two-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/7a4da86abeef646a4e7d738528da7eedc2025abb6af92687ebd995ce06748a94_7442068.jpg?20261226184714",
+      "excerpt": "Highlights of the Sky Bet League Two match between Cheltenham Town and Port Vale.",
+      "published_label": "26 December 2026 · 18:44",
+      "published_iso": "2026-12-26T18:44:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Sky Bet League Two match between Cheltenham Town and Port Vale."
+      ]
+    },
+    {
+      "slug": "13627692",
+      "title": "Huddersfield 1-1 Blackpool",
+      "url": "https://www.skysports.com/football/video/13627692/huddersfield-town-1-1-blackpool-league-one-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/eefe27d6a0f6487d78214a605e549ec1c49dc611c241b6921c6af5f7f0c16249_7442069.jpg?20261226184749",
+      "excerpt": "Highlights of the Sky Bet League One match between Huddersfield Town and Blackpool.",
+      "published_label": "26 December 2026 · 18:43",
+      "published_iso": "2026-12-26T18:43:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Sky Bet League One match between Huddersfield Town and Blackpool."
+      ]
+    },
+    {
+      "slug": "13627690",
+      "title": "Burton Albion 1-1 Sheffield Wednesday",
+      "url": "https://www.skysports.com/football/video/13627690/burton-albion-1-1-sheffield-wednesday-league-one-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/a9358809e5466a81ddb7bdcfc1d1fc46e19a9674286bd969236697a0b05d6dff_7442063.jpg?20261226184345",
+      "excerpt": "Highlights of the Sky Bet League One match between Burton Albion and Sheffield Wednesday.",
+      "published_label": "26 December 2026 · 18:37",
+      "published_iso": "2026-12-26T18:37:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Sky Bet League One match between Burton Albion and Sheffield Wednesday."
+      ]
+    },
+    {
+      "slug": "13627677",
+      "title": "Bradford 0-2 Stockport",
+      "url": "https://www.skysports.com/football/video/13627677/bradford-city-0-2-stockport-county-league-one-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/39bd9ffba46f2f42fd5f8600e4a45850bf071e58cc82b321112c33a88bb5639a_7442021.jpg?20261226181529",
+      "excerpt": "Highlights of the Sky Bet League One match between Bradford City and Stockport County.",
+      "published_label": "26 December 2026 · 18:13",
+      "published_iso": "2026-12-26T18:13:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Sky Bet League One match between Bradford City and Stockport County."
+      ]
+    },
+    {
+      "slug": "13627624",
+      "title": "O'Neill hints at Celtic transfer plans | 'A few things in the pipeline'",
+      "url": "https://www.skysports.com/football/video/13627624/martin-oneill-celtic-manager-reflects-on-draw-with-motherwell-and-hints-at-january-transfer-plans-a-few-things-in-the-pipeline",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-celtic-martin-oneill_7412369.jpg?20261121150804",
+      "excerpt": "Martin O’Neill on Celtic’s draw with Motherwell, as he provides an update on players who missed today’s match, as well as January transfer plans.",
+      "published_label": "26 December 2026 · 17:31",
+      "published_iso": "2026-12-26T17:31:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Martin O’Neill on Celtic’s draw with Motherwell, as he provides an update on players who missed today’s match, as well as January transfer plans."
+      ]
+    },
+    {
+      "slug": "13627243",
+      "title": "Huddersfield 1-1 Blackpool",
+      "url": "https://www.skysports.com/football/news/13627243/huddersfield-vs-blackpool",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/23/01/2048x1152/skysports-efl-league-one-gholam_6025969.jpg?20230116150021",
+      "excerpt": "Struggling Blackpool claimed a 1-1 draw at Sky Bet League One high flyers Huddersfield despite enduring an onslaught for much of the game.",
+      "published_label": "26 December 2026 · 17:15",
+      "published_iso": "2026-12-26T17:15:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Struggling Blackpool claimed a 1-1 draw at Sky Bet League One high flyers Huddersfield despite enduring an onslaught for much of the game.",
+        "Home captain Ryan Ledson forced Bailey Peacock-Farrell into a fine save with a diving header after 10 minutes, with Joe Taylor smashing the rebound well off target.",
+        "Blackpool took the lead in the 19th minute with their first real attack as Jerry Yates got up to beat Murray Wallace in the air and head home Albie Morgan's cross from the left. Watch FREE League One highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺",
+        "The hosts kept the pressure up for the rest of the first half but were repeatedly frustrated by more good Peacock-Farrell saves -particularly a low stop to deny Cameron Humphreys - and some poor finishing."
+      ]
+    },
+    {
+      "slug": "13627288",
+      "title": "Cheltenham 1-1 Port Vale",
+      "url": "https://www.skysports.com/football/news/13627288/cheltenham-vs-port-vale",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/23/01/2048x1152/skysports-efl-league-two-gholam_6025971.jpg?20230116150032",
+      "excerpt": "Jake Evans' second-half strike earned Cheltenham a 1-1 draw with in-form Port Vale.",
+      "published_label": "26 December 2026 · 17:15",
+      "published_iso": "2026-12-26T17:15:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Jake Evans' second-half strike earned Cheltenham a 1-1 draw with in-form Port Vale.",
+        "Jon Brady's side had won four of their previous five matches and they took the lead through Oli Lynch in the 18th minute.",
+        "But Leicester loanee Evans curled in his 10th goal of the season in all competitions to earn the home side a point. Watch FREE League Two highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺",
+        "Forward Lynch, on-loan from Luton, was presented with a simple finish for the opener after Jaheim Headley charged down an attempted clearance from Ryan Broom and supplied a low cross from the left."
+      ]
+    },
+    {
+      "slug": "13627252",
+      "title": "Burton Albion 1-1 Sheffield Wednesday",
+      "url": "https://www.skysports.com/football/news/13627252/burton-albion-1-1-sheffield-wednesday",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/23/01/2048x1152/skysports-efl-league-one-gholam_6025969.jpg?20230116150021",
+      "excerpt": "Burton and Sheffield Wednesday took a point apiece from an entertaining 1-1 draw at the Pirelli Stadium.",
+      "published_label": "26 December 2026 · 17:15",
+      "published_iso": "2026-12-26T17:15:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Burton and Sheffield Wednesday took a point apiece from an entertaining 1-1 draw at the Pirelli Stadium.",
+        "Gbemi Arubi's third goal of the season looked to have set the Brewers on the road to victory, but substitute Jamal Lowe grabbed a point for The Owls.",
+        "Arubi thought he had put Albion ahead in the first half, but referee Scott Jackson ruled the effort out for a foul on goalkeeper Joe Lumley as Caylan Vickers' corner was headed on.",
+        "Moments later Wednesday striker Mason Burstow saw an effort come back off the crossbar."
+      ]
     },
     {
       "slug": "13627491",
@@ -77,6 +294,17 @@
       "body": [
         "The best of Gary Neville, Roy Keane and more in 2026."
       ]
+    },
+    {
+      "slug": "newcastle-vs-manchester-city-jaissle-rebuilt-newcastle-in-five-months-boxing-day-shows-how-far",
+      "title": "Newcastle vs Manchester City: Jaissle Rebuilt Newcastle in Five Months",
+      "url": "https://www.sportytrader.com/en/news/newcastle-vs-manchester-city-jaissle-rebuilt-newcastle-in-five-months-boxing-day-shows-how-far/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/football/2027/thierno_barry_goal.webp",
+      "excerpt": "Newcastle lost three of their best players in one summer and handed the keys to a manager nobody in England knew. Five months on, they have scored seven goals in a week.",
+      "published_label": "26 December 2026 · 04:00",
+      "published_iso": "2026-12-26T04:00:00+00:00",
+      "byline": "Geoffrey Ejiga"
     },
     {
       "slug": "13627396",
@@ -512,229 +740,6 @@
         "Just like Father Christmas, Unai Emery always delivers in December.",
         "Since the start of 2023, no Premier League team has picked up more points in the month of December than Aston Villa (49). That is no coincidence, either.",
         "When the schedule becomes relentless and the importance of coaching, squad management and tactical preparation is amplified, Emery really comes into his own. His ability to find solutions with minimal time on the training pitch gives Villa an edge over plenty of their Premier League rivals at this time of year."
-      ]
-    },
-    {
-      "slug": "13616075",
-      "title": "Why Manzambi is such a fun addition to the Premier League",
-      "url": "https://www.skysports.com/football/news/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-johan-manzambi-aston-villa_7439887.jpg?20261222122247",
-      "excerpt": "If the opening assist was merely a case of lofting the ball into a dangerous area, the second was already trademark Johan Manzambi. He swatted Estevao away and skipped into the box before setting up Alysson to double Aston Villa's lead at C…",
-      "published_label": "22 December 2026 · 14:00",
-      "published_iso": "2026-12-22T14:00:00+00:00",
-      "byline": "Adam Bate",
-      "body": [
-        "If the opening assist was merely a case of lofting the ball into a dangerous area, the second was already trademark Johan Manzambi. He swatted Estevao away and skipped into the box before setting up Alysson to double Aston Villa's lead at Chelsea .",
-        "It is seven assists now for Manzambi in his debut season as a Premier League player, which is the most by anyone in the competition. All seven of them have come from open play, overtaking Liverpool playmaker Florian Wirtz with these two at Stamford Bridge.",
-        "He is into double figures for goal involvements as well, having also found the net three times himself. For context, that is the same number as Morgan Rogers had delivered prior to Christmas last season and six more than Ollie Watkins had managed in that period. Transfer Centre LIVE! | Aston Villa news & transfers 🦁 Aston Villa fixtures & scores | FREE Villa highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 No Sky? Latest Sky Sports deals or stream with no contract 📺",
-        "That Manzambi's output is rivalling those former favourites, and in particular the £117m man he replaced, is impressive enough. But his impact at Villa has been about more than mere numbers. Manzambi is just proving to be so much fun to watch for the neutral."
-      ]
-    },
-    {
-      "slug": "13626781",
-      "title": "'Unbelievable finish!' - Best Women's Super League goals of 2026!",
-      "url": "https://www.skysports.com/football/video/13626781/womens-super-league-the-best-goals-from-2026",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-wsl_7439877.jpg?20261222121106",
-      "excerpt": "As 2026 comes to an end, we take a look at the best goals from the Women's Super League this year.",
-      "published_label": "22 December 2026 · 11:49",
-      "published_iso": "2026-12-22T11:49:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "As 2026 comes to an end, we take a look at the best goals from the Women's Super League this year."
-      ]
-    },
-    {
-      "slug": "india-vs-sri-lanka-1st-t20i-iyer-sooryavanshi",
-      "title": "Benched in the ODIs, Back in Charge Today: Iyer Leads India’s New-Look",
-      "url": "https://www.sportytrader.com/en-in/news/india-vs-sri-lanka-1st-t20i-iyer-sooryavanshi/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/football/2027/morgan_rogers_pl.webp",
-      "excerpt": "After watching all three matches of India’s 2-1 ODI series victory from the sidelines - and losing his 50-over vice-captaincy to KL Rahul without public explanation - Shr",
-      "published_label": "21 December 2026 · 22:00",
-      "published_iso": "2026-12-21T22:00:00+00:00",
-      "byline": "Devesh Jaganath"
-    },
-    {
-      "slug": "13618815",
-      "title": "From Irish league to Championship star: The rise of Jack Moylan",
-      "url": "https://www.skysports.com/football/news/13618815/jack-moylan-cardiff-city-forwards-rise-from-irish-league-to-championship-star",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-efl-championship_7422146.jpg?20261202081912",
-      "excerpt": "Jack Moylan still has to pinch himself on occasion at how far he has come in such a short time.",
-      "published_label": "21 December 2026 · 12:00",
-      "published_iso": "2026-12-21T12:00:00+00:00",
-      "byline": "Simeon Gholam",
-      "body": [
-        "Jack Moylan still has to pinch himself on occasion at how far he has come in such a short time.",
-        "It has, after all, only been a couple of years since he was playing for Shelbourne in the League of Ireland.",
-        "But Lincoln City gave him the chance to prove himself in England at the start of 2024, before leading them to promotion in League One last season.",
-        "He was then on the move to Cardiff, where he has been one of the stars of the Championship season so far. His 16 goals make him the joint-top scorer in the league. Add three assists to that and he is leading the way for involvements. Transfer Centre LIVE! | Latest EFL news and rumours Got Sky? Watch EFL games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺"
-      ]
-    },
-    {
-      "slug": "13626460",
-      "title": "Merson: Man Utd's next two games are their biggest in 20 years",
-      "url": "https://www.skysports.com/football/news/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-pochettino-man-utd_7439223.jpg?20261221115901",
-      "excerpt": "Paul Merson says Man Utd's next two games are their biggest in two decades.",
-      "published_label": "21 December 2026 · 12:00",
-      "published_iso": "2026-12-21T12:00:00+00:00",
-      "byline": "Paul Merson",
-      "body": [
-        "Paul Merson says Man Utd's next two games are their biggest in two decades.",
-        "United sit bottom of the table with 11 points from 16 games, two points from safety, having suffered a ninth league defeat of the season against Arsenal on Sunday.",
-        "On December 27, Mauricio Pochettino's side face Nottingham Forest, live on Sky Sports , and three days later they take on Sunderland. Bruno Fernandes says relegation 'won't happen' to Man Utd Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "Ahead of a huge Old Trafford double-header, read what Merson has had to say about arguably one of the most important festive periods in Man Utd's history. 'Man Utd have got to win under pressure'"
-      ]
-    },
-    {
-      "slug": "chelsea-vs-aston-villa-unbeaten-villans-threaten-chelsea-s-stamford-bridge-stronghold",
-      "title": "Chelsea vs. Aston Villa: Unbeaten Villans Threaten Chelsea's Stamford",
-      "url": "https://www.sportytrader.com/en/news/chelsea-vs-aston-villa-unbeaten-villans-threaten-chelsea-s-stamford-bridge-stronghold/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/cricket/rsa-vs-eng-1st-test.webp",
-      "excerpt": "Monday has set up a mouth-watering clash in the Premier League as Chelsea take on Aston Villa at Stamford Bridge on matchday 16. The Villans could leapfrog the Blues with",
-      "published_label": "21 December 2026 · 05:00",
-      "published_iso": "2026-12-21T05:00:00+00:00",
-      "byline": "Thobelani Moyo"
-    },
-    {
-      "slug": "south-africa-vs-england-1st-test-result-joe-root-218-run-win",
-      "title": "South Africa vs England 1st Test Result: Joe Root Powers Tourists to V",
-      "url": "https://www.sportytrader.com/en-gb/news/south-africa-vs-england-1st-test-result-joe-root-218-run-win/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/football/2027/arsenal-vs-man-utd-md16.webp",
-      "excerpt": "England kicked off the Stephen Fleming era with a statement victory at Johannesburg’s Wanderers Stadium on Sunday, dismantling the reigning world champions South Africa b",
-      "published_label": "21 December 2026 · 03:30",
-      "published_iso": "2026-12-21T03:30:00+00:00",
-      "byline": "Devesh Jaganath"
-    },
-    {
-      "slug": "arsenal-vs-man-utd-red-devils-risk-christmas-rock-bottom-premier-league",
-      "title": "Arsenal vs Manchester United: Red Devils Risk Heading Into Christmas R",
-      "url": "https://www.sportytrader.com/en/news/arsenal-vs-man-utd-red-devils-risk-christmas-rock-bottom-premier-league/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/football/2027/odegaard_arsenal_cele.webp",
-      "excerpt": "Manchester United head to the Emirates today for a showdown against league leaders Arsenal, with Mauricio Pochettino’s men battling to save face in a fierce rivalry and a",
-      "published_label": "20 December 2026 · 02:30",
-      "published_iso": "2026-12-20T02:30:00+00:00",
-      "byline": "Devesh Jaganath"
-    },
-    {
-      "slug": "this-weekend-s-best-player-props-odegaard-mctominay-and-guler",
-      "title": "This Weekend's Best Player Props: Odegaard, McTominay and Guler",
-      "url": "https://www.sportytrader.com/en/news/this-weekend-s-best-player-props-odegaard-mctominay-and-guler/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/football/2027/munoz_vs_robertson.webp",
-      "excerpt": "Three weekend picks from the Premier League, Serie A and La Liga. This time around, we're targeting an in-form Odegaard to have an impact, a box-crashing McTominay to get",
-      "published_label": "19 December 2026 · 10:00",
-      "published_iso": "2026-12-19T10:00:00+00:00",
-      "byline": "Joseph King"
-    },
-    {
-      "slug": "liverpool-vs-tottenham-spurs-changed-everything-but-not-at-anfield",
-      "title": "Liverpool vs Tottenham: Spurs Changed Everything, but Not at Anfield",
-      "url": "https://www.sportytrader.com/en/news/liverpool-vs-tottenham-spurs-changed-everything-but-not-at-anfield/",
-      "source": "SportyTrader",
-      "image": "",
-      "excerpt": "Roberto De Zerbi's rebuilt Tottenham, complete with former Liverpool favourite Andy Robertson, arrive at Anfield on Saturday. Liverpool have won seven of the last eight m",
-      "published_label": "19 December 2026 · 03:00",
-      "published_iso": "2026-12-19T03:00:00+00:00",
-      "byline": "Geoffrey Ejiga"
-    },
-    {
-      "slug": "india-vs-sri-lanka-3rd-odi-historic-chase-pitch-report-team-news",
-      "title": "One Win From History: Sri Lanka Eye First-Ever Bilateral Series Victor",
-      "url": "https://www.sportytrader.com/en-in/news/india-vs-sri-lanka-3rd-odi-historic-chase-pitch-report-team-news/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/football/2027/sydney-fc-vs-perth-glory.webp",
-      "excerpt": "With the three-match ODI series deadlocked at 1-1 after Sri Lanka pulled off a stunning chase in Visakhapatnam and India bit back in Bengaluru, the visitors now head into",
-      "published_label": "18 December 2026 · 05:00",
-      "published_iso": "2026-12-18T05:00:00+00:00",
-      "byline": "Devesh Jaganath"
-    },
-    {
-      "slug": "sydney-fc-vs-perth-glory-injury-crisis-a-league",
-      "title": "Sydney FC vs Perth Glory: Can Griffiths’ Depleted Glory Survive With N",
-      "url": "https://www.sportytrader.com/en/news/sydney-fc-vs-perth-glory-injury-crisis-a-league/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/cricket/2027-ipl-auction-1.webp",
-      "excerpt": "Perth Glory head to Allianz Stadium for today’s Matchday 9 showdown with Sydney FC at 19:40 AEDT, but head coach Adam Griffiths faces a major headache with the club battl",
-      "published_label": "17 December 2026 · 15:00",
-      "published_iso": "2026-12-17T15:00:00+00:00",
-      "byline": "Devesh Jaganath"
-    },
-    {
-      "slug": "13624857",
-      "title": "'That is just incredible!' - The 10 best Scottish Premiership goals in 2026",
-      "url": "https://www.skysports.com/football/video/13624857/spfl-the-10-best-goals-in-2026",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-spfl_7435476.jpg?20261217123150",
-      "excerpt": "As 2026 comes to an end, we take a look at the 10 best goals from the Scottish Premiership this year.",
-      "published_label": "17 December 2026 · 12:23",
-      "published_iso": "2026-12-17T12:23:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "As 2026 comes to an end, we take a look at the 10 best goals from the Scottish Premiership this year."
-      ]
-    },
-    {
-      "slug": "ipl-2027-auction-full-results-sold-unsold-players-squads",
-      "title": "IPL 2027 Auction Full Results: Most Expensive Players, Sold & Unsold L",
-      "url": "https://www.sportytrader.com/en-in/news/ipl-2027-auction-full-results-sold-unsold-players-squads/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/football/2027/iraola_vs_rose_img.webp",
-      "excerpt": "The 2027 IPL auction wrapped up in Goa on December 16 with record spending across all 10 teams. Franchises combined to spend a staggering ₹223.25 crore on 68 of the world",
-      "published_label": "17 December 2026 · 03:00",
-      "published_iso": "2026-12-17T03:00:00+00:00",
-      "byline": "Devesh Jaganath"
-    },
-    {
-      "slug": "13624590",
-      "title": "990 or 991? Ronaldo moves closer to 1000 - but was this October goal his or an OG?",
-      "url": "https://www.skysports.com/football/video/13624590/cristiano-ronaldo-moves-closer-to-1000-but-was-this-goal-his-or-an-og",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-ronaldo-cristiano_7434922.jpg?20261216201925",
-      "excerpt": "Cristiano Ronaldo scored a brace in Al Nassr's 4-2 win over Al-Fayha to move closer to 1000 career goals, but was this October goal against Al Faisaly his or an own goal?",
-      "published_label": "16 December 2026 · 20:09",
-      "published_iso": "2026-12-16T20:09:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Cristiano Ronaldo scored a brace in Al Nassr's 4-2 win over Al-Fayha to move closer to 1000 career goals, but was this October goal against Al Faisaly his or an own goal?"
-      ]
-    },
-    {
-      "slug": "liverpool-vs-bournemouth-the-only-team-i-don-t-want",
-      "title": "Liverpool vs Bournemouth: 'The Only Team I Don't Want'",
-      "url": "https://www.sportytrader.com/en/news/liverpool-vs-bournemouth-the-only-team-i-don-t-want/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/football/2027/inter-w-vs-arsenal-w.webp",
-      "excerpt": "Andoni Iraola never wanted this draw. His former club visit Anfield in the Carabao Cup quarter-final on Wednesday night, and neither side can afford another bad result.",
-      "published_label": "16 December 2026 · 07:00",
-      "published_iso": "2026-12-16T07:00:00+00:00",
-      "byline": "Geoffrey Ejiga"
-    },
-    {
-      "slug": "13623781",
-      "title": "All 108 EFL matches over festive period on Sky",
-      "url": "https://www.skysports.com/football/news/13623781/all-108-efl-matches-from-three-festive-rounds-exclusively-live-on-sky-sports",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-championship-league-one_7433071.png?20261214142807",
-      "excerpt": "For the first time, Sky Sports will show all 108 EFL matches from the Sky Bet Championship, League One, and League Two exclusively live across three complete rounds of fixtures, running from Boxing Day to Saturday, January 2 2027.",
-      "published_label": "14 December 2026 · 14:11",
-      "published_iso": "2026-12-14T14:11:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "For the first time, Sky Sports will show all 108 EFL matches from the Sky Bet Championship, League One, and League Two exclusively live across three complete rounds of fixtures, running from Boxing Day to Saturday, January 2 2027.",
-        "Fans can follow every game across the three divisions on Boxing Day and Tuesday December 29, with the third round of fixtures split between New Year's Day and Saturday January 2.",
-        "The landmark EFL offering forms part of an unrivalled lineup of live sport on Sky Sports and NOW, running from Christmas Day through to Sunday January 3. Fans can look forward to a packed programme featuring football, cricket, darts, NFL, NBA, golf and tennis.",
-        "Sky customers can watch up to four live Sky Sports events simultaneously on one screen via Your Multiview , providing greater flexibility to stay across the action from multiple sports. What live sport is on Sky Sports during the 10-day festive period from Christmas Day to Sunday 3 January 2027?"
       ]
     }
   ]
