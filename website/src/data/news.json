@@ -1,10 +1,21 @@
 {
-  "synced_at": "2026-12-27T13:18:14+00:00",
+  "synced_at": "2026-12-27T18:53:02+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13626808",
+      "title": "Joao Pedro hat-trick guides Chelsea to win at Coventry",
+      "url": "https://www.skysports.com/football/news/13626808/coventry-1-3-chelsea-joao-pedro-marked-his-return-with-a-hat-trick-as-cole-palmer-also-starred-for-the-blues",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
     {
       "slug": "13627669",
       "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
@@ -73,6 +84,115 @@
       "published_iso": "",
       "byline": "",
       "kind": "video"
+    },
+    {
+      "slug": "13627915",
+      "title": "Rashford scores as Man Utd beat Forest to rise out of relegation zone",
+      "url": "https://www.skysports.com/football/video/13627915/manchester-united-2-0-nottingham-forest-premier-league-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-utd-nottm-forest_7442584.jpg?20261227175354",
+      "excerpt": "Highlights from the Premier League match between Manchester United and Nottingham Forest.",
+      "published_label": "27 December 2026 · 18:31",
+      "published_iso": "2026-12-27T18:31:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights from the Premier League match between Manchester United and Nottingham Forest."
+      ]
+    },
+    {
+      "slug": "13626810",
+      "title": "Rashford scores as Man Utd win to move out of drop zone",
+      "url": "https://www.skysports.com/football/news/13626810/man-utd-2-0-nottingham-forest-marcus-rashford-comes-to-mauricio-pochettinos-aid-as-united-move-out-of-relegation-zone",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-marcus-rashford-premier-league_7442576.jpg?20261227174331",
+      "excerpt": "Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win over Nottingham Forest as Manchester United rose from the foot of the table to escape the clutches of the relegation zone.",
+      "published_label": "27 December 2026 · 18:30",
+      "published_iso": "2026-12-27T18:30:00+00:00",
+      "byline": "Laura Hunter",
+      "body": [
+        "Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win over Nottingham Forest as Manchester United rose from the foot of the table to escape the clutches of the relegation zone.",
+        "A goalless first half, the second-lowest threat value of any 45 minutes of football all season based on xG, suggested that one moment was going to be enough to settle a nervy affair between two teams desperate for points. But United's need was clearly greater.",
+        "In the swirling wind and rain at Old Trafford, with an anti-Glazers protest as the backdrop, Mauricio Pochettino's side scored two set-piece goals in four second-half minutes at the Stretford End to establish a lead that effectively killed the game.",
+        "Youri Tielemans made the breakthrough with a precise finish at the near post after Mason Mount's deflected effort dropped kindly to him, before Rashford scored his first goal in United colours for two years, again from a corner, at the same front post. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺"
+      ]
+    },
+    {
+      "slug": "13627905",
+      "title": "Mazraoui clears off the line",
+      "url": "https://www.skysports.com/football/video/13627905/shot-m-gibbs-white-63-man-utd-2-0-nottm-forest",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-mazraoui-man-utd_7442587.jpg?20261227175653",
+      "excerpt": "Mazraoui clears off the line to keep Manchester United two goals up against Nottingham Forest.",
+      "published_label": "27 December 2026 · 17:54",
+      "published_iso": "2026-12-27T17:54:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Mazraoui clears off the line to keep Manchester United two goals up against Nottingham Forest."
+      ]
+    },
+    {
+      "slug": "13627902",
+      "title": "Rashford scores first PL goal in two years to put Man Utd two up",
+      "url": "https://www.skysports.com/football/video/13627902/goal-m-rashford-man-utd-2-0-nottm-forest",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-rashford-man-utd_7442574.jpg?20261227174312",
+      "excerpt": "Manchester United forward Marcus Rashford fires the home side into a two-goal lead against Nottingham Forest.",
+      "published_label": "27 December 2026 · 17:43",
+      "published_iso": "2026-12-27T17:43:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Manchester United forward Marcus Rashford fires the home side into a two-goal lead against Nottingham Forest."
+      ]
+    },
+    {
+      "slug": "13627901",
+      "title": "Tielemans reacts fastest to put Man Utd ahead against Forest",
+      "url": "https://www.skysports.com/football/video/13627901/goal-y-tielemans-47-man-utd-1-0-nottm-forest",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-tielemans-man-utd_7442575.jpg?20261227174328",
+      "excerpt": "Youri Tielemans reacted fastest to give Manchester United the lead against Nottingham Forest.",
+      "published_label": "27 December 2026 · 17:39",
+      "published_iso": "2026-12-27T17:39:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Youri Tielemans reacted fastest to give Manchester United the lead against Nottingham Forest."
+      ]
+    },
+    {
+      "slug": "13627898",
+      "title": "Alonso says Joao Pedro among world's best strikers and gives injury update",
+      "url": "https://www.skysports.com/football/news/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-joao-pedro-chelsea_7442569.jpg?20261227173133",
+      "excerpt": "Chelsea manager Xabi Alonso labelled Joao Pedro one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry - but issued a word of caution over a potential knock.",
+      "published_label": "27 December 2026 · 17:13",
+      "published_iso": "2026-12-27T17:13:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Chelsea manager Xabi Alonso labelled Joao Pedro one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry - but issued a word of caution over a potential knock.",
+        "It took less than six minutes for the 25-year-old, who had not started a game since early October, to announce his return with the first of three well-taken goals at the CBS Arena, before he was withdrawn following treatment on a leg injury.",
+        "Speaking to Sky Sports after the game, Alonso said: \"Joao is a special player. One of the top strikers in the world for me, and the impact he's shown after two games straight away - the hat-trick, decisive goals, it was even better than expected. We're very happy with that. Coventry 1-3 Chelsea - Match report and highlights Transfer Centre LIVE! | Chelsea news & transfers 🔵 Chelsea fixtures & scores | FREE Chelsea highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
+        "\"The second one was quite spectacular, the action from many players. Cole made a very magic moment and led to the goal from Joao.\""
+      ]
+    },
+    {
+      "slug": "13627896",
+      "title": "'Goodness me, get up!' - Gary Neville unimpressed by Mount theatrics",
+      "url": "https://www.skysports.com/football/video/13627896/booked-b-fernandes-man-utd-0-0-nottm-forest",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-mount-man-utd_7442567.jpg?20261227170749",
+      "excerpt": "Gary Neville was unimpressed with Mason Mount after he theatrically went down when challenged by Ousmane Diomande.",
+      "published_label": "27 December 2026 · 17:05",
+      "published_iso": "2026-12-27T17:05:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Gary Neville was unimpressed with Mason Mount after he theatrically went down when challenged by Ousmane Diomande."
+      ]
     },
     {
       "slug": "13627819",
@@ -196,8 +316,8 @@
       "source": "SportyTrader",
       "image": "https://static.sportytrader.com/images/news/football/2027/man-united-vs-forest.webp",
       "excerpt": "Crystal Palace won the Conference League seven months ago. On Sunday, they sit 19th and face the team that bought their best player. Something has gone horribly wrong at",
-      "published_label": "27 December 2026 · 04:00",
-      "published_iso": "2026-12-27T04:00:00+00:00",
+      "published_label": "27 December 2026 · 07:00",
+      "published_iso": "2026-12-27T07:00:00+00:00",
       "byline": "Geoffrey Ejiga"
     },
     {
@@ -207,8 +327,8 @@
       "source": "SportyTrader",
       "image": "https://static.sportytrader.com/images/news/football/2027/barnes_vs_haaland_img.webp",
       "excerpt": "Manchester United endured a bleak Christmas Day, sitting bottom of the English Premier League for the first time since 1936-37, with only four of the previous 34 teams in",
-      "published_label": "26 December 2026 · 23:00",
-      "published_iso": "2026-12-26T23:00:00+00:00",
+      "published_label": "27 December 2026 · 02:00",
+      "published_iso": "2026-12-27T02:00:00+00:00",
       "byline": "Devesh Jaganath"
     },
     {
@@ -623,140 +743,18 @@
       ]
     },
     {
-      "slug": "13627473",
-      "title": "Is this the one player Man Utd should sign in January?",
-      "url": "https://www.skysports.com/football/video/13627473/manchester-united-is-this-the-one-player-man-utd-should-sign-in-january",
+      "slug": "13627914",
+      "title": "Hearts 1-0 Hibernian",
+      "url": "https://www.skysports.com/football/video/13627914/hearts-1-0-hibernian-scottish-premiership-highlights",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-man-utd_7441606.jpg?20261226111615",
-      "excerpt": "Speaking on Saturday Social, Nieve Petruzziello picks one player Manchester United should sign in January.",
-      "published_label": "26 December 2026 · 10:52",
-      "published_iso": "2026-12-26T10:52:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-spfl-hearts-hibs_7442605.jpg?20261227183648",
+      "excerpt": "Highlights of the Scottish Premiership match between Hearts and Hibernian.",
+      "published_label": "19 December 2026 · 19:45",
+      "published_iso": "2026-12-19T19:45:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Speaking on Saturday Social, Nieve Petruzziello picks one player Manchester United should sign in January."
-      ]
-    },
-    {
-      "slug": "13627167",
-      "title": "'Wake up!' - The BEST PL pundit moments of 2026!",
-      "url": "https://www.skysports.com/football/video/13627167/the-best-premier-league-pundit-moments-of-2026",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-pl-pundits_7440781.jpg?20261223223212",
-      "excerpt": "The best of Gary Neville, Roy Keane and more in 2026.",
-      "published_label": "26 December 2026 · 07:00",
-      "published_iso": "2026-12-26T07:00:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "The best of Gary Neville, Roy Keane and more in 2026."
-      ]
-    },
-    {
-      "slug": "newcastle-vs-manchester-city-jaissle-rebuilt-newcastle-in-five-months-boxing-day-shows-how-far",
-      "title": "Newcastle vs Manchester City: Jaissle Rebuilt Newcastle in Five Months",
-      "url": "https://www.sportytrader.com/en/news/newcastle-vs-manchester-city-jaissle-rebuilt-newcastle-in-five-months-boxing-day-shows-how-far/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/football/2027/thierno_barry_goal.webp",
-      "excerpt": "Newcastle lost three of their best players in one summer and handed the keys to a manager nobody in England knew. Five months on, they have scored seven goals in a week.",
-      "published_label": "26 December 2026 · 04:00",
-      "published_iso": "2026-12-26T04:00:00+00:00",
-      "byline": "Geoffrey Ejiga"
-    },
-    {
-      "slug": "13627396",
-      "title": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
-      "url": "https://www.skysports.com/football/transfer-paper-talk/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
-      "excerpt": "The top stories and transfer rumours from Saturday's newspapers... TRANSFERS",
-      "published_label": "25 December 2026 · 16:35",
-      "published_iso": "2026-12-25T16:35:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "The top stories and transfer rumours from Saturday's newspapers... TRANSFERS",
-        "Manchester United are interested in reuniting Mauricio Pochettino and Monaco striker Folarin Balogun during the January transfer window - Daily Mirror",
-        "Manchester United have held talks with Crystal Palace star Jean-Philippe Mateta's camp and the striker is \"very open\" to joining the Premier League relegation strugglers - The Sun",
-        "Manchester United have made an approach to sign Brazilian striker Kaio Jorge as they expand their search for a new striker in January - Metro"
-      ]
-    },
-    {
-      "slug": "13627358",
-      "title": "Transfer 360: Paul Merson",
-      "url": "https://www.skysports.com/football/video/13627358/transfer-360-paul-merson",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-merson-transfer-360_7441250.jpg?20261225102026",
-      "excerpt": "Paul Merson and a host of former colleagues look back on the transfers and decisions that defined his illustrious career.",
-      "published_label": "25 December 2026 · 12:00",
-      "published_iso": "2026-12-25T12:00:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Paul Merson and a host of former colleagues look back on the transfers and decisions that defined his illustrious career."
-      ]
-    },
-    {
-      "slug": "this-weekends-best-player-props-barry-salech-and-naderi",
-      "title": "This Weekend's Best Player Props: Barry, Salech and Naderi",
-      "url": "https://www.sportytrader.com/en/news/this-weekends-best-player-props-barry-salech-and-naderi/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/cricket/rsa-vs-eng-2nd-test.webp",
-      "excerpt": "We've got Boxing Day action and it's a full fixture list in the British game! This week, we're turning our attention to the Premier League, the Championship and the Scott",
-      "published_label": "25 December 2026 · 10:50",
-      "published_iso": "2026-12-25T10:50:00+00:00",
-      "byline": "Joseph King",
-      "body": [
-        "Thierno Barry has quietly become a very consistent Premier League striker after a difficult first season at Everton. Now in his second campaign, the Frenchman is looking every bit the player that the Toffees thought they’d be getting when they paid £27m to bring him over from Villarreal in 2025.",
-        "His seven goals in the PL has him ranked seventh in the top goalscorer race and he’s also added another six in the Carabao Cup, bringing his season total to 13 across 20 appearances in all competitions. He has landed at least one shot on target in 75% of his total appearances, averaging 1.14 SOT per 90 on 3.16 shots per 90 in 16 Premier League matches. The raw volume is there, and so is the accuracy.",
-        "Check out our Everton vs Sunderland prediction ! The opponent matchup also works in our favour here. While Sunderland are a tough out at the Stadium of Light, they’ve been a different story away from home. Five defeats from eight away trips and 15 goals conceded. The underlying numbers don’t flatter them either; their 2.00 expected goals against per game is the second-highest in the division.",
-        "With Barry the focal point of the attack and having a strong season, we like him to put at least one shot on frame in this match."
-      ]
-    },
-    {
-      "slug": "13619995",
-      "title": "The stories that defined sport in 2026",
-      "url": "https://www.skysports.com/football/news/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-eoy-eoy-2026-end-of-year_7428551.jpg?20261209093138",
-      "excerpt": "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting year. Here, Sky Sports looks back at some of the biggest stories…",
-      "published_label": "25 December 2026 · 08:00",
-      "published_iso": "2026-12-25T08:00:00+00:00",
-      "byline": "Sky Sports writers",
-      "body": [
-        "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting year. Here, Sky Sports looks back at some of the biggest stories that shaped sport in 2026... England come up short at the World Cup",
-        "A recap of 2026 would not be complete without delving into England's World Cup travails - not that any of us want to.",
-        "A stellar campaign, spearheaded by the goals of Harry Kane and Jude Bellingham, gave England fans so many moments to remember. Kane's wonderstrike against DR Congo, THAT night at the Azteca, and Bellingham's extra-time heroics against Norway, to name just a few.",
-        "But it ended in the most painful way. After head coach Thomas Tuchel's much-maligned substitution - bringing goalscorer and winger Anthony Gordon off for centre-back Ezri Konsa - Argentina piled on the pressure, and Lionel Messi manufactured two goals in seven minutes, consigning England to a 2-1 loss and preventing them from reaching a first World Cup final since 1966."
-      ]
-    },
-    {
-      "slug": "13626561",
-      "title": "Premier League players and managers tell us how they celebrate Christmas!",
-      "url": "https://www.skysports.com/football/video/13626561/premier-league-players-and-managers-tell-us-how-they-celebrate-christmas",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-pl_7439456.jpg?20261221165741",
-      "excerpt": "Players and managers from the Premier League explain how they choose to celebrate Christmas!",
-      "published_label": "25 December 2026 · 06:00",
-      "published_iso": "2026-12-25T06:00:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Players and managers from the Premier League explain how they choose to celebrate Christmas!"
-      ]
-    },
-    {
-      "slug": "13622399",
-      "title": "BEST Premier League goals of 2026: Cherki, Szoboszlai and more!",
-      "url": "https://www.skysports.com/football/video/13622399/sensational-the-best-premier-league-goals-of-2026-rayan-cherki-dominik-szoboszlai-and-more",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-best-goal-2026-pl_7429725.jpg?20261210145309",
-      "excerpt": "Take a look at our picks of the best Premier League goals of 2026, including strikes from Rayan Cherki, Dominik Szoboszlai and more.",
-      "published_label": "25 December 2026 · 06:00",
-      "published_iso": "2026-12-25T06:00:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Take a look at our picks of the best Premier League goals of 2026, including strikes from Rayan Cherki, Dominik Szoboszlai and more."
+        "Highlights of the Scottish Premiership match between Hearts and Hibernian."
       ]
     }
   ]
