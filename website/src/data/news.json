@@ -1,103 +1,10 @@
 {
-  "synced_at": "2026-12-26T23:40:34+00:00",
+  "synced_at": "2026-12-27T05:46:24+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
-    {
-      "slug": "13627744",
-      "title": "Papers: Alexander-Arnold to reject PL return",
-      "url": "https://www.skysports.com/football/transfer-paper-talk/13627744/trent-alexander-arnold-is-set-to-reject-a-premier-league-return-to-fight-for-real-madrid-place-paper-talk",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13627748",
-      "title": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
-      "url": "https://www.skysports.com/football/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13627732",
-      "title": "'What is THAT?!' - Donnarumma throws straight to Murphy for Newcastle goal",
-      "url": "https://www.skysports.com/football/video/13627732/gianluigi-donnarumma-throws-straight-to-jacob-murphy-for-newcastle-goal",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13627741",
-      "title": "McInnes on Rangers extending Premiership lead: 'The pressure becomes bigger'",
-      "url": "https://www.skysports.com/football/video/13627741/derek-mcinnes-rangers-boss-on-win-at-kilmarnock-and-four-point-league-lead-the-pressure-becomes-bigger-but-that-s-exactly-what-you-want",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13627719",
-      "title": "'It does feel like decision cost us' - Gomez frustrated over Hull equaliser",
-      "url": "https://www.skysports.com/football/video/13627719/joe-gomez-feels-the-decision-cost-liverpool-after-being-off-pitch-for-hull-equaliser",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13621235",
-      "title": "Celtic need late Donovan strike to deny Motherwell",
-      "url": "https://www.skysports.com/football/news/13621235/celtic-1-1-motherwell-colby-donovans-first-hoops-goal-rescues-point-for-scottish-premiership-champions",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-scottish-premiership_7441874.jpg?20261226165941",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13627691",
-      "title": "Crawley 2-2 Gillingham",
-      "url": "https://www.skysports.com/football/video/13627691/crawley-town-2-2-gillingham-league-two-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13627286",
-      "title": "Crawley 2-2 Gillingham",
-      "url": "https://www.skysports.com/football/news/13627286/crawley-2-2-gillingham",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
     {
       "slug": "13627687",
       "title": "Chesterfield 3-0 Northampton",
@@ -215,6 +122,53 @@
       ]
     },
     {
+      "slug": "13627744",
+      "title": "Papers: Alexander-Arnold to reject PL return",
+      "url": "https://www.skysports.com/football/transfer-paper-talk/13627744/trent-alexander-arnold-is-set-to-reject-a-premier-league-return-to-fight-for-real-madrid-place-paper-talk",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
+      "excerpt": "The top stories and transfer rumours from Sunday's newspapers... TRANSFERS",
+      "published_label": "26 December 2026 · 22:15",
+      "published_iso": "2026-12-26T22:15:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "The top stories and transfer rumours from Sunday's newspapers... TRANSFERS",
+        "Trent Alexander-Arnold is set to reject a return to the Premier League or a move to Germany in favour of fighting for his place at Real Madrid - The Sun",
+        "Borussia Dortmund defender Nico Schlotterbeck is on Manchester United's shortlist as they look to strengthen their backline - The Athletic",
+        "Former Bournemouth defender Lloyd Kelly is another name that has been added to the list of potential defensive reinforcements at Old Trafford - Daily Mail"
+      ]
+    },
+    {
+      "slug": "13627748",
+      "title": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
+      "url": "https://www.skysports.com/football/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-newcastle-manchester-city_7442203.jpg?20261226221257",
+      "excerpt": "Highlights from the Premier League match between Newcastle and Manchester City.",
+      "published_label": "26 December 2026 · 22:15",
+      "published_iso": "2026-12-26T22:15:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights from the Premier League match between Newcastle and Manchester City."
+      ]
+    },
+    {
+      "slug": "13627741",
+      "title": "McInnes on Rangers extending Premiership lead: 'The pressure becomes bigger'",
+      "url": "https://www.skysports.com/football/video/13627741/derek-mcinnes-rangers-boss-on-win-at-kilmarnock-and-four-point-league-lead-the-pressure-becomes-bigger-but-that-s-exactly-what-you-want",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-rangers-derek-mcinnes_7438610.jpg?20261220171502",
+      "excerpt": "Derek McInnes on Rangers’ 4-1 win at Kilmarnock and being top of the league by four points, with the Gers extending their unbeaten run to 20 games in all competitions.",
+      "published_label": "26 December 2026 · 21:13",
+      "published_iso": "2026-12-26T21:13:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Derek McInnes on Rangers’ 4-1 win at Kilmarnock and being top of the league by four points, with the Gers extending their unbeaten run to 20 games in all competitions."
+      ]
+    },
+    {
       "slug": "13627760",
       "title": "Kilmarnock 1-4 Rangers",
       "url": "https://www.skysports.com/football/video/13627760/kilmarnock-1-4-rangers-scottish-premiership-highlights",
@@ -227,6 +181,21 @@
       "kind": "video",
       "body": [
         "Highlights from the Scottish Premiership match between Kilmarnock and Rangers."
+      ]
+    },
+    {
+      "slug": "13627732",
+      "title": "'What is THAT?!' - Donnarumma throws straight to Murphy for Newcastle goal",
+      "url": "https://www.skysports.com/football/video/13627732/gianluigi-donnarumma-throws-straight-to-jacob-murphy-for-newcastle-goal",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-donnarumma-city_7442176.jpg?20261226205414",
+      "excerpt": "Gianluigi Donnarumma throws straight to Jacob Murphy for Newcastle goal.",
+      "published_label": "26 December 2026 · 20:48",
+      "published_iso": "2026-12-26T20:48:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Gianluigi Donnarumma throws straight to Jacob Murphy for Newcastle goal."
       ]
     },
     {
@@ -244,6 +213,21 @@
         "Reds defender Gomez was caught inside his own box by Hull's Ilyas Ansah. Ref England didn't blow for a free-kick but then stopped the game as the defender slowly returned to his feet and told Gomez to leave the field for 60 seconds.",
         "Just 47 seconds later, John Egan scored for Hull with the game ultimately ending in a 1-1 draw. Hull 1-1 Liverpool - Report and highlights As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights",
         "The laws of the game state that: \"If the doctor/physio does not enter the field of play to assess the player, the Referee will instruct the player to leave the pitch. The player will then remain on the touchline for a minimum period of one minute after the match has restarted.\""
+      ]
+    },
+    {
+      "slug": "13627719",
+      "title": "'It does feel like decision cost us' - Gomez frustrated over Hull equaliser",
+      "url": "https://www.skysports.com/football/video/13627719/joe-gomez-feels-the-decision-cost-liverpool-after-being-off-pitch-for-hull-equaliser",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-liverpool_7442192.jpg?20261226211409",
+      "excerpt": "Joe Gomez feels the decision cost Liverpool after being off pitch for Hull equaliser.",
+      "published_label": "26 December 2026 · 19:44",
+      "published_iso": "2026-12-26T19:44:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Joe Gomez feels the decision cost Liverpool after being off pitch for Hull equaliser."
       ]
     },
     {
@@ -291,6 +275,21 @@
       "kind": "video",
       "body": [
         "Highlights of the Sky Bet League One match between Huddersfield Town and Blackpool."
+      ]
+    },
+    {
+      "slug": "13627691",
+      "title": "Crawley 2-2 Gillingham",
+      "url": "https://www.skysports.com/football/video/13627691/crawley-town-2-2-gillingham-league-two-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/43af8c2fe18f2c1f950d2292f0182a769ca883167e6aacc33291991533355729_7442060.jpg?20261226184031",
+      "excerpt": "Highlights of the Sky Bet League Two match between Crawley Town and Gillingham.",
+      "published_label": "26 December 2026 · 18:38",
+      "published_iso": "2026-12-26T18:38:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Sky Bet League Two match between Crawley Town and Gillingham."
       ]
     },
     {
@@ -356,6 +355,23 @@
       ]
     },
     {
+      "slug": "13627286",
+      "title": "Crawley 2-2 Gillingham",
+      "url": "https://www.skysports.com/football/news/13627286/crawley-2-2-gillingham",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/23/01/2048x1152/skysports-efl-league-two-gholam_6025971.jpg?20230116150032",
+      "excerpt": "Ronan Hale scored twice as 10-man Gillingham denied struggling Crawley their first league win from a losing position in two years and nine months with a 2-2 draw.",
+      "published_label": "26 December 2026 · 17:15",
+      "published_iso": "2026-12-26T17:15:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Ronan Hale scored twice as 10-man Gillingham denied struggling Crawley their first league win from a losing position in two years and nine months with a 2-2 draw.",
+        "After Hale's second minute opener, goals from defenders Charlie Barker and Ben Heneghan had put Crawley ahead, but Hale's leveller kept the Red Devils in the drop zone.",
+        "Kevin Blackwell went into the festive programme urging his struggling Crawley side not to fall back into bad habits and give away poor goals, which he felt had been a \"rarity\" under his stewardship.",
+        "But the hosts found themselves behind after one minute and 50 seconds when Will Goodwin released Hale and he calmly stroked the ball low into the bottom corner for his ninth goal of the season."
+      ]
+    },
+    {
       "slug": "13627243",
       "title": "Huddersfield 1-1 Blackpool",
       "url": "https://www.skysports.com/football/news/13627243/huddersfield-vs-blackpool",
@@ -404,6 +420,23 @@
         "Gbemi Arubi's third goal of the season looked to have set the Brewers on the road to victory, but substitute Jamal Lowe grabbed a point for The Owls.",
         "Arubi thought he had put Albion ahead in the first half, but referee Scott Jackson ruled the effort out for a foul on goalkeeper Joe Lumley as Caylan Vickers' corner was headed on.",
         "Moments later Wednesday striker Mason Burstow saw an effort come back off the crossbar."
+      ]
+    },
+    {
+      "slug": "13621235",
+      "title": "Celtic need late Donovan strike to deny Motherwell",
+      "url": "https://www.skysports.com/football/news/13621235/celtic-1-1-motherwell-colby-donovans-first-hoops-goal-rescues-point-for-scottish-premiership-champions",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/768x432/skysports-scottish-premiership_7441874.jpg?20261226165941",
+      "excerpt": "Colby Donovan came off the bench to strike late on to rescue a point for Celtic against Motherwell, but the lacklustre 1-1 home draw still handed the initiative in the Scottish Premiership title race to Rangers.",
+      "published_label": "26 December 2026 · 17:08",
+      "published_iso": "2026-12-26T17:08:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Colby Donovan came off the bench to strike late on to rescue a point for Celtic against Motherwell, but the lacklustre 1-1 home draw still handed the initiative in the Scottish Premiership title race to Rangers.",
+        "The champions had appeared to be heading for a damaging defeat when substitute Dylan Levitt drove Motherwell in front with just five minutes to go after the hosts had seen two second-half efforts ruled out by the Video Assistant Referee Duncan Nicolson.",
+        "However, Donovan's first Celtic goal, deep into stoppage time, moved Martin O'Neill's side to within a point of leaders Rangers ahead of their game at Kilmarnock later on Saturday afternoon. As it happened | Teams | Stats Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract The key moments from Celtic Park",
+        "23: CLOSE! Longelo whips the ball in, but Hendry heads over the bar."
       ]
     },
     {
@@ -474,8 +507,8 @@
       "source": "SportyTrader",
       "image": "https://static.sportytrader.com/images/news/football/2027/thierno_barry_goal.webp",
       "excerpt": "Newcastle lost three of their best players in one summer and handed the keys to a manager nobody in England knew. Five months on, they have scored seven goals in a week.",
-      "published_label": "26 December 2026 · 04:00",
-      "published_iso": "2026-12-26T04:00:00+00:00",
+      "published_label": "26 December 2026 · 05:00",
+      "published_iso": "2026-12-26T05:00:00+00:00",
       "byline": "Geoffrey Ejiga"
     },
     {
@@ -517,8 +550,8 @@
       "source": "SportyTrader",
       "image": "https://static.sportytrader.com/images/news/cricket/rsa-vs-eng-2nd-test.webp",
       "excerpt": "We've got Boxing Day action and it's a full fixture list in the British game! This week, we're turning our attention to the Premier League, the Championship and the Scott",
-      "published_label": "25 December 2026 · 10:50",
-      "published_iso": "2026-12-25T10:50:00+00:00",
+      "published_label": "25 December 2026 · 11:50",
+      "published_iso": "2026-12-25T11:50:00+00:00",
       "byline": "Joseph King",
       "body": [
         "Thierno Barry has quietly become a very consistent Premier League striker after a difficult first season at Everton. Now in his second campaign, the Frenchman is looking every bit the player that the Toffees thought they’d be getting when they paid £27m to bring him over from Villarreal in 2025.",
@@ -581,8 +614,8 @@
       "source": "SportyTrader",
       "image": "https://static.sportytrader.com/images/news/basketball/2026-nba-christmas-games.webp",
       "excerpt": "South Africa captain Temba Bavuma will lead the reigning World Test Champions into their Boxing Day Test against England at SuperSport Park in Centurion tomorrow, with th",
-      "published_label": "25 December 2026 · 03:00",
-      "published_iso": "2026-12-25T03:00:00+00:00",
+      "published_label": "25 December 2026 · 04:00",
+      "published_iso": "2026-12-25T04:00:00+00:00",
       "byline": "Devesh Jaganath",
       "body": [
         "SuperSport Park in Centurion sets the stage for the traditional Boxing Day Test this year, as South Africa prepare to take on England in the second clash of their three-Test series, hoping to sign off 2026 with a victory.",
@@ -598,8 +631,8 @@
       "source": "SportyTrader",
       "image": "https://static.sportytrader.com/images/news/darts/2027-world-champs-round-3.webp",
       "excerpt": "The NBA will stage its traditional Christmas Day showcase today, Friday, December 25, with five games scheduled across a bumper-to-bumper 12-hour window, including a cham",
-      "published_label": "25 December 2026 · 01:00",
-      "published_iso": "2026-12-25T01:00:00+00:00",
+      "published_label": "25 December 2026 · 02:00",
+      "published_iso": "2026-12-25T02:00:00+00:00",
       "byline": "Devesh Jaganath",
       "body": [
         "Christmas basketball is back! Today the NBA delivers five blockbuster games across a 12-hour marathon, with the festivities tipping off at 12:00 PM ET inside Madison Square Garden.",
@@ -718,21 +751,15 @@
       ]
     },
     {
-      "slug": "13626806",
-      "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
-      "url": "https://www.skysports.com/football/news/13626806/newcastle-1-2-man-city-gianluigi-donnarumma-makes-another-error-but-erling-haaland-and-jeremy-doku-fire-enzo-marescas-side-to-victory",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858",
-      "excerpt": "Manchester City beat Newcastle 2-1 to close the gap on leaders Arsenal - despite another high-profile error from goalkeeper Gianluigi Donnarumma that led to a goal.",
-      "published_label": "26 July 2026 · 21:47",
-      "published_iso": "2026-07-26T21:47:00+00:00",
-      "byline": "Sam Blitz",
-      "body": [
-        "Manchester City beat Newcastle 2-1 to close the gap on leaders Arsenal - despite another high-profile error from goalkeeper Gianluigi Donnarumma that led to a goal.",
-        "City's two goals came in typical fashion as Erling Haaland opened the scoring early on by running through and tucking home. Their winner came from Jeremy Doku cutting inside and finding the far corner in a trademark finish. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "But what is also becoming common is a Donnarumma blunder. After last weekend's error against Hull, Donnarumma threw the ball straight to Newcastle's Jacob Murphy, who chipped him to equalise in the first half.",
-        "Donnarumma was fortunate that Doku's second goal came 39 seconds after the restart - with captain Ruben Dias even celebrating that goal with the under-fire Italian goalkeeper."
-      ]
+      "slug": "2027-world-darts-championship-round-2-results-last-32-draw",
+      "title": "Littler, Humphries, Van Gerwen and Van Veen Cruise Into Round 3 as Nin",
+      "url": "https://www.sportytrader.com/en/news/2027-world-darts-championship-round-2-results-last-32-draw/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/football/2027/zamalek-motamed-gamal.webp",
+      "excerpt": "The 2027 PDC World Darts Championship heads into its traditional three-day Christmas break with the tournament’s biggest title favourites looking firmly in control - even",
+      "published_label": "24 December 2026 · 06:00",
+      "published_iso": "2026-12-24T06:00:00+00:00",
+      "byline": "Devesh Jaganath"
     }
   ]
 }
