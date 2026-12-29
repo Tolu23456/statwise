@@ -1,10 +1,57 @@
 {
-  "synced_at": "2026-12-29T12:34:15+00:00",
+  "synced_at": "2026-12-29T21:13:05+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13628415",
+      "title": "'Leeds at the double' - Justin adds to scoresheet at Hull",
+      "url": "https://www.skysports.com/football/video/13628415/goal-j-justin-37-hull-0-2-leeds",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13628411",
+      "title": "Blackburn claim three points at 10-man Wrexham",
+      "url": "https://www.skysports.com/football/video/13628411/wrexham-0-1-blackburn-rovers-championship-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13628409",
+      "title": "Leeds lead inside FIVE minutes with Calvert-Lewin pen!",
+      "url": "https://www.skysports.com/football/video/13628409/goal-d-calvert-lewin-pen-hull-0-1-leeds",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13621951",
+      "title": "Gudjohnsen fires Blackburn past Wrexham",
+      "url": "https://www.skysports.com/football/news/13621951/wrexham-0-1-blackburn-andri-gudjohnsen-heads-in-second-half-winner-for-rovers",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
     {
       "slug": "13619995",
       "title": "The stories that defined sport in 2026",
@@ -17,15 +64,109 @@
       "byline": ""
     },
     {
-      "slug": "13623781",
-      "title": "Festive football continues - all EFL games live tonight!",
-      "url": "https://www.skysports.com/football/news/13623781/christmas-and-new-year-football-live-on-sky-sports-premier-league-plus-all-108-efl-matches-from-three-festive-rounds",
+      "slug": "13628427",
+      "title": "Poor cross or intentional?! Dewsbury-Hall hits crossbar with big Everton chance",
+      "url": "https://www.skysports.com/football/video/13628427/post-k-dewsbury-hall-everton-0-0-manchester-city",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-championship-league-one_7433071.png?20261214142807",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-everton-man-city_7443930.jpg?20261229210541",
+      "excerpt": "Kiernan Dewsbury-Hall hits the crossbar in Everton's Premier League clash with Manchester City.",
+      "published_label": "29 December 2026 · 21:04",
+      "published_iso": "2026-12-29T21:04:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Kiernan Dewsbury-Hall hits the crossbar in Everton's Premier League clash with Manchester City."
+      ]
+    },
+    {
+      "slug": "13628425",
+      "title": "Wow! Rulli fumbles then makes INCREDIBLE save to deny Everton",
+      "url": "https://www.skysports.com/football/video/13628425/save-g-rulli-28-everton-0-0-manchester-city",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-city-everton_7443923.jpg?20261229205517",
+      "excerpt": "Geronimo Rulli makes a double save in Manchester City's Premier League clash with Everton.",
+      "published_label": "29 December 2026 · 20:50",
+      "published_iso": "2026-12-29T20:50:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Geronimo Rulli makes a double save in Manchester City's Premier League clash with Everton."
+      ]
+    },
+    {
+      "slug": "13628424",
+      "title": "'Only he knows how he's missed!' - HUGE Spurs chance as Marmoush hits crossbar",
+      "url": "https://www.skysports.com/football/video/13628424/post-o-marmoush-57-tottenham-hotspur-1-1-brighton",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-spurs-brighton_7443919.jpg?20261229205202",
+      "excerpt": "Omar Marmoush hits the crossbar in Tottenham's Premier League clash with Brighton.",
+      "published_label": "29 December 2026 · 20:47",
+      "published_iso": "2026-12-29T20:47:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Omar Marmoush hits the crossbar in Tottenham's Premier League clash with Brighton."
+      ]
+    },
+    {
+      "slug": "13628422",
+      "title": "'What a way to equalise!' Iwata produces thunderous volley against Cardiff!",
+      "url": "https://www.skysports.com/football/video/13628422/tomoki-iwata-scores-a-stunning-volley-to-equalise-for-birmingham-against-cardiff",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-tomoki-goal_7443911.jpg?20261229204143",
+      "excerpt": "Tomoki Iwata fires home a thunderous volley to bring Birmingham City level against Cardiff City.",
+      "published_label": "29 December 2026 · 20:36",
+      "published_iso": "2026-12-29T20:36:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Tomoki Iwata fires home a thunderous volley to bring Birmingham City level against Cardiff City."
+      ]
+    },
+    {
+      "slug": "13628416",
+      "title": "'Peach of a header!' - Elvedi makes it THREE for Leeds at Hull",
+      "url": "https://www.skysports.com/football/video/13628416/goal-n-elvedi-40-hull-0-3-leeds",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-premier-league_7443894.jpg?20261229202312",
+      "excerpt": "Nico Elvedi's header puts Leeds 3-0 against Hull before the break.",
+      "published_label": "29 December 2026 · 20:14",
+      "published_iso": "2026-12-29T20:14:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Nico Elvedi's header puts Leeds 3-0 against Hull before the break."
+      ]
+    },
+    {
+      "slug": "13628414",
+      "title": "Kostoulas volleys stunning Brighton leveller as Spurs players fume at ref",
+      "url": "https://www.skysports.com/football/video/13628414/goal-c-kostoulas-33-tottenham-hotspur-1-1-brighton",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-spurs-brighton_7443880.jpg?20261229201109",
+      "excerpt": "Charalampos Kostoulas scored the equaliser for Brighton in their Premier League clash with Tottenham, but Spurs players insisted the free-kick was taken too early.",
+      "published_label": "29 December 2026 · 20:09",
+      "published_iso": "2026-12-29T20:09:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Charalampos Kostoulas scored the equaliser for Brighton in their Premier League clash with Tottenham, but Spurs players insisted the free-kick was taken too early."
+      ]
+    },
+    {
+      "slug": "13628407",
+      "title": "'That is redemption!' - Marmoush fires Spurs ahead inside FOUR minutes!",
+      "url": "https://www.skysports.com/football/video/13628407/goal-o-marmoush-4-tottenham-hotspur-1-0-brighton",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-spurs-brighton_7443902.jpg?20261229203246",
+      "excerpt": "Omar Marmoush fires Tottenham in front inside four minutes in their Premier League clash with Brighton.",
+      "published_label": "29 December 2026 · 19:38",
+      "published_iso": "2026-12-29T19:38:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Omar Marmoush fires Tottenham in front inside four minutes in their Premier League clash with Brighton."
+      ]
     },
     {
       "slug": "13628304",
@@ -101,6 +242,17 @@
       "body": [
         "From shocking domestic cup exits, to the reopening of one of cricket's biggest ever scandals, what is the biggest sporting plot twist of 2026? Sky Sports' William Bitibiri takes a closer look!"
       ]
+    },
+    {
+      "slug": "southampton-vs-west-ham-spygate-sackings-and-35-point-purgatory",
+      "title": "Southampton vs West Ham: Spygate, Sackings, and 35-Point Purgatory",
+      "url": "https://www.sportytrader.com/en/news/southampton-vs-west-ham-spygate-sackings-and-35-point-purgatory/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/football/2027/spurs-vs-brighton-md18.webp",
+      "excerpt": "West Ham have burned through four managers in two years. Southampton are carrying a four-point deduction for spying on opponents. Both sit on 35 points, outside the play-",
+      "published_label": "29 December 2026 · 06:00",
+      "published_iso": "2026-12-29T06:00:00+00:00",
+      "byline": "Geoffrey Ejiga"
     },
     {
       "slug": "tottenham-vs-brighton-premier-league-de-zerbi-first-clash-former-club",
@@ -596,197 +748,20 @@
       ]
     },
     {
-      "slug": "13626808",
-      "title": "Joao Pedro hat-trick guides Chelsea to win at Coventry",
-      "url": "https://www.skysports.com/football/news/13626808/coventry-1-3-chelsea-joao-pedro-marked-his-return-with-a-hat-trick-as-cole-palmer-also-starred-for-the-blues",
+      "slug": "13623781",
+      "title": "Festive football continues - EFL is back on New Year's Day",
+      "url": "https://www.skysports.com/football/news/13623781/christmas-and-new-year-football-live-on-sky-sports-premier-league-plus-all-108-efl-matches-from-three-festive-rounds",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-joao-pedro-premier-league_7442496.jpg?20261227152749",
-      "excerpt": "Joao Pedro scored a hat-trick to guide Chelsea to a 3-1 win over Coventry City at the CBS Arena.",
-      "published_label": "27 December 2026 · 16:00",
-      "published_iso": "2026-12-27T16:00:00+00:00",
-      "byline": "Adam Bate",
-      "body": [
-        "Joao Pedro scored a hat-trick to guide Chelsea to a 3-1 win over Coventry City at the CBS Arena.",
-        "An injury scare to the brilliant Brazilian did take some of the shine off the victory when he was forced off during the second half. Xabi Alonso explained: \"Well, he felt something on the knee so we need to wait. It's still too early to tell. We have a couple of days before the next game so right now I don't have any fresh update for you.\"",
-        "The forward was making his first Premier League start for Chelsea since October against Everton and it did not take long to show everyone what his side had been missing, tucking the ball away after Cole Palmer had sent Malo Gusto away down the right flank.",
-        "That was a reminder of how fluid Alonso's Chelsea can be but there were hints of their familiar vulnerability too. Moises Caicedo's slack touch led to a corner from which Aurele Amenda headed over when well placed. Coventry were still in it at the interval. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺"
-      ]
-    },
-    {
-      "slug": "13627819",
-      "title": "Arteta turns the tables on Carra! - 'What would you do at Arsenal?'",
-      "url": "https://www.skysports.com/football/video/13627819/mikel-arteta-turns-the-tables-on-jamie-carragher-what-would-you-do-at-arsenal",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-arteta-carra_7442380.jpg?20261227115047",
-      "excerpt": "Mikel Arteta decides to switch things up and becomes interviewer as he asks Jamie Carragher a question.",
-      "published_label": "27 December 2026 · 11:46",
-      "published_iso": "2026-12-27T11:46:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Mikel Arteta decides to switch things up and becomes interviewer as he asks Jamie Carragher a question."
-      ]
-    },
-    {
-      "slug": "13627803",
-      "title": "Why did Man City sign Donnarumma when they already had Trafford?",
-      "url": "https://www.skysports.com/football/video/13627803/gianluigi-donnarumma-why-did-manchester-city-sign-italian-goalkeeper-when-they-already-had-james-trafford",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-donnarumma-man-city_7442333.jpg?20261227100431",
-      "excerpt": "Dominic King, John Cross and Jonathan Northcroft join Jamie Weir on the Sunday Supplement to discuss Gianluigi Donnarumma, following the Italian's latest high-profile mistake against Newcastle.",
-      "published_label": "27 December 2026 · 09:48",
-      "published_iso": "2026-12-27T09:48:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Dominic King, John Cross and Jonathan Northcroft join Jamie Weir on the Sunday Supplement to discuss Gianluigi Donnarumma, following the Italian's latest high-profile mistake against Newcastle."
-      ]
-    },
-    {
-      "slug": "13626460",
-      "title": "Merson: Man Utd's next two games are their biggest in 20 years",
-      "url": "https://www.skysports.com/football/news/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-pochettino-man-utd_7439223.jpg?20261221115901",
-      "excerpt": "Paul Merson says Man Utd's next two games are their biggest in two decades.",
-      "published_label": "27 December 2026 · 07:10",
-      "published_iso": "2026-12-27T07:10:00+00:00",
-      "byline": "Paul Merson",
-      "body": [
-        "Paul Merson says Man Utd's next two games are their biggest in two decades.",
-        "United sit bottom of the table with 11 points from 16 games, two points from safety, having suffered a ninth league defeat of the season against Arsenal on Sunday.",
-        "On December 27, Mauricio Pochettino's side face Nottingham Forest, live on Sky Sports , and three days later they take on Sunderland. Bruno Fernandes says relegation 'won't happen' to Man Utd Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "Ahead of a huge Old Trafford double-header, read what Merson has had to say about arguably one of the most important festive periods in Man Utd's history. 'Man Utd have got to win under pressure'"
-      ]
-    },
-    {
-      "slug": "13627141",
-      "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
-      "url": "https://www.skysports.com/football/news/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-xabi-alonso-frank-lampard_7440774.jpg?20261223221138",
-      "excerpt": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club.",
-      "published_label": "27 December 2026 · 07:06",
-      "published_iso": "2026-12-27T07:06:00+00:00",
-      "byline": "Interview: Dave Reed | Words: Callum Bishop",
-      "body": [
-        "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club.",
-        "Lampard will welcome the Blues to the CBS Arena on Sunday - live on Sky Sports - as Alonso's men look to bounce back from a sobering defeat to Aston Villa on Monday that left them languishing in mid-table over Christmas, and means pressure is rising on the Chelsea boss.",
-        "It has not been a smooth start to the Spaniard's Stamford Bridge tenure and is a far cry from his unbeaten Bundesliga campaign with Bayer Leverkusen that established Alonso as one of the most high promising coaches of the modern era. Transfer Centre LIVE! | Chelsea news & transfers | Coventry news & transfers Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
-        "Lampard can have empathy for his counterpart after a mixed spell in charge of Chelsea that ended in 2021, before a brief spell in interim charge in 2023 amid the chaos of the first year of the Clearlake-Todd Boehly ownership."
-      ]
-    },
-    {
-      "slug": "13627669",
-      "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
-      "url": "https://www.skysports.com/football/news/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-alvaro-arbeloa-fulham_7442046.jpg?20261226182956",
-      "excerpt": "A defiant Alvaro Arbeloa said he had not seen his players or his team in Fulham's 4-0 defeat to Brighton, which ended with fans calling for his head.",
-      "published_label": "27 December 2026 · 07:03",
-      "published_iso": "2026-12-27T07:03:00+00:00",
+      "image": "https://e0.365dm.com/26/12/768x432/skysports-championship-league-one_7433071.png?20261214142807",
+      "excerpt": "For the first time, Sky Sports will show all 108 EFL matches from the Sky Bet Championship, League One, and League Two exclusively live across three complete rounds of fixtures, running from Boxing Day to Saturday, January 2 2027.",
+      "published_label": "14 December 2026 · 14:11",
+      "published_iso": "2026-12-14T14:11:00+00:00",
       "byline": "Sky Sports",
       "body": [
-        "A defiant Alvaro Arbeloa said he had not seen his players or his team in Fulham's 4-0 defeat to Brighton, which ended with fans calling for his head.",
-        "There were audible calls for the head coach's sacking when Fulham fell 2-0 behind shortly after half-time in a game where they took 55 minutes to mount their first shot, while the Spaniard was booed as he apologised to fans in front of the Hammersmith End after full-time.",
-        "After winning four of his first 10 games in charge, Arbeloa has not managed a single victory in the 10 since, and the Whites could end the weekend second-bottom of the Premier League after dropping down the table since their last win on October 24th.",
-        "Despite that poor run of form, Fulham had not been beaten by more than a single goal until losing their last three games 2-0, 3-0 and now 4-0 to Brentford, Leeds and Brighton respectively, with the head coach disassociating himself from a wretched Boxing Day defeat. Transfer Centre LIVE! | Fulham news & transfers ⚪ Fulham fixtures & scores | FREE Fulham highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺"
-      ]
-    },
-    {
-      "slug": "13627017",
-      "title": "Do Arsenal have a midfield dilemma?",
-      "url": "https://www.skysports.com/football/news/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-arsenal-midifeld_7440449.jpg?20261223105217",
-      "excerpt": "Arsenal are back to winning ways but a dilemma still remains. Who is the best player to sit next to Declan Rice and Martin Odegaard in midfield?",
-      "published_label": "27 December 2026 · 07:03",
-      "published_iso": "2026-12-27T07:03:00+00:00",
-      "byline": "Sam Blitz",
-      "body": [
-        "Arsenal are back to winning ways but a dilemma still remains. Who is the best player to sit next to Declan Rice and Martin Odegaard in midfield?",
-        "The quartet of Bruno Guimaraes, Mikel Merino, Martin Zubimendi and Myles Lewis-Skelly have all vied for that spot over recent years, but there is no outright winner. Arsenal's interest in Bournemouth's Alex Scott is the best example of the lack of security in that area.",
-        "\"In midfield, I've got this conundrum,\" said Gary Neville after Arsenal's 3-2 win over Manchester United, which saw the team at the bottom of the Premier League completely dominate the reigning champions in the final quarter of the game.",
-        "A lot of the focus was put on Guimaraes in the midfield. Given Declan Rice and Martin Odegaard are must-starts for Arsenal, that's only natural."
-      ]
-    },
-    {
-      "slug": "13627527",
-      "title": "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues",
-      "url": "https://www.skysports.com/football/news/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-omar-marmoush-tottenham_7335149.jpg?20260829194618",
-      "excerpt": "Spurs boss Roberto De Zerbi gave a frank assessment of Omar Marmoush's performance levels after the forward was left out of the matchday squad for the Boxing Day win over Bournemouth.",
-      "published_label": "27 December 2026 · 07:03",
-      "published_iso": "2026-12-27T07:03:00+00:00",
-      "byline": "Peter Smith",
-      "body": [
-        "Spurs boss Roberto De Zerbi gave a frank assessment of Omar Marmoush's performance levels after the forward was left out of the matchday squad for the Boxing Day win over Bournemouth.",
-        "Before the match, De Zerbi said Marmoush had been given time to work on his physical condition which was \"not good enough\". But post-match, he expanded on where the summer signing is underperforming and said his output \"is not enough for the level of Tottenham\".",
-        "Marmoush is on loan from Manchester City, with a £60m obligation to buy clause inserted into the deal, with the fee split into a £50m guaranteed payment, plus £10m in add-ons. He has one goal and one assist from 15 Premier League appearances for Spurs so far.",
-        "\"The physical condition is one part but also the confidence, the expectation maybe,\" said De Zerbi. \"He's a good guy, one of my players I have more relationship with, I'm very close with him. A good guy and a top player."
-      ]
-    },
-    {
-      "slug": "13626472",
-      "title": "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
-      "url": "https://www.skysports.com/football/news/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-bruno-fernandes-manchester-united_7440980.jpg?20261224122327",
-      "excerpt": "Rock bottom. It has been said so often. New low. Old cliché. But now it is literally true. Fifty-two years since relegation. Ninety since being bottom at Christmas. Pound for pound, has there ever been a worse football team? This is Manches…",
-      "published_label": "27 December 2026 · 07:01",
-      "published_iso": "2026-12-27T07:01:00+00:00",
-      "byline": "Adam Bate",
-      "body": [
-        "Rock bottom. It has been said so often. New low. Old cliché. But now it is literally true. Fifty-two years since relegation. Ninety since being bottom at Christmas. Pound for pound, has there ever been a worse football team? This is Manchester United.",
-        "It is the story of this or any season. For their supporters, the list of grievances is long and understandable - and the litany of complaints that led to the Carrington protests are ongoing . For the rest of the Premier League, however, it has become comic relief.",
-        "It is hard to escape the feeling that the club does not help itself. Welcome to the home of the greatest football club in the world, reads the announcer at Old Trafford before each home game. That is routinely greeted with guffaws by the visiting support now. Transfer Centre LIVE! | Man Utd news & transfers 🔴 Man Utd fixtures & scores | FREE Man Utd highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 No Sky? Latest Sky Sports deals or stream with no contract 📺",
-        "Hubris, of course, is a huge element of what brought us here. It is three years since Sir Jim Ratcliffe's INEOS Group took charge of football operations. He talked of \"rigour and the highest level of professional management\" back then. Draw your own conclusions."
-      ]
-    },
-    {
-      "slug": "13627167",
-      "title": "'Wake up!' - The BEST PL pundit moments of 2026!",
-      "url": "https://www.skysports.com/football/video/13627167/the-best-premier-league-pundit-moments-of-2026",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-pl-pundits_7440781.jpg?20261223223212",
-      "excerpt": "The best of Gary Neville, Roy Keane and more in 2026.",
-      "published_label": "26 December 2026 · 07:00",
-      "published_iso": "2026-12-26T07:00:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "The best of Gary Neville, Roy Keane and more in 2026."
-      ]
-    },
-    {
-      "slug": "13626448",
-      "title": "BIZARRE Premier League red cards in 2026!",
-      "url": "https://www.skysports.com/football/video/13626448/absolutely-bizzare-premier-league-red-cards-in-2026",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-football_7439214.jpg?20261221113124",
-      "excerpt": "Take a look back at some of the craziest red cards shown in 2026 in the Premier League.",
-      "published_label": "26 December 2026 · 06:00",
-      "published_iso": "2026-12-26T06:00:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Take a look back at some of the craziest red cards shown in 2026 in the Premier League."
-      ]
-    },
-    {
-      "slug": "13622399",
-      "title": "BEST Premier League goals of 2026: Cherki, Szoboszlai and more!",
-      "url": "https://www.skysports.com/football/video/13622399/sensational-the-best-premier-league-goals-of-2026-rayan-cherki-dominik-szoboszlai-and-more",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-best-goal-2026-pl_7429725.jpg?20261210145309",
-      "excerpt": "Take a look at our picks of the best Premier League goals of 2026, including strikes from Rayan Cherki, Dominik Szoboszlai and more.",
-      "published_label": "25 December 2026 · 06:00",
-      "published_iso": "2026-12-25T06:00:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Take a look at our picks of the best Premier League goals of 2026, including strikes from Rayan Cherki, Dominik Szoboszlai and more."
+        "For the first time, Sky Sports will show all 108 EFL matches from the Sky Bet Championship, League One, and League Two exclusively live across three complete rounds of fixtures, running from Boxing Day to Saturday, January 2 2027.",
+        "The landmark EFL offering forms part of an unrivalled line-up of live sport on Sky Sports and NOW, running from Christmas Day through to Sunday January 3. Fans can look forward to a packed programme featuring football, cricket, darts, NFL, NBA, golf and tennis.",
+        "Sky customers can watch up to four live Sky Sports events simultaneously on one screen via Your Multiview , providing greater flexibility to stay across the action from multiple sports. Got Sky? Watch games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream with no contract 📺 Live sport on Sky Sports over Christmas and New Year Wednesday December 30, 2026",
+        "Fulham v Arsenal, Sky Sports Football; Sky Sports+ (Stream), 18:00 Manchester United v Sunderland, Sky Sports Main Event; Sky Sports+ (Stream), 18:00 Newcastle United v Nottingham Forest, Sky Sports+ (Stream), 18:00 Crystal Palace v Bournemouth, Sky Sports Golf; Sky Sports+ (Stream), 18:00 Coventry City v Brentford, Sky Sports Tennis; Sky Sports+ (Stream), 18:00 Aston Villa v Liverpool, Sky Sports Premier League; Sky Sports+ (Stream), 18:00 Ipswich Town v Chelsea, Sky Sports Cricket; Sky Sports+ (Stream), 18:00"
       ]
     }
   ]
