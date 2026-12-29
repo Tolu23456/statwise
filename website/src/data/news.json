@@ -1,10 +1,118 @@
 {
-  "synced_at": "2026-12-29T02:58:16+00:00",
+  "synced_at": "2026-12-29T12:34:15+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13619995",
+      "title": "The stories that defined sport in 2026",
+      "url": "https://www.skysports.com/football/news/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13623781",
+      "title": "Festive football continues - all EFL games live tonight!",
+      "url": "https://www.skysports.com/football/news/13623781/christmas-and-new-year-football-live-on-sky-sports-premier-league-plus-all-108-efl-matches-from-three-festive-rounds",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/768x432/skysports-championship-league-one_7433071.png?20261214142807",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13628304",
+      "title": "Martinez returns to Man Utd training but De Ligt, Cunha and Mount miss out",
+      "url": "https://www.skysports.com/football/video/13628304/manchester-utd-latest-lisandro-martinez-returns-to-training-ahead-of-sunderland-clash",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-manchester-utd-lisandro_7443625.jpg?20261229115646",
+      "excerpt": "Sky Sports' Danyal Khan is at Manchester United training where Lisandro Martínez returns, but there are a number of notable absentees.",
+      "published_label": "29 December 2026 · 11:52",
+      "published_iso": "2026-12-29T11:52:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Sky Sports' Danyal Khan is at Manchester United training where Lisandro Martínez returns, but there are a number of notable absentees."
+      ]
+    },
+    {
+      "slug": "13628300",
+      "title": "'I understand the frustrations' - Arbeloa vows to turn Fulham form around",
+      "url": "https://www.skysports.com/football/video/13628300/fulham-latest-alvaro-arbeloa-vows-to-turn-relegation-form-around",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-alvaro-arbeloa-fulham_7443604.jpg?20261229112259",
+      "excerpt": "Fulham head coach Alvaro Arbeloa says he and the club are 'on the same page' and has vowed to turn their current form around.",
+      "published_label": "29 December 2026 · 11:17",
+      "published_iso": "2026-12-29T11:17:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Fulham head coach Alvaro Arbeloa says he and the club are 'on the same page' and has vowed to turn their current form around."
+      ]
+    },
+    {
+      "slug": "13628292",
+      "title": "'A safe pair of hands' - O'Hara backs Moyes to turn Everton form around",
+      "url": "https://www.skysports.com/football/video/13628292/everton-latest-jamie-ohara-believes-david-moyes-can-turn-form-around",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-david-moyes-jamie_7443579.jpg?20261229105606",
+      "excerpt": "Jamie O'Hara tells Sky Sports FC that although Everton are in a poor run of form, they should stick with David Moyes to steer them through the difficult times.",
+      "published_label": "29 December 2026 · 10:46",
+      "published_iso": "2026-12-29T10:46:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Jamie O'Hara tells Sky Sports FC that although Everton are in a poor run of form, they should stick with David Moyes to steer them through the difficult times."
+      ]
+    },
+    {
+      "slug": "13628285",
+      "title": "'It's a kick in the teeth' - O'Hara says De Zerbi comments about Marmoush are 'tough love'",
+      "url": "https://www.skysports.com/football/video/13628285/spurs-latest-jamie-ohara-calls-roberto-de-zerbi-comments-about-omar-marmoush-a-kick-in-the-teeth",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-omar-marmoush-tottenham_7443554.jpg?20261229102336",
+      "excerpt": "Jamie O'Hara has described Roberto De Zerbi's comments about Tottenham's Omar Marmoush as a 'kick in the teeth'.",
+      "published_label": "29 December 2026 · 10:15",
+      "published_iso": "2026-12-29T10:15:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Jamie O'Hara has described Roberto De Zerbi's comments about Tottenham's Omar Marmoush as a 'kick in the teeth'."
+      ]
+    },
+    {
+      "slug": "13628275",
+      "title": "From shock cup exits, to the reopening of 'Sandpapergate'! - What's the biggest plot twist of 2026?",
+      "url": "https://www.skysports.com/football/video/13628275/what-is-the-biggest-sporting-plot-twist-of-2026",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/sky-sports-plot-twists-explainer_7443607.jpg?20261229113147",
+      "excerpt": "From shocking domestic cup exits, to the reopening of one of cricket's biggest ever scandals, what is the biggest sporting plot twist of 2026? Sky Sports' William Bitibiri takes a closer look!",
+      "published_label": "29 December 2026 · 09:41",
+      "published_iso": "2026-12-29T09:41:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "From shocking domestic cup exits, to the reopening of one of cricket's biggest ever scandals, what is the biggest sporting plot twist of 2026? Sky Sports' William Bitibiri takes a closer look!"
+      ]
+    },
+    {
+      "slug": "tottenham-vs-brighton-premier-league-de-zerbi-first-clash-former-club",
+      "title": "Tottenham vs Brighton: “No Regrets” - De Zerbi On First Clash Against",
+      "url": "https://www.sportytrader.com/en-gb/news/tottenham-vs-brighton-premier-league-de-zerbi-first-clash-former-club/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/cricket/ind-vs-sl-3rd-t20i-sooryavanshi.webp",
+      "excerpt": "Roberto De Zerbi has insisted he has “no regrets” about his Brighton & Hove Albion departure as he prepares to go head-to-head with his former employers - who are absolut",
+      "published_label": "29 December 2026 · 03:15",
+      "published_iso": "2026-12-29T03:15:00+00:00",
+      "byline": "Devesh Jaganath"
+    },
     {
       "slug": "13628206",
       "title": "Papers: Cherki considering his Man City future",
@@ -208,8 +316,8 @@
       "source": "SportyTrader",
       "image": "https://static.sportytrader.com/images/news/rugby/big-game-18.webp",
       "excerpt": "Team India signed off 2026 in breathtaking fashion on Sunday night, surviving a 39-six run-fest at the Maharashtra Cricket Association Stadium to defeat Sri Lanka by 17 r",
-      "published_label": "28 December 2026 · 05:00",
-      "published_iso": "2026-12-28T05:00:00+00:00",
+      "published_label": "28 December 2026 · 04:00",
+      "published_iso": "2026-12-28T04:00:00+00:00",
       "byline": "Devesh Jaganath",
       "body": [
         "Having already secured the series with clinical wins in Rajkot and Cuttack to confirm our cricket predictions , India treated the packed Pune crowd to an exhibition of fearless batting at the Maharashtra Cricket Association Stadium on Sunday afternoon.",
@@ -225,8 +333,8 @@
       "source": "SportyTrader",
       "image": "https://static.sportytrader.com/images/news/football/2027/frank_vs_arteta.webp",
       "excerpt": "When Harlequins take to the field at Allianz Stadium Twickenham against Northampton Saints tonight at 17:00 GMT for the club’s flagship festive Big Game, the spotlight wi",
-      "published_label": "28 December 2026 · 04:15",
-      "published_iso": "2026-12-28T04:15:00+00:00",
+      "published_label": "28 December 2026 · 03:15",
+      "published_iso": "2026-12-28T03:15:00+00:00",
       "byline": "Devesh Jaganath",
       "body": [
         "In front of what is expected to be an 80,000-strong holiday crowd at Allianz Stadium, Harlequins’ mercurial talisman Marcus Smith goes toe-to-toe with Northampton’s general Fin Smith in the club’s flagship festive Big Game. Check out our rugby predictions for all the key stats and insights.",
@@ -637,178 +745,48 @@
       ]
     },
     {
-      "slug": "crystal-palace-vs-arsenal-seven-months-from-european-glory-to-the-bottom-three",
-      "title": "Crystal Palace vs Arsenal: Seven Months From European Glory to the Bot",
-      "url": "https://www.sportytrader.com/en/news/crystal-palace-vs-arsenal-seven-months-from-european-glory-to-the-bottom-three/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/football/2027/man-united-vs-forest.webp",
-      "excerpt": "Crystal Palace won the Conference League seven months ago. On Sunday, they sit 19th and face the team that bought their best player. Something has gone horribly wrong at",
-      "published_label": "27 December 2026 · 05:00",
-      "published_iso": "2026-12-27T05:00:00+00:00",
-      "byline": "Geoffrey Ejiga",
-      "body": [
-        "In May, Crystal Palace did something extraordinary. They beat Rayo Vallecano 1-0 in Leipzig to win the Conference League, capping an improbable run under Oliver Glasner that also delivered an FA Cup and a Community Shield in just over a year.",
-        "By the time the confetti settled, Glasner had already announced he was leaving. And then it all fell apart. The departures had begun even before that final.",
-        "Eze was sold to Arsenal for £68m in August 2025, returning to the club where he spent five years as an academy player.",
-        "Marc Guehi joined Manchester City that January. Over the summer of 2026, Ismaila Sarr and Daniel Munoz followed them out. Palace brought in 10 new signings, among them Dwight McNeil and Yeremy Pino, but results never came."
-      ]
-    },
-    {
-      "slug": "man-united-vs-nottingham-forest-pochettino-relegation-table",
-      "title": "Man United vs Nottingham Forest: Rock Bottom Red Devils’ Great Escape",
-      "url": "https://www.sportytrader.com/en-gb/news/man-united-vs-nottingham-forest-pochettino-relegation-table/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/football/2027/barnes_vs_haaland_img.webp",
-      "excerpt": "Manchester United endured a bleak Christmas Day, sitting bottom of the English Premier League for the first time since 1936-37, with only four of the previous 34 teams in",
-      "published_label": "27 December 2026 · 00:00",
-      "published_iso": "2026-12-27T00:00:00+00:00",
-      "byline": "Devesh Jaganath",
-      "body": [
-        "The Premier League festive run is here, and after Boxing Day’s stacked schedule, today brings us three intriguing encounters, headlined by Manchester United playing host to Nottingham Forest at Old Trafford at 16:30 (GMT). Check out our Premier League predictions .",
-        "Stranded at the foot of the table with just 11 points after 16 matches following last weekend’s 3-2 defeat to Arsenal, the Red Devils now enter a potentially season-defining run knowing that a congested bottom half leaves them only five points adrift of 15th place.",
-        "With back-to-back six-pointers looming against Nottingham Forest today and Sunderland on December 30, Pochettino made a clear statement about his intentions by cancelling United’s traditional Christmas Day off.",
-        "Rather than allowing his squad to spend December 25 away from the training ground, Pochettino hauled the players into Carrington for a full session - with club photos showing Bruno Fernandes, Marcus Rashford, and Joshua Zirkzee among those working ahead of Sunday’s clash."
-      ]
-    },
-    {
-      "slug": "13627754",
-      "title": "'I'm amazed he said that!' - Redknapp reacts to Maresca's Donnarumma comments",
-      "url": "https://www.skysports.com/football/video/13627754/im-amazed-he-said-that-jamie-redknapp-reacts-to-enzo-marescas-comments-about-giving-gianluigi-donnarumma-a-rest",
+      "slug": "13627167",
+      "title": "'Wake up!' - The BEST PL pundit moments of 2026!",
+      "url": "https://www.skysports.com/football/video/13627167/the-best-premier-league-pundit-moments-of-2026",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-redknapp-donnarumma_7442226.jpg?20261226230717",
-      "excerpt": "Jamie Redknapp was 'amazed' by Enzo Maresca's post-match comments suggesting that Gianluigi Donnarumma may need some 'rest' after he produced another costly error at Newcastle.",
-      "published_label": "26 December 2026 · 22:38",
-      "published_iso": "2026-12-26T22:38:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-pl-pundits_7440781.jpg?20261223223212",
+      "excerpt": "The best of Gary Neville, Roy Keane and more in 2026.",
+      "published_label": "26 December 2026 · 07:00",
+      "published_iso": "2026-12-26T07:00:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Jamie Redknapp was 'amazed' by Enzo Maresca's post-match comments suggesting that Gianluigi Donnarumma may need some 'rest' after he produced another costly error at Newcastle."
+        "The best of Gary Neville, Roy Keane and more in 2026."
       ]
     },
     {
-      "slug": "13627753",
-      "title": "Maresca: We need to think about resting Donnarumma after 'silly goal'",
-      "url": "https://www.skysports.com/football/video/13627753/enzo-maresca-we-need-to-give-gianluigi-donnarumma-a-rest-after-silly-goal",
+      "slug": "13626448",
+      "title": "BIZARRE Premier League red cards in 2026!",
+      "url": "https://www.skysports.com/football/video/13626448/absolutely-bizzare-premier-league-red-cards-in-2026",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-manchester-city_7442225.jpg?20261226225547",
-      "excerpt": "Enzo Maresca says Manchester City need to think about giving Gianluigi Donnarumma a rest after 'silly' goal against Newcastle.",
-      "published_label": "26 December 2026 · 22:37",
-      "published_iso": "2026-12-26T22:37:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-football_7439214.jpg?20261221113124",
+      "excerpt": "Take a look back at some of the craziest red cards shown in 2026 in the Premier League.",
+      "published_label": "26 December 2026 · 06:00",
+      "published_iso": "2026-12-26T06:00:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Enzo Maresca says Manchester City need to think about giving Gianluigi Donnarumma a rest after 'silly' goal against Newcastle."
+        "Take a look back at some of the craziest red cards shown in 2026 in the Premier League."
       ]
     },
     {
-      "slug": "13627751",
-      "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
-      "url": "https://www.skysports.com/football/news/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
+      "slug": "13622399",
+      "title": "BEST Premier League goals of 2026: Cherki, Szoboszlai and more!",
+      "url": "https://www.skysports.com/football/video/13622399/sensational-the-best-premier-league-goals-of-2026-rayan-cherki-dominik-szoboszlai-and-more",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-donnarumma-man-city_7442218.jpg?20261226232713",
-      "excerpt": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
-      "published_label": "26 December 2026 · 22:24",
-      "published_iso": "2026-12-26T22:24:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
-        "Donnarumma gifted Newcastle an equaliser first half of City's 2-1 win on Boxing Day by throwing the ball straight to Jacob Murphy, who equalised by lobbing the Italian from range.",
-        "The Italian sunk to his knees in relief when Jeremy Doku bailed him out by restoring City's lead just 125 seconds later before making an important save to deny Matias Fernandez-Pardo in the second half.",
-        "Donnarumma, one of the most decorated goalkeepers in world football, has now committed four errors leading to goals this season which is more than any other player in the Premier League. Report: Newcastle 1-2 Man City | As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺"
-      ]
-    },
-    {
-      "slug": "13627744",
-      "title": "Papers: Alexander-Arnold to reject PL return",
-      "url": "https://www.skysports.com/football/transfer-paper-talk/13627744/trent-alexander-arnold-is-set-to-reject-a-premier-league-return-to-fight-for-real-madrid-place-paper-talk",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
-      "excerpt": "The top stories and transfer rumours from Sunday's newspapers... TRANSFERS",
-      "published_label": "26 December 2026 · 22:15",
-      "published_iso": "2026-12-26T22:15:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "The top stories and transfer rumours from Sunday's newspapers... TRANSFERS",
-        "Trent Alexander-Arnold is set to reject a return to the Premier League or a move to Germany in favour of fighting for his place at Real Madrid - The Sun",
-        "Borussia Dortmund defender Nico Schlotterbeck is on Manchester United's shortlist as they look to strengthen their backline - The Athletic",
-        "Former Bournemouth defender Lloyd Kelly is another name that has been added to the list of potential defensive reinforcements at Old Trafford - Daily Mail"
-      ]
-    },
-    {
-      "slug": "13627748",
-      "title": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
-      "url": "https://www.skysports.com/football/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-newcastle-manchester-city_7442203.jpg?20261226221257",
-      "excerpt": "Highlights from the Premier League match between Newcastle and Manchester City.",
-      "published_label": "26 December 2026 · 22:15",
-      "published_iso": "2026-12-26T22:15:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-best-goal-2026-pl_7429725.jpg?20261210145309",
+      "excerpt": "Take a look at our picks of the best Premier League goals of 2026, including strikes from Rayan Cherki, Dominik Szoboszlai and more.",
+      "published_label": "25 December 2026 · 06:00",
+      "published_iso": "2026-12-25T06:00:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Highlights from the Premier League match between Newcastle and Manchester City."
-      ]
-    },
-    {
-      "slug": "13627741",
-      "title": "McInnes on Rangers extending Premiership lead: 'The pressure becomes bigger'",
-      "url": "https://www.skysports.com/football/video/13627741/derek-mcinnes-rangers-boss-on-win-at-kilmarnock-and-four-point-league-lead-the-pressure-becomes-bigger-but-that-s-exactly-what-you-want",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-rangers-derek-mcinnes_7438610.jpg?20261220171502",
-      "excerpt": "Derek McInnes on Rangers’ 4-1 win at Kilmarnock and being top of the league by four points, with the Gers extending their unbeaten run to 20 games in all competitions.",
-      "published_label": "26 December 2026 · 21:13",
-      "published_iso": "2026-12-26T21:13:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Derek McInnes on Rangers’ 4-1 win at Kilmarnock and being top of the league by four points, with the Gers extending their unbeaten run to 20 games in all competitions."
-      ]
-    },
-    {
-      "slug": "13627760",
-      "title": "Kilmarnock 1-4 Rangers",
-      "url": "https://www.skysports.com/football/video/13627760/kilmarnock-1-4-rangers-scottish-premiership-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/4ee7597c6101cd872489bfa530f4402b6089a0f14378da49370dfed7b366d013_7442235.jpg?20261226232921",
-      "excerpt": "Highlights from the Scottish Premiership match between Kilmarnock and Rangers.",
-      "published_label": "26 December 2026 · 21:00",
-      "published_iso": "2026-12-26T21:00:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Highlights from the Scottish Premiership match between Kilmarnock and Rangers."
-      ]
-    },
-    {
-      "slug": "13627732",
-      "title": "'What is THAT?!' - Donnarumma throws straight to Murphy for Newcastle goal",
-      "url": "https://www.skysports.com/football/video/13627732/gianluigi-donnarumma-throws-straight-to-jacob-murphy-for-newcastle-goal",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-donnarumma-city_7442176.jpg?20261226205414",
-      "excerpt": "Gianluigi Donnarumma throws straight to Jacob Murphy for Newcastle goal.",
-      "published_label": "26 December 2026 · 20:48",
-      "published_iso": "2026-12-26T20:48:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Gianluigi Donnarumma throws straight to Jacob Murphy for Newcastle goal."
-      ]
-    },
-    {
-      "slug": "13627721",
-      "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
-      "url": "https://www.skysports.com/football/news/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354",
-      "excerpt": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.",
-      "published_label": "26 December 2026 · 20:35",
-      "published_iso": "2026-12-26T20:35:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.",
-        "Reds defender Gomez was caught inside his own box by Hull's Ilyas Ansah. Ref England didn't blow for a free-kick but then stopped the game as the defender slowly returned to his feet and told Gomez to leave the field for 60 seconds.",
-        "Just 47 seconds later, John Egan scored for Hull with the game ultimately ending in a 1-1 draw. Hull 1-1 Liverpool - Report and highlights As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights",
-        "The laws of the game state that: \"If the doctor/physio does not enter the field of play to assess the player, the Referee will instruct the player to leave the pitch. The player will then remain on the touchline for a minimum period of one minute after the match has restarted.\""
+        "Take a look at our picks of the best Premier League goals of 2026, including strikes from Rayan Cherki, Dominik Szoboszlai and more."
       ]
     }
   ]
