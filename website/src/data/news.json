@@ -1,10 +1,113 @@
 {
-  "synced_at": "2026-12-29T21:13:05+00:00",
+  "synced_at": "2026-12-30T02:42:16+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13628552",
+      "title": "Swindon 0-1 Exeter",
+      "url": "https://www.skysports.com/football/video/13628552/swindon-0-1-exeter-league-two-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13621974",
+      "title": "QPR strike in stoppage time to deny Swansea",
+      "url": "https://www.skysports.com/football/news/13621974/swansea-2-2-qpr-harvey-vale-nets-in-stoppage-time-to-deny-swans",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13628547",
+      "title": "Crewe 1-0 Tranmere",
+      "url": "https://www.skysports.com/football/video/13628547/crewe-1-0-tranmere-league-two-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13626741",
+      "title": "Rulli earns Man City draw with Everton after replacing Donnarumma",
+      "url": "https://www.skysports.com/football/news/13626741/everton-0-0-man-city-geronimo-rulli-justifies-replacing-gianluigi-donnarumma-as-saves-earn-a-point",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13628555",
+      "title": "Northampton 1-0 Cheltenham",
+      "url": "https://www.skysports.com/football/video/13628555/northampton-1-0-cheltenham-league-two-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13628444",
+      "title": "Bottom side Preston stun West Brom with six-goal thrashing",
+      "url": "https://www.skysports.com/football/news/13628444/west-brom-0-6-preston-baggies-stunned-as-north-end-romp-to-victory",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13622376",
+      "title": "Swindon 0-1 Exeter",
+      "url": "https://www.skysports.com/football/news/13622376/swindon-0-1-exeter",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13628553",
+      "title": "Port Vale 1-0 Bristol Rovers",
+      "url": "https://www.skysports.com/football/video/13628553/port-vale-1-0-bristol-rovers-league-two-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13621978",
+      "title": "Wolves drop out of top two after draw at Watford",
+      "url": "https://www.skysports.com/football/news/13621978/watford-0-0-wolves-adam-armstrong-sees-late-red-in-goalless-draw",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
     {
       "slug": "13628415",
       "title": "'Leeds at the double' - Justin adds to scoresheet at Hull",
@@ -62,6 +165,132 @@
       "published_label": "",
       "published_iso": "",
       "byline": ""
+    },
+    {
+      "slug": "13628549",
+      "title": "Papers: Everton and Man Utd keen on Stones",
+      "url": "https://www.skysports.com/football/news/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
+      "excerpt": "The top stories and transfer rumours from Wednesday's newspapers... PREMIER LEAGUE",
+      "published_label": "29 December 2026 · 23:39",
+      "published_iso": "2026-12-29T23:39:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "The top stories and transfer rumours from Wednesday's newspapers... PREMIER LEAGUE",
+        "Manchester United and former club Everton are interested in bringing John Stones back to England in January - Daily Mirror",
+        "Borussia Dortmund are weighing up a January loan move for Liverpool's Jeremie Frimpong, who continues to have his critics defensively - Daily Mirror",
+        "Wayne Rooney believes Mauricio Pochettino's entire squad should be up for sale when the transfer window opens on Friday - Daily Mail Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW"
+      ]
+    },
+    {
+      "slug": "13628550",
+      "title": "Rochdale 0-0 Salford",
+      "url": "https://www.skysports.com/football/video/13628550/rochdale-0-0-salford-league-two-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/e4d2f2e4a3490c402cad7c099e882645497cb54fd2ed4e7514940fbef37647c9_7444139.jpg?20261229231722",
+      "excerpt": "Highlights of the Sky Bet League Two match between Rochdale and Salford.",
+      "published_label": "29 December 2026 · 23:16",
+      "published_iso": "2026-12-29T23:16:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Sky Bet League Two match between Rochdale and Salford."
+      ]
+    },
+    {
+      "slug": "13628551",
+      "title": "York 2-2 Fleetwood",
+      "url": "https://www.skysports.com/football/video/13628551/york-2-2-fleetwood-league-two-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/0a8f24fb5a5be47ad8b52e4268036e08b6d244e1a161cbf2930b62c7b9c6a12f_7444150.jpg?20261229232018",
+      "excerpt": "Highlights of the Sky Bet League Two match between York and Fleetwood.",
+      "published_label": "29 December 2026 · 23:16",
+      "published_iso": "2026-12-29T23:16:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Sky Bet League Two match between York and Fleetwood."
+      ]
+    },
+    {
+      "slug": "13628548",
+      "title": "Newport 0-0 Shrewsbury",
+      "url": "https://www.skysports.com/football/video/13628548/newport-0-0-shrewsbury-league-two-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/644ea51ce70fa70fc8ab8ffa842161fddc9b0f1bfca1dbe33ee4e8d022e5ab6b_7444133.jpg?20261229231517",
+      "excerpt": "Highlights of the Sky Bet League Two match between Newport County and Shrewsbury Town.",
+      "published_label": "29 December 2026 · 23:13",
+      "published_iso": "2026-12-29T23:13:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Sky Bet League Two match between Newport County and Shrewsbury Town."
+      ]
+    },
+    {
+      "slug": "13628545",
+      "title": "Grimsby 2-1 Oldham",
+      "url": "https://www.skysports.com/football/video/13628545/grimsby-2-1-oldham-league-two-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/3336a7c5a98cea003f7485a756107083f9609edfe9b1c2ff699b187656745835_7444128.jpg?20261229231153",
+      "excerpt": "Highlights of the Sky Bet League Two match between Grimsby Town and Oldham Athletic.",
+      "published_label": "29 December 2026 · 23:09",
+      "published_iso": "2026-12-29T23:09:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Sky Bet League Two match between Grimsby Town and Oldham Athletic."
+      ]
+    },
+    {
+      "slug": "13628544",
+      "title": "Wigan 1-1 Notts County",
+      "url": "https://www.skysports.com/football/video/13628544/wigan-athletic-1-1-notts-county-league-one-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/5f902a2a796e7de0f9526fba8e6edae6959a8eb58233c14778b73c0dae88e379_7444140.jpg?20261229231736",
+      "excerpt": "Highlights of the Sky Bet League One match between Wigan Athletic and Notts County.",
+      "published_label": "29 December 2026 · 23:07",
+      "published_iso": "2026-12-29T23:07:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Sky Bet League One match between Wigan Athletic and Notts County."
+      ]
+    },
+    {
+      "slug": "13621980",
+      "title": "Moylan hat-trick sees Cardiff win at Birmingham in seven-goal epic",
+      "url": "https://www.skysports.com/football/news/13621980/birmingham-3-4-cardiff-jack-moylan-scores-hat-trick-in-thrilling-bluebirds-win",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-efl-championship_7443998.jpg?20261229215139",
+      "excerpt": "Jack Moylan scored a stunning hat-trick as 10-man Cardiff upset Birmingham 4-3 at St Andrew's at Knighthead Park in a Sky Bet Championship thriller.",
+      "published_label": "29 December 2026 · 22:00",
+      "published_iso": "2026-12-29T22:00:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Jack Moylan scored a stunning hat-trick as 10-man Cardiff upset Birmingham 4-3 at St Andrew's at Knighthead Park in a Sky Bet Championship thriller.",
+        "With Real Madrid's former Blues star Jude Bellingham watching on from the stands, Moylan took his tally to the season to 19 goals with a treble in a pulsating game that saw the visitors have Yousef Salech sent off straight after going 3-2 ahead and Birmingham goalkeeper James Beadle score at the death to set up a grandstand finish.",
+        "Moylan thumped in his first after 26 minutes before Tomoki Iwata levelled with a tremendous volley six minutes later.",
+        "Blues controversially had a goal direct from a corner disallowed before Moylan's devastating first-time finish put the visitors ahead at the break."
+      ]
+    },
+    {
+      "slug": "13621956",
+      "title": "Burnley finally win their first home game of 2026 at the last time of asking",
+      "url": "https://www.skysports.com/football/news/13621956/burnley-1-0-lincoln-clarets-finally-win-their-first-home-game-of-2026-at-the-last-time-of-asking",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-efl-championship_7443994.jpg?20261229214918",
+      "excerpt": "Max Alleyne ended Burnley's 437-day wait for a home league victory as they overcame the sending off of captain Josh Cullen to beat Lincoln 1-0.",
+      "published_label": "29 December 2026 · 21:45",
+      "published_iso": "2026-12-29T21:45:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Max Alleyne ended Burnley's 437-day wait for a home league victory as they overcame the sending off of captain Josh Cullen to beat Lincoln 1-0.",
+        "On-loan Manchester City defender Alleyne, 21, scored his first career league goal in the 66th minute, driving in from the edge of the penalty area after Adam Reach had failed to clear Oliver Sonne's left-wing cross with any conviction.",
+        "It secured Burnley's first league victory at Turf Moor since October 18, 2025 - when Leeds were defeated 2-0 in the Premier League.",
+        "The win had looked unlikely when midfielder Cullen - the subject of reported interest from West Ham, on which Burnley have declined to comment - was dismissed in the 50th minute for two bookings in quick succession."
+      ]
     },
     {
       "slug": "13628427",
@@ -493,275 +722,6 @@
         "With the 2027 Six Nations just over a month away, tonight’s head-to-head battle at fly-half offers England selectors a direct side-by-side comparison in front of a Test-sized Twickenham atmosphere:",
         "Beyond pitting two of English rugby’s brightest playmakers against one another, tonight’s Big Game 18 PREM Rugby clash carries serious table stakes: Northampton arrive in southwest London firmly part of the top-four play-off race, while a stuttering Harlequins are languishing in the bottom half and in need of a statement result to reignite their domestic season.",
         "While Big Game is famous for pyrotechnics and family entertainment, the league table gives tonight’s 80 minutes genuine urgency!"
-      ]
-    },
-    {
-      "slug": "13627979",
-      "title": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
-      "url": "https://www.skysports.com/football/news/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
-      "excerpt": "The top stories and transfer rumours from Monday's newspapers... TRANSFERS",
-      "published_label": "27 December 2026 · 22:00",
-      "published_iso": "2026-12-27T22:00:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "The top stories and transfer rumours from Monday's newspapers... TRANSFERS",
-        "Inter Milan are considering a move for Manchester City goalkeeper Gianluigi Donnarumma - Gazzetto dello Sport",
-        "Liverpool are no longer interested in AC Milan and Belgium defender Koni de Winter , with signing another centre-back not seen as a priority at Anfield - The Athletic",
-        "Liverpool are interested in signing Barcelona left-back Alejandro Balde , who is open to a move to Anfield - Foot Mercato"
-      ]
-    },
-    {
-      "slug": "13627908",
-      "title": "Keane: 'Complacent' Arsenal slacking and giving teams hope",
-      "url": "https://www.skysports.com/football/news/13627908/arsenal-accused-of-complacency-after-crystal-palace-draw-as-premier-league-lead-cut-to-four-points",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-arsenal-rice_7442757.jpg?20261227224006",
-      "excerpt": "Roy Keane accused Arsenal off \"slacking off\" and \"giving teams hope\" after throwing away their lead in a 1-1 draw at Crystal Palace.",
-      "published_label": "27 December 2026 · 22:00",
-      "published_iso": "2026-12-27T22:00:00+00:00",
-      "byline": "Roy Keane",
-      "body": [
-        "Roy Keane accused Arsenal off \"slacking off\" and \"giving teams hope\" after throwing away their lead in a 1-1 draw at Crystal Palace.",
-        "Palace defender Axel Disasi's header cancelled out Kai Havertz's second-half opener at Selhurst Park to ensure Arsenal's lead at the top of the Premier League was cut from six to four points following the first round of festive fixtures.",
-        "Mikel Arteta's side had the most impressive defence in Europe last season but have failed to keep a clean sheet in nine matches across all competitions. Report: Palace 1-1 Arsenal | As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "Arsenal goalkeeper David Raya conceded after the draw that they are \"giving teams hope\" and Keane believes it is a sign of complacency slipping into the champions' game."
-      ]
-    },
-    {
-      "slug": "13627958",
-      "title": "'Absolutely happy!' - Keane jokes with Wright after Arsenal draw",
-      "url": "https://www.skysports.com/football/video/13627958/crystal-palace-vs-arsenal-roy-keane-jokes-with-ian-wright-after-gunners-draw",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-pl-arsenal_7442736.jpg?20261227220646",
-      "excerpt": "After Ian Wright claimed he's 'absolutely happy' with Arsenal, Roy Keane joked 'tell your face' following their draw at Crystal Palace.",
-      "published_label": "27 December 2026 · 21:55",
-      "published_iso": "2026-12-27T21:55:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "After Ian Wright claimed he's 'absolutely happy' with Arsenal, Roy Keane joked 'tell your face' following their draw at Crystal Palace."
-      ]
-    },
-    {
-      "slug": "13627946",
-      "title": "Disasi punishes wasteful Arsenal as Palace fightback for late draw",
-      "url": "https://www.skysports.com/football/video/13627946/crystal-palace-1-1-arsenal-premier-league-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-crystal-palace-arsenal_7442691.jpg?20261227210416",
-      "excerpt": "Highlights from the Premier League match between Crystal Palace and Arsenal.",
-      "published_label": "27 December 2026 · 21:05",
-      "published_iso": "2026-12-27T21:05:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Highlights from the Premier League match between Crystal Palace and Arsenal."
-      ]
-    },
-    {
-      "slug": "13626812",
-      "title": "Crystal Palace fight back to frustrate Arsenal in draw",
-      "url": "https://www.skysports.com/football/news/13626812/crystal-palace-1-1-arsenal-leaders-frustrated-as-axel-disasi-cancels-out-kai-havertz-goal-in-draw",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-axel-disasi-premier-league_7442681.jpg?20261227204351",
-      "excerpt": "Crystal Palace fought back from a goal down to claim a 1-1 draw against leaders Arsenal at Selhurst Park.",
-      "published_label": "27 December 2026 · 21:00",
-      "published_iso": "2026-12-27T21:00:00+00:00",
-      "byline": "Nick Wright",
-      "body": [
-        "Crystal Palace fought back from a goal down to claim a 1-1 draw against leaders Arsenal at Selhurst Park.",
-        "The Gunners looked set to reopen a six-point lead at the top of the Premier League when Kai Havertz's fine finish from Martin Odegaard's pass survived a VAR handball check.",
-        "But Palace levelled soon afterwards, in the 80th minute, when Axel Disasi headed in his first goal for the club from Daichi Kamada's free-kick to lift Thomas Frank's side off the bottom of the table.",
-        "Disasi's goal leaves Arsenal only four points ahead of second-placed Manchester City, who beat Newcastle on Boxing Day, and takes them to nine games without a clean sheet in all competitions. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 No Sky? Get Sky Sports or stream with no contract on NOW 📺"
-      ]
-    },
-    {
-      "slug": "13627942",
-      "title": "Palace LEVEL! Disasi heads home against Arsenal",
-      "url": "https://www.skysports.com/football/video/13627942/crystal-palace-defender-axel-disasi-heads-home-against-arsenal",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-palace-goal_7442672.jpg?20261227203957",
-      "excerpt": "Crystal Palace defender Axel Disasi heads home against Arsenal.",
-      "published_label": "27 December 2026 · 20:43",
-      "published_iso": "2026-12-27T20:43:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Crystal Palace defender Axel Disasi heads home against Arsenal."
-      ]
-    },
-    {
-      "slug": "13627940",
-      "title": "Havertz opener for Arsenal survives VAR after check for handball",
-      "url": "https://www.skysports.com/football/video/13627940/kai-havertz-opener-for-arsenal-survives-var-after-check-for-handball",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-havertz-arsenal_7442669.jpg?20261227203941",
-      "excerpt": "Kai Havertz opener for Arsenal survives VAR after check for handball.",
-      "published_label": "27 December 2026 · 20:40",
-      "published_iso": "2026-12-27T20:40:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Kai Havertz opener for Arsenal survives VAR after check for handball."
-      ]
-    },
-    {
-      "slug": "13627939",
-      "title": "'Embarrassing...should be a RED' - Gary Neville slams players for exaggerating contact",
-      "url": "https://www.skysports.com/football/video/13627939/gary-neville-slams-players-for-exaggerating-contact-and-suggests-red-card-as-punishment",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-neville-red-card_7442689.jpg?20261227205658",
-      "excerpt": "Gary Neville has believes that players should receive a red card for exaggerating contact made during the game.",
-      "published_label": "27 December 2026 · 20:39",
-      "published_iso": "2026-12-27T20:39:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Gary Neville has believes that players should receive a red card for exaggerating contact made during the game."
-      ]
-    },
-    {
-      "slug": "13627931",
-      "title": "Pochettino says Rashford Man Utd exit 'not on the table'",
-      "url": "https://www.skysports.com/football/news/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-rashford-manchester-united_7442643.jpg?20261227194221",
-      "excerpt": "Manchester United boss Mauricio Pochettino has insisted Marcus Rashford's departure is \"not on the table\" amid reports linking the forward with a January move to Bayern Munich.",
-      "published_label": "27 December 2026 · 19:36",
-      "published_iso": "2026-12-27T19:36:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Manchester United boss Mauricio Pochettino has insisted Marcus Rashford's departure is \"not on the table\" amid reports linking the forward with a January move to Bayern Munich.",
-        "The Athletic reported on Saturday that the German champions are considering a move for the 29-year-old and have made early enquiries over his availability.",
-        "Sky Sports News understands there has been no club-to-club contact between United and Bayern regarding the availability of Rashford, who scored his first goal for the club since December 2024 in the 2-0 win over Nottingham Forest on Sunday.",
-        "Asked whether he wanted Rashford to stay in January or would consider allowing him to leave, Pochettino said: \"I think we want to have all the players. We don't want anyone to leave the club."
-      ]
-    },
-    {
-      "slug": "13627915",
-      "title": "Rashford scores as Man Utd beat Forest to rise out of relegation zone",
-      "url": "https://www.skysports.com/football/video/13627915/manchester-united-2-0-nottingham-forest-premier-league-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-utd-nottm-forest_7442584.jpg?20261227175354",
-      "excerpt": "Highlights from the Premier League match between Manchester United and Nottingham Forest.",
-      "published_label": "27 December 2026 · 18:31",
-      "published_iso": "2026-12-27T18:31:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Highlights from the Premier League match between Manchester United and Nottingham Forest."
-      ]
-    },
-    {
-      "slug": "13626810",
-      "title": "Rashford scores as Man Utd win to move out of drop zone",
-      "url": "https://www.skysports.com/football/news/13626810/man-utd-2-0-nottingham-forest-marcus-rashford-comes-to-mauricio-pochettinos-aid-as-united-move-out-of-relegation-zone",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-marcus-rashford-premier-league_7442576.jpg?20261227174331",
-      "excerpt": "Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win over Nottingham Forest as Manchester United rose from the foot of the table to escape the clutches of the relegation zone.",
-      "published_label": "27 December 2026 · 18:30",
-      "published_iso": "2026-12-27T18:30:00+00:00",
-      "byline": "Laura Hunter",
-      "body": [
-        "Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win over Nottingham Forest as Manchester United rose from the foot of the table to escape the clutches of the relegation zone.",
-        "A goalless first half, the second-lowest threat value of any 45 minutes of football all season based on xG, suggested that one moment was going to be enough to settle a nervy affair between two teams desperate for points. But United's need was clearly greater.",
-        "In the swirling wind and rain at Old Trafford, with an anti-Glazers protest as the backdrop, Mauricio Pochettino's side scored two set-piece goals in four second-half minutes at the Stretford End to establish a lead that effectively killed the game.",
-        "Youri Tielemans made the breakthrough with a precise finish at the near post after Mason Mount's deflected effort dropped kindly to him, before Rashford scored his first goal in United colours for two years, again from a corner, at the same front post. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺"
-      ]
-    },
-    {
-      "slug": "13627905",
-      "title": "Mazraoui clears off the line",
-      "url": "https://www.skysports.com/football/video/13627905/shot-m-gibbs-white-63-man-utd-2-0-nottm-forest",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-mazraoui-man-utd_7442587.jpg?20261227175653",
-      "excerpt": "Mazraoui clears off the line to keep Manchester United two goals up against Nottingham Forest.",
-      "published_label": "27 December 2026 · 17:54",
-      "published_iso": "2026-12-27T17:54:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Mazraoui clears off the line to keep Manchester United two goals up against Nottingham Forest."
-      ]
-    },
-    {
-      "slug": "13627902",
-      "title": "Rashford scores first PL goal in two years to put Man Utd two up",
-      "url": "https://www.skysports.com/football/video/13627902/goal-m-rashford-man-utd-2-0-nottm-forest",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-rashford-man-utd_7442574.jpg?20261227174312",
-      "excerpt": "Manchester United forward Marcus Rashford fires the home side into a two-goal lead against Nottingham Forest.",
-      "published_label": "27 December 2026 · 17:43",
-      "published_iso": "2026-12-27T17:43:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Manchester United forward Marcus Rashford fires the home side into a two-goal lead against Nottingham Forest."
-      ]
-    },
-    {
-      "slug": "13627901",
-      "title": "Tielemans reacts fastest to put Man Utd ahead against Forest",
-      "url": "https://www.skysports.com/football/video/13627901/goal-y-tielemans-47-man-utd-1-0-nottm-forest",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-tielemans-man-utd_7442575.jpg?20261227174328",
-      "excerpt": "Youri Tielemans reacted fastest to give Manchester United the lead against Nottingham Forest.",
-      "published_label": "27 December 2026 · 17:39",
-      "published_iso": "2026-12-27T17:39:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Youri Tielemans reacted fastest to give Manchester United the lead against Nottingham Forest."
-      ]
-    },
-    {
-      "slug": "13627898",
-      "title": "Alonso says Joao Pedro among world's best strikers and gives injury update",
-      "url": "https://www.skysports.com/football/news/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-joao-pedro-chelsea_7442569.jpg?20261227173133",
-      "excerpt": "Chelsea manager Xabi Alonso labelled Joao Pedro one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry - but issued a word of caution over a potential knock.",
-      "published_label": "27 December 2026 · 17:13",
-      "published_iso": "2026-12-27T17:13:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Chelsea manager Xabi Alonso labelled Joao Pedro one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry - but issued a word of caution over a potential knock.",
-        "It took less than six minutes for the 25-year-old, who had not started a game since early October, to announce his return with the first of three well-taken goals at the CBS Arena, before he was withdrawn following treatment on a leg injury.",
-        "Speaking to Sky Sports after the game, Alonso said: \"Joao is a special player. One of the top strikers in the world for me, and the impact he's shown after two games straight away - the hat-trick, decisive goals, it was even better than expected. We're very happy with that. Coventry 1-3 Chelsea - Match report and highlights Transfer Centre LIVE! | Chelsea news & transfers 🔵 Chelsea fixtures & scores | FREE Chelsea highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
-        "\"The second one was quite spectacular, the action from many players. Cole made a very magic moment and led to the goal from Joao.\""
-      ]
-    },
-    {
-      "slug": "13627896",
-      "title": "'Goodness me, get up!' - Gary Neville unimpressed by Mount theatrics",
-      "url": "https://www.skysports.com/football/video/13627896/booked-b-fernandes-man-utd-0-0-nottm-forest",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-mount-man-utd_7442567.jpg?20261227170749",
-      "excerpt": "Gary Neville was unimpressed with Mason Mount after he theatrically went down when challenged by Ousmane Diomande.",
-      "published_label": "27 December 2026 · 17:05",
-      "published_iso": "2026-12-27T17:05:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Gary Neville was unimpressed with Mason Mount after he theatrically went down when challenged by Ousmane Diomande."
-      ]
-    },
-    {
-      "slug": "13623781",
-      "title": "Festive football continues - EFL is back on New Year's Day",
-      "url": "https://www.skysports.com/football/news/13623781/christmas-and-new-year-football-live-on-sky-sports-premier-league-plus-all-108-efl-matches-from-three-festive-rounds",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-championship-league-one_7433071.png?20261214142807",
-      "excerpt": "For the first time, Sky Sports will show all 108 EFL matches from the Sky Bet Championship, League One, and League Two exclusively live across three complete rounds of fixtures, running from Boxing Day to Saturday, January 2 2027.",
-      "published_label": "14 December 2026 · 14:11",
-      "published_iso": "2026-12-14T14:11:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "For the first time, Sky Sports will show all 108 EFL matches from the Sky Bet Championship, League One, and League Two exclusively live across three complete rounds of fixtures, running from Boxing Day to Saturday, January 2 2027.",
-        "The landmark EFL offering forms part of an unrivalled line-up of live sport on Sky Sports and NOW, running from Christmas Day through to Sunday January 3. Fans can look forward to a packed programme featuring football, cricket, darts, NFL, NBA, golf and tennis.",
-        "Sky customers can watch up to four live Sky Sports events simultaneously on one screen via Your Multiview , providing greater flexibility to stay across the action from multiple sports. Got Sky? Watch games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream with no contract 📺 Live sport on Sky Sports over Christmas and New Year Wednesday December 30, 2026",
-        "Fulham v Arsenal, Sky Sports Football; Sky Sports+ (Stream), 18:00 Manchester United v Sunderland, Sky Sports Main Event; Sky Sports+ (Stream), 18:00 Newcastle United v Nottingham Forest, Sky Sports+ (Stream), 18:00 Crystal Palace v Bournemouth, Sky Sports Golf; Sky Sports+ (Stream), 18:00 Coventry City v Brentford, Sky Sports Tennis; Sky Sports+ (Stream), 18:00 Aston Villa v Liverpool, Sky Sports Premier League; Sky Sports+ (Stream), 18:00 Ipswich Town v Chelsea, Sky Sports Cricket; Sky Sports+ (Stream), 18:00"
       ]
     }
   ]
