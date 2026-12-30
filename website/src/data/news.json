@@ -1,33 +1,10 @@
 {
-  "synced_at": "2026-12-30T02:42:16+00:00",
+  "synced_at": "2026-12-30T11:53:52+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
-    {
-      "slug": "13628552",
-      "title": "Swindon 0-1 Exeter",
-      "url": "https://www.skysports.com/football/video/13628552/swindon-0-1-exeter-league-two-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13621974",
-      "title": "QPR strike in stoppage time to deny Swansea",
-      "url": "https://www.skysports.com/football/news/13621974/swansea-2-2-qpr-harvey-vale-nets-in-stoppage-time-to-deny-swans",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
     {
       "slug": "13628547",
       "title": "Crewe 1-0 Tranmere",
@@ -167,6 +144,70 @@
       "byline": ""
     },
     {
+      "slug": "13618362",
+      "title": "Meet the ex-Barnet coach now one of football's most exciting tacticians",
+      "url": "https://www.skysports.com/football/news/13618362/dick-schreuder-interview-nec-nijmegen-tactics-explained-and-the-journey-from-barnet-to-mls-with-sporting-kansas-city",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-dick-schreuder-nec-nijmegen_7420503.jpg?20261130124427",
+      "excerpt": "NEC Nijmegen had re-established themselves as a respectable Eredivisie side but it took Dick Schreuder’s arrival at the start of last season to propel the club to a new level, while playing some of the most innovative and entertaining footb…",
+      "published_label": "30 December 2026 · 11:30",
+      "published_iso": "2026-12-30T11:30:00+00:00",
+      "byline": "Adam Bate",
+      "body": [
+        "NEC Nijmegen had re-established themselves as a respectable Eredivisie side but it took Dick Schreuder’s arrival at the start of last season to propel the club to a new level, while playing some of the most innovative and entertaining football in Europe.",
+        "Schreuder's side defied their modest budget to become a dominant possession team, winning the ball back high up the pitch more often than anyone in the Eredivisie as they finished in third place. NEC were the second highest scorers in the competition too.",
+        "It was the first top-three finish in 43 years for a club that was in the second tier as recently as 2021. This week, Schreuder was headhunted by Major League Soccer side Sporting Kansas City. But just before that came the chance to talk to the reigning Dutch coach of the year to find out about his different way of playing.",
+        "\"It is so difficult to explain because sometimes I do not understand it myself,\" Schreuder tells Sky Sports . But think marauding centre-backs, switches of position to move the opposition around, and a willingness to take risks with and without the ball."
+      ]
+    },
+    {
+      "slug": "13628095",
+      "title": "How to watch every midweek PL game on Sky Sports this week",
+      "url": "https://www.skysports.com/football/news/13628095/premier-league-watch-every-game-of-midweek-matchweek-18-festive-fixtures-on-sky-sports-and-stream-with-no-contract-on-now",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/768x432/skysports-premier-league-manchester-city_7421293.jpg?20261201115559",
+      "excerpt": "The festive football in the Premier League continues tonight – and you can watch every match on Sky Sports.",
+      "published_label": "30 December 2026 · 09:10",
+      "published_iso": "2026-12-30T09:10:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "The festive football in the Premier League continues tonight – and you can watch every match on Sky Sports.",
+        "There are then SEVEN live matches on Wednesday December 30. Five games kick-off at 7.30pm, including the London derby between league leaders Arsenal at struggling Fulham and Manchester United host Sunderland to close out 2026. Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
+        "The other two matches kick-off at 8.15pm and include Liverpool's trip to Aston Villa as fourth faces fifth.",
+        "If you are a Sky Sports subscriber, you can also watch all the action on the Sky Sports app ."
+      ]
+    },
+    {
+      "slug": "13628583",
+      "title": "Benfica come from behind to beat Sporting 3-1 in thrilling Lisbon derby",
+      "url": "https://www.skysports.com/football/video/13628583/benfica-3-1-sporting-lisbon-liga-portugal-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-benfica-sporting_7444233.jpg?20261230080003",
+      "excerpt": "Watch highlights as Benfica came from a goal down to defeat city rivals Sporting 3-1 at the Estádio da Luz, keeping their title push firmly on track.",
+      "published_label": "30 December 2026 · 07:44",
+      "published_iso": "2026-12-30T07:44:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Watch highlights as Benfica came from a goal down to defeat city rivals Sporting 3-1 at the Estádio da Luz, keeping their title push firmly on track."
+      ]
+    },
+    {
+      "slug": "13628580",
+      "title": "What a knee-slide! Savage celebrates dramatic Peterborough win in style",
+      "url": "https://www.skysports.com/football/video/13628580/robbie-savage-celebrates-peterboroughs-last-gasp-win-with-epic-knee-slide",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-robbie-savage-knee_7444227.jpg?20261230073017",
+      "excerpt": "Robbie Savage celebrates Peterborough's late winner at Reading in the only way he knows how - with a knee-slide in front of the fans.",
+      "published_label": "30 December 2026 · 07:20",
+      "published_iso": "2026-12-30T07:20:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Robbie Savage celebrates Peterborough's late winner at Reading in the only way he knows how - with a knee-slide in front of the fans."
+      ]
+    },
+    {
       "slug": "13628549",
       "title": "Papers: Everton and Man Utd keen on Stones",
       "url": "https://www.skysports.com/football/news/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk",
@@ -181,6 +222,38 @@
         "Manchester United and former club Everton are interested in bringing John Stones back to England in January - Daily Mirror",
         "Borussia Dortmund are weighing up a January loan move for Liverpool's Jeremie Frimpong, who continues to have his critics defensively - Daily Mirror",
         "Wayne Rooney believes Mauricio Pochettino's entire squad should be up for sale when the transfer window opens on Friday - Daily Mail Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW"
+      ]
+    },
+    {
+      "slug": "13628552",
+      "title": "Swindon 0-1 Exeter",
+      "url": "https://www.skysports.com/football/video/13628552/swindon-0-1-exeter-league-two-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/21c8796659d883940e5c41319a43932cebe67c2ad21465e186a435427e3cb44d_7444155.jpg?20261229232610",
+      "excerpt": "Highlights of the Sky Bet League Two match between Swindon Town and Exeter City.",
+      "published_label": "29 December 2026 · 23:18",
+      "published_iso": "2026-12-29T23:18:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Sky Bet League Two match between Swindon Town and Exeter City."
+      ]
+    },
+    {
+      "slug": "13628032",
+      "title": "PL talking points: Man Utd set for six-pointer as Arbeloa faces Arsenal test",
+      "url": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league_7444279.jpg?20261230103013",
+      "excerpt": "Coventry vs Brentford - Wednesday, December 29 - live on Sky Sports Tennis; kick-off 7.30pm",
+      "published_label": "29 December 2026 · 23:16",
+      "published_iso": "2026-12-29T23:16:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Coventry vs Brentford - Wednesday, December 29 - live on Sky Sports Tennis; kick-off 7.30pm",
+        "Coventry have lost more games than any team in the Premier League this season and have the worst goal difference as a result. But they have found five victories too, which is the reason why they host Brentford still three points clear of the relegation zone.",
+        "Frank Lampard has been, well, frank about the step up in class that saw the Sky Blues beaten at home to Chelsea last time out, having previously shipped five at home to Brighton and six at home to Aston Villa. When Coventry are caught, they are caught.",
+        "\"Some of our players are playing in the Premier League and feeling it for the first time in their lives at the back of the pitch,\" said Lampard. \"The movement and the quality, the individual skills, are things that the players are trying to adjust to collectively, to be fair.\""
       ]
     },
     {
@@ -273,6 +346,23 @@
         "With Real Madrid's former Blues star Jude Bellingham watching on from the stands, Moylan took his tally to the season to 19 goals with a treble in a pulsating game that saw the visitors have Yousef Salech sent off straight after going 3-2 ahead and Birmingham goalkeeper James Beadle score at the death to set up a grandstand finish.",
         "Moylan thumped in his first after 26 minutes before Tomoki Iwata levelled with a tremendous volley six minutes later.",
         "Blues controversially had a goal direct from a corner disallowed before Moylan's devastating first-time finish put the visitors ahead at the break."
+      ]
+    },
+    {
+      "slug": "13621974",
+      "title": "QPR strike in stoppage time to deny Swansea",
+      "url": "https://www.skysports.com/football/news/13621974/swansea-2-2-qpr-harvey-vale-nets-in-stoppage-time-to-deny-swans",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-swansea-city_7443945.jpg?20261229212125",
+      "excerpt": "Harvey Vale's stoppage-time equaliser gave QPR a dramatic 2-2 Sky Bet Championship draw at Swansea.",
+      "published_label": "29 December 2026 · 21:45",
+      "published_iso": "2026-12-29T21:45:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Harvey Vale's stoppage-time equaliser gave QPR a dramatic 2-2 Sky Bet Championship draw at Swansea.",
+        "QPR led for 13 first-half minutes before Melker Widell's own goal was cancelled out by Joseph Opuku's seventh of the season.",
+        "The chances piled up for Swansea after the break, and boss Freyr Alexandersson seemed set to celebrate his first home win at the third attempt after Eom Ji-sung's sensational strike seven minutes from time.",
+        "But, in the first minute of added time, Rangers substitute Vale slipped the ball through the legs of advancing goalkeeper Lawrence Vigouroux and over the line, with Stephen Welsh's desperate attempted clearance proving just too late."
       ]
     },
     {
@@ -623,105 +713,20 @@
       ]
     },
     {
-      "slug": "13626610",
-      "title": "One of Europe's youngest teams: Why even a nine-goal defeat did not derail Excelsior",
-      "url": "https://www.skysports.com/football/news/13626610/ruben-den-uil-excelsior-coach-on-bouncing-back-from-a-9-0-defeat-thanks-to-a-culture-of-youth-development",
+      "slug": "13627246",
+      "title": "Peterborough 2-1 Wycombe",
+      "url": "https://www.skysports.com/football/news/13627246/peterborough-vs-wycombe",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-ruben-den-uil-excelsior_7439546.jpg?20261221195429",
-      "excerpt": "It was at the start of November that Excelsior suffered a 9-0 home defeat to FC Twente in the Eredivisie. “The team collapsed, basically,” their head coach Ruben den Uil tells Sky Sports . It is the sort of result that would send shockwaves…",
-      "published_label": "28 December 2026 · 13:30",
-      "published_iso": "2026-12-28T13:30:00+00:00",
-      "byline": "Adam Bate",
+      "image": "https://e0.365dm.com/23/01/2048x1152/skysports-efl-league-one-gholam_6025969.jpg?20230116150021",
+      "excerpt": "Robbie Savage earned his first home win as Peterborough manager with a nervy 2-1 victory over Wycombe.",
+      "published_label": "26 December 2026 · 17:15",
+      "published_iso": "2026-12-26T17:15:00+00:00",
+      "byline": "Sky Sports",
       "body": [
-        "It was at the start of November that Excelsior suffered a 9-0 home defeat to FC Twente in the Eredivisie. “The team collapsed, basically,” their head coach Ruben den Uil tells Sky Sports . It is the sort of result that would send shockwaves through most clubs.",
-        "At Excelsior, it was different. \"It was more like, 'What's the plan?' It was not looking backwards but forwards.\" Within weeks, they won at Feyenoord for the first time in 50 years, going on to win three in a row in the top flight for the first time in almost a decade.",
-        "\"It was a difficult period but it was not difficult because of pressure,\" explains Den Uil. \"I do think one of the successes of the club is its size. Because we are small, the pressure here is actually low. There are no fans holding up the bus like at Manchester United.\" Got Sky? Watch Premier League games LIVE on your phone 📱 No Sky? Latest Sky Sports deals or stream with no contract 📺",
-        "That cuts both ways. As Rotterdam's third club, the attention is rarely on them. When Feyenoord were beaten 3-2 - and deservedly so - it was not an Excelsior story. \"That is an understatement. It was more about how on earth Feyenoord were able to lose.\""
-      ]
-    },
-    {
-      "slug": "13628028",
-      "title": "Rangers lead the way for 2027 as Celtic look to recover, but who will be bottom at the bells?",
-      "url": "https://www.skysports.com/football/news/13628028/scottish-premiership-rangers-lead-the-way-for-2027-as-celtic-look-to-recover-and-who-will-be-bottom-of-the-table-at-the-bells",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-scottish-premiership_7442927.jpg?20261228094657",
-      "excerpt": "Another title race twist means Rangers are guaranteed to end the year top of the Scottish Premiership, but can Celtic find some momentum ahead of their New Year trip to Ibrox?",
-      "published_label": "28 December 2026 · 11:00",
-      "published_iso": "2026-12-28T11:00:00+00:00",
-      "byline": "Alison Conroy",
-      "body": [
-        "Another title race twist means Rangers are guaranteed to end the year top of the Scottish Premiership, but can Celtic find some momentum ahead of their New Year trip to Ibrox?",
-        "The Hoops' 1-1 draw with Motherwell saw their Old Firm rivals move four points clear with an emphatic win over struggling Kilmarnock.",
-        "Rangers host Dundee and Celtic are at their city rivals Dundee United, ahead of Sky Sports kicking off 2027 with both derbies live. Scottish Premiership fixtures | Table | Live on Sky Sports Got Sky? Watch Scottish Premiership games on your phone Not got Sky? Stream Scottish Premiership games flexibly on your phone",
-        "Hearts will remain in third, but it could be all change at the bottom again after the final fixtures of 2026... Can Dundee end Rangers' impressive run?"
-      ]
-    },
-    {
-      "slug": "13628030",
-      "title": "Why Gomez is the Premier League's most unusual player",
-      "url": "https://www.skysports.com/football/news/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-brighton_7442970.jpg?20261228110206",
-      "excerpt": "Alvaro Arbeloa had warned his Fulham players to be wary of Brighton's diagonal passes out to Diego Gomez. \"We knew that they like to play long to the right side and try to win the second ball,\" he said afterwards. But stopping them is anoth…",
-      "published_label": "28 December 2026 · 09:29",
-      "published_iso": "2026-12-28T09:29:00+00:00",
-      "byline": "Nick Wright",
-      "body": [
-        "Alvaro Arbeloa had warned his Fulham players to be wary of Brighton's diagonal passes out to Diego Gomez. \"We knew that they like to play long to the right side and try to win the second ball,\" he said afterwards. But stopping them is another thing.",
-        "In only the fifth minute of Saturday's game at Craven Cottage, Gomez leapt above Fulham left-back Timothy Castagne to win his header from Bart Verbruggen's drilled pass. Eight seconds later, Jack Hinshelwood was celebrating the first of Brighton's four goals.",
-        "Of course, there was still a lot to do from the point of Gomez's header. \"It's also Bart who plays the ball, then the following action and what comes afterwards,\" Hurzeler told Sky Sports , referencing Charalampos Kostoulas's control and Maxim De Cuyper's dummy.",
-        "But it was facilitated by Gomez, a player with a unique blend of attributes who won five out of six aerial duels during the game, taking him to 60 for the season. It is more twice as many as any other Premier League player categorised as a midfielder. Transfer Centre LIVE! | Brighton news & transfers 🔵⚪ Brighton fixtures & scores | FREE Brighton highlights ▶️ Got Sky? Watch Premier League games LIVE on your phone 📱 No Sky? Latest Sky Sports deals or stream with no contract 📺"
-      ]
-    },
-    {
-      "slug": "13627816",
-      "title": "Geronimo! Is Rulli good enough to replace Donnarumma for Man City?",
-      "url": "https://www.skysports.com/football/news/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-manchester-city_7442469.jpg?20261227145828",
-      "excerpt": "In the summer, Geronimo Rulli received a phone call from Manchester City that presented him with a major career decision: remain at Marseille as their first-choice goalkeeper or move to the Etihad Stadium to become Gianluigi Donnarumma's de…",
-      "published_label": "28 December 2026 · 08:00",
-      "published_iso": "2026-12-28T08:00:00+00:00",
-      "byline": "Sam Blitz",
-      "body": [
-        "In the summer, Geronimo Rulli received a phone call from Manchester City that presented him with a major career decision: remain at Marseille as their first-choice goalkeeper or move to the Etihad Stadium to become Gianluigi Donnarumma's deputy.",
-        "\"It was an easy decision to come,\" he told Sky Sports at the start of December. \"When Manchester City come to your house, you have to say hello.\"",
-        "It was a tricky decision, particularly given Rulli had been in a similar position before - exactly 10 years earlier. Man City signed him ahead of the 2016-17 season but immediately sent him out on loan to Real Sociedad. The move was made permanent just six months later, having failed to make a single first-team appearance for the Premier League club. Donnarumma needs a rest after latest error, says Maresca Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "\"I didn't have the chance to come exactly here,\" he recalled. But now the 34-year-old is not only at City, but very much in the spotlight."
-      ]
-    },
-    {
-      "slug": "india-vs-sri-lanka-2026-t20i-series-recap-sooryavanshi-iyer-3-0-whitewash",
-      "title": "India vs Sri Lanka T20I Series Recap: Sooryavanshi Powers India to 3-0",
-      "url": "https://www.sportytrader.com/en-in/news/india-vs-sri-lanka-2026-t20i-series-recap-sooryavanshi-iyer-3-0-whitewash/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/rugby/big-game-18.webp",
-      "excerpt": "Team India signed off 2026 in breathtaking fashion on Sunday night, surviving a 39-six run-fest at the Maharashtra Cricket Association Stadium to defeat Sri Lanka by 17 r",
-      "published_label": "28 December 2026 · 04:00",
-      "published_iso": "2026-12-28T04:00:00+00:00",
-      "byline": "Devesh Jaganath",
-      "body": [
-        "Having already secured the series with clinical wins in Rajkot and Cuttack to confirm our cricket predictions , India treated the packed Pune crowd to an exhibition of fearless batting at the Maharashtra Cricket Association Stadium on Sunday afternoon.",
-        "Vaibhav Sooryavanshi set the tone by launching the very first delivery over the stadium roof!",
-        "Even as opening partner Abhishek Sharma fell early for just 6 runs, Sooryavanshi went on an absolute rampage, bringing up his third T20I half-century in just 17 balls - his fastest in international cricket - while powering India to 102/2 inside six overs.",
-        "The teenager’s knock saw the Men in Blue record the highest powerplay total ever achieved in a T20I on Indian soil, and by the time leg-spinner Vijayakanth Viyaskanth trapped him LBW for 66 off 25 balls (five fours, seven sixes), the visitors were already firmly on the ropes."
-      ]
-    },
-    {
-      "slug": "harlequins-vs-northampton-prem-big-game-marcus-smith-fin-smith",
-      "title": "Harlequins vs Northampton: Marcus Smith Meets Fin Smith Under the Twic",
-      "url": "https://www.sportytrader.com/en/news/harlequins-vs-northampton-prem-big-game-marcus-smith-fin-smith/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/football/2027/frank_vs_arteta.webp",
-      "excerpt": "When Harlequins take to the field at Allianz Stadium Twickenham against Northampton Saints tonight at 17:00 GMT for the club’s flagship festive Big Game, the spotlight wi",
-      "published_label": "28 December 2026 · 03:15",
-      "published_iso": "2026-12-28T03:15:00+00:00",
-      "byline": "Devesh Jaganath",
-      "body": [
-        "In front of what is expected to be an 80,000-strong holiday crowd at Allianz Stadium, Harlequins’ mercurial talisman Marcus Smith goes toe-to-toe with Northampton’s general Fin Smith in the club’s flagship festive Big Game. Check out our rugby predictions for all the key stats and insights.",
-        "With the 2027 Six Nations just over a month away, tonight’s head-to-head battle at fly-half offers England selectors a direct side-by-side comparison in front of a Test-sized Twickenham atmosphere:",
-        "Beyond pitting two of English rugby’s brightest playmakers against one another, tonight’s Big Game 18 PREM Rugby clash carries serious table stakes: Northampton arrive in southwest London firmly part of the top-four play-off race, while a stuttering Harlequins are languishing in the bottom half and in need of a statement result to reignite their domestic season.",
-        "While Big Game is famous for pyrotechnics and family entertainment, the league table gives tonight’s 80 minutes genuine urgency!"
+        "Robbie Savage earned his first home win as Peterborough manager with a nervy 2-1 victory over Wycombe.",
+        "Goals from Owura Edwards and Harry Leonard inside the opening half-an-hour were enough to give struggling Posh a first victory in seven attempts.",
+        "But they were left clinging on after Fred Onyedinma's 58th-minute goal set up a tense finish. Watch FREE League One highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺",
+        "The hosts got off to an ideal start when Edwards slipped past Dan Casey and beat goalkeeper Joe Wildsmith after just six minutes."
       ]
     }
   ]
