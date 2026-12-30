@@ -1,79 +1,10 @@
 {
-  "synced_at": "2026-12-30T11:53:52+00:00",
+  "synced_at": "2026-12-30T19:32:47+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
-    {
-      "slug": "13628547",
-      "title": "Crewe 1-0 Tranmere",
-      "url": "https://www.skysports.com/football/video/13628547/crewe-1-0-tranmere-league-two-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13626741",
-      "title": "Rulli earns Man City draw with Everton after replacing Donnarumma",
-      "url": "https://www.skysports.com/football/news/13626741/everton-0-0-man-city-geronimo-rulli-justifies-replacing-gianluigi-donnarumma-as-saves-earn-a-point",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13628555",
-      "title": "Northampton 1-0 Cheltenham",
-      "url": "https://www.skysports.com/football/video/13628555/northampton-1-0-cheltenham-league-two-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13628444",
-      "title": "Bottom side Preston stun West Brom with six-goal thrashing",
-      "url": "https://www.skysports.com/football/news/13628444/west-brom-0-6-preston-baggies-stunned-as-north-end-romp-to-victory",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13622376",
-      "title": "Swindon 0-1 Exeter",
-      "url": "https://www.skysports.com/football/news/13622376/swindon-0-1-exeter",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13628553",
-      "title": "Port Vale 1-0 Bristol Rovers",
-      "url": "https://www.skysports.com/football/video/13628553/port-vale-1-0-bristol-rovers-league-two-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
     {
       "slug": "13621978",
       "title": "Wolves drop out of top two after draw at Watford",
@@ -144,6 +75,38 @@
       "byline": ""
     },
     {
+      "slug": "13628669",
+      "title": "Neville: Poch won't let Rashford go... he's too valuable to Man Utd",
+      "url": "https://www.skysports.com/football/video/13628669/gary-neville-mauricio-pochettino-wont-let-marcus-rashford-go-hes-too-valuable-to-man-utd",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-man-utd_7444511.jpg?20261230175637",
+      "excerpt": "Gary Neville has his say on whether Mauricio Pochettino will let Marcus Rashford depart Manchester United in January.",
+      "published_label": "30 December 2026 · 17:50",
+      "published_iso": "2026-12-30T17:50:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Gary Neville has his say on whether Mauricio Pochettino will let Marcus Rashford depart Manchester United in January."
+      ]
+    },
+    {
+      "slug": "13628262",
+      "title": "Bristol City appoint Ramsey as head coach",
+      "url": "https://www.skysports.com/football/news/13628262/aaron-ramsey-appointed-bristol-city-head-coach-former-cardiff-city-captain-joins-robins-from-oxford-united",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-aaron-ramsey-bristol-city_7443608.jpg?20261229113252",
+      "excerpt": "Oxford United boss and former Wales captain Aaron Ramsey has been named as the new head coach of Bristol City on a three-and-a-half-year contract.",
+      "published_label": "30 December 2026 · 17:00",
+      "published_iso": "2026-12-30T17:00:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Oxford United boss and former Wales captain Aaron Ramsey has been named as the new head coach of Bristol City on a three-and-a-half-year contract.",
+        "The 36-year-old joins the Robins only 30 games into his managerial career, having taken over at Oxford in June following their relegation from the Championship.",
+        "Ramsey made an immediate impact at the Kassam Stadium, losing only three of his 21 league games in charge and leading them to third in the League One table.",
+        "As a player, he came through the ranks at City's arch-rivals Cardiff before moving to Arsenal for around £5m in 2008, and later returned to south Wales in 2023. Transfer Centre LIVE! | Latest Championship news and rumours FREE Championship highlights | Championship fixtures & scores Got Sky? Watch EFL games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺"
+      ]
+    },
+    {
       "slug": "13618362",
       "title": "Meet the ex-Barnet coach now one of football's most exciting tacticians",
       "url": "https://www.skysports.com/football/news/13618362/dick-schreuder-interview-nec-nijmegen-tactics-explained-and-the-journey-from-barnet-to-mls-with-sporting-kansas-city",
@@ -208,6 +171,17 @@
       ]
     },
     {
+      "slug": "aston-villa-vs-liverpool-top-four-six-pointer-at-villa-park",
+      "title": "Aston Villa vs Liverpool: Top-Four Six-Pointer at Villa Park",
+      "url": "https://www.sportytrader.com/en/news/aston-villa-vs-liverpool-top-four-six-pointer-at-villa-park/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/darts/2027-world-championship-r3-recap.webp",
+      "excerpt": "Aston Villa and Liverpool renew their rivalry at Villa Park on Matchday 18 of the Premier League, with both sides chasing a place in the top four as they look to finish 2",
+      "published_label": "30 December 2026 · 05:00",
+      "published_iso": "2026-12-30T05:00:00+00:00",
+      "byline": "Thobelani Moyo"
+    },
+    {
       "slug": "13628549",
       "title": "Papers: Everton and Man Utd keen on Stones",
       "url": "https://www.skysports.com/football/news/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk",
@@ -222,6 +196,36 @@
         "Manchester United and former club Everton are interested in bringing John Stones back to England in January - Daily Mirror",
         "Borussia Dortmund are weighing up a January loan move for Liverpool's Jeremie Frimpong, who continues to have his critics defensively - Daily Mirror",
         "Wayne Rooney believes Mauricio Pochettino's entire squad should be up for sale when the transfer window opens on Friday - Daily Mail Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW"
+      ]
+    },
+    {
+      "slug": "13628555",
+      "title": "Northampton 1-0 Cheltenham",
+      "url": "https://www.skysports.com/football/video/13628555/northampton-1-0-cheltenham-league-two-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/98020adde31961b9294a616deaf5db3eecff2d3f93a0f396afce01ad6b633689_7444152.jpg?20261229232220",
+      "excerpt": "Highlights of the Sky Bet League Two match between Northampton Town and Cheltenham Town.",
+      "published_label": "29 December 2026 · 23:20",
+      "published_iso": "2026-12-29T23:20:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Sky Bet League Two match between Northampton Town and Cheltenham Town."
+      ]
+    },
+    {
+      "slug": "13628553",
+      "title": "Port Vale 1-0 Bristol Rovers",
+      "url": "https://www.skysports.com/football/video/13628553/port-vale-1-0-bristol-rovers-league-two-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/ed7177bcf51b3c69b9035661af1d8718e6bd73696e330f323ddd90d075202187_7444145.jpg?20261229231911",
+      "excerpt": "Highlights of the Sky Bet League Two match between Port Vale and Bristol Rovers.",
+      "published_label": "29 December 2026 · 23:18",
+      "published_iso": "2026-12-29T23:18:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Sky Bet League Two match between Port Vale and Bristol Rovers."
       ]
     },
     {
@@ -302,6 +306,21 @@
       ]
     },
     {
+      "slug": "13628547",
+      "title": "Crewe 1-0 Tranmere",
+      "url": "https://www.skysports.com/football/video/13628547/crewe-1-0-tranmere-league-two-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/acc3a94005a25ac3823f18102828f85cae3f5df37d3cc6c2fe7335f5ffcb56c6_7444132.jpg?20261229231418",
+      "excerpt": "Highlights of the Sky Bet League Two match between Crewe and Tranmere",
+      "published_label": "29 December 2026 · 23:11",
+      "published_iso": "2026-12-29T23:11:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Sky Bet League Two match between Crewe and Tranmere"
+      ]
+    },
+    {
       "slug": "13628545",
       "title": "Grimsby 2-1 Oldham",
       "url": "https://www.skysports.com/football/video/13628545/grimsby-2-1-oldham-league-two-highlights",
@@ -332,6 +351,23 @@
       ]
     },
     {
+      "slug": "13626741",
+      "title": "Rulli earns Man City draw with Everton after replacing Donnarumma",
+      "url": "https://www.skysports.com/football/news/13626741/everton-0-0-man-city-geronimo-rulli-justifies-replacing-gianluigi-donnarumma-as-saves-earn-a-point",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-geronimo-rulli-premier-league_7444044.jpg?20261229221416",
+      "excerpt": "Everton were the better team as they drew 0-0 with a lacklustre Manchester City side who had Geronimo Rulli to thank for the point having replaced Gianluigi Donnarumma.",
+      "published_label": "29 December 2026 · 22:15",
+      "published_iso": "2026-12-29T22:15:00+00:00",
+      "byline": "Adam Bate",
+      "body": [
+        "Everton were the better team as they drew 0-0 with a lacklustre Manchester City side who had Geronimo Rulli to thank for the point having replaced Gianluigi Donnarumma.",
+        "Rulli was making his Premier League debut in place of the Italian, who finally paid the price for his poor form by being dropped, and the goalkeeper was City's best player on the night. Everton had lost three in a row but looked like a team full of confidence.",
+        "The point moves David Moyes' side up a place to 13th but Enzo Maresca will be less enthused by a draw that means his City side missed the chance to move within one of Premier League leaders Arsenal. They are three points behind having played a game more. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 No Sky? Get Sky Sports or stream with no contract on NOW 📺",
+        "Moyes had responded to the home defeat to Sunderland on Boxing Day by changing five of the line-up, bringing in Charly Alcaraz for his first start of the season as Thierno Barry was benched. The fresh legs helped Everton unsettle City and get the crowd behind them."
+      ]
+    },
+    {
       "slug": "13621980",
       "title": "Moylan hat-trick sees Cardiff win at Birmingham in seven-goal epic",
       "url": "https://www.skysports.com/football/news/13621980/birmingham-3-4-cardiff-jack-moylan-scores-hat-trick-in-thrilling-bluebirds-win",
@@ -346,6 +382,23 @@
         "With Real Madrid's former Blues star Jude Bellingham watching on from the stands, Moylan took his tally to the season to 19 goals with a treble in a pulsating game that saw the visitors have Yousef Salech sent off straight after going 3-2 ahead and Birmingham goalkeeper James Beadle score at the death to set up a grandstand finish.",
         "Moylan thumped in his first after 26 minutes before Tomoki Iwata levelled with a tremendous volley six minutes later.",
         "Blues controversially had a goal direct from a corner disallowed before Moylan's devastating first-time finish put the visitors ahead at the break."
+      ]
+    },
+    {
+      "slug": "13622376",
+      "title": "Swindon 0-1 Exeter",
+      "url": "https://www.skysports.com/football/news/13622376/swindon-0-1-exeter",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/23/01/2048x1152/skysports-efl-league-one-gholam_6025969.jpg?20230116150021",
+      "excerpt": "Substitute Ethan Sunderland's cool finish decided the West Country derby as Exeter won 1-0 at Swindon.",
+      "published_label": "29 December 2026 · 21:45",
+      "published_iso": "2026-12-29T21:45:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Substitute Ethan Sunderland's cool finish decided the West Country derby as Exeter won 1-0 at Swindon.",
+        "The Grecians broke the deadlock in the 68th minute when Charlie Cummins sent the wing-back racing down the left and he calmly lifted the ball over goalkeeper Connor Ripley into the far corner.",
+        "A slow first half saw Exeter's Luca Woodhouse nod wide at the near post while at the other end Aaron Drinan surged forward and unleashed a low shot which fizzed wide. Watch FREE League One highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺",
+        "After the break, Ollie Clarke hit a grass-cutter from outside the box forcing a save from ex-Town keeper Jack Bycroft."
       ]
     },
     {
@@ -380,6 +433,23 @@
         "On-loan Manchester City defender Alleyne, 21, scored his first career league goal in the 66th minute, driving in from the edge of the penalty area after Adam Reach had failed to clear Oliver Sonne's left-wing cross with any conviction.",
         "It secured Burnley's first league victory at Turf Moor since October 18, 2025 - when Leeds were defeated 2-0 in the Premier League.",
         "The win had looked unlikely when midfielder Cullen - the subject of reported interest from West Ham, on which Burnley have declined to comment - was dismissed in the 50th minute for two bookings in quick succession."
+      ]
+    },
+    {
+      "slug": "13628444",
+      "title": "Bottom side Preston stun West Brom with six-goal thrashing",
+      "url": "https://www.skysports.com/football/news/13628444/west-brom-0-6-preston-baggies-stunned-as-north-end-romp-to-victory",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-preston-north-end_7444015.jpg?20261229215710",
+      "excerpt": "Preston turned the form book on its head to thrash West Brom 6-0 in the Sky Bet Championship at The Hawthorns.",
+      "published_label": "29 December 2026 · 21:30",
+      "published_iso": "2026-12-29T21:30:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Preston turned the form book on its head to thrash West Brom 6-0 in the Sky Bet Championship at The Hawthorns.",
+        "Graham Alexander's side, who started the game at the bottom of the table, stunned promotion-chasing Albion with four unanswered goals before half-time.",
+        "Preston dominated as they made it five matches unbeaten away and clinched a first clean sheet in seven to condemn West Brom to only their second defeat in 15 games.",
+        "Chances came early for the visitors, with Andrew Moran's deflected volley from the edge of the box forcing goalkeeper Max O'Leary to palm the ball upwards after Albion half-cleared the second corner."
       ]
     },
     {
@@ -678,55 +748,6 @@
       "kind": "video",
       "body": [
         "Speaking on The Premier League Show, Warren Barton reacts to a stat related to Bruno Fernandes, which might highlight how 'vital' the Portuguese midfielder is to Manchester United."
-      ]
-    },
-    {
-      "slug": "13628032",
-      "title": "PL talking points: Spurs attack face tough test as pressure ramps up on Moyes",
-      "url": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league-talking-points_7443132.jpg?20261228142936",
-      "excerpt": "Hull City vs Leeds - Tuesday, December 29 - live on Sky Sports+; kick-off 7.30pm",
-      "published_label": "28 December 2026 · 15:30",
-      "published_iso": "2026-12-28T15:30:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Hull City vs Leeds - Tuesday, December 29 - live on Sky Sports+; kick-off 7.30pm",
-        "Hull City's incredible season continued as they secured a point against Liverpool on Boxing Day and if they win at home to Leeds United then Sergej Jakirovic's side will move up to sixth in the Premier League table. It has become a truly astonishing tale.",
-        "Daniel Farke, the Leeds boss, has been following. \"To be clinical is very important,\" said Farke ahead of this game. \"This is a quality that Hull has shown a lot, when you see how much they are exaggerating their expected goals, so you have to give credit to them.\"",
-        "Farke noted Hull are achieving results \"when they have around 30 per cent possession\" and it is true that the most of the ball that the Tigers have had in a Premier League game this season is 43 per cent. But that could be an issue in this contest."
-      ]
-    },
-    {
-      "slug": "13628092",
-      "title": "'Not enough for his qualities' - De Zerbi calls for more from Marmoush",
-      "url": "https://www.skysports.com/football/video/13628092/spurs-latest-roberto-de-zerbi-calls-for-more-from-omar-marmoush",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-marmoush-de-zerbi_7443130.jpg?20261228142407",
-      "excerpt": "Tottenham Hotspur head coach Roberto De Zerbi has called for more from Omar Marmoush and said he has not lived up to his quality so far this season.",
-      "published_label": "28 December 2026 · 14:19",
-      "published_iso": "2026-12-28T14:19:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Tottenham Hotspur head coach Roberto De Zerbi has called for more from Omar Marmoush and said he has not lived up to his quality so far this season."
-      ]
-    },
-    {
-      "slug": "13627246",
-      "title": "Peterborough 2-1 Wycombe",
-      "url": "https://www.skysports.com/football/news/13627246/peterborough-vs-wycombe",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/23/01/2048x1152/skysports-efl-league-one-gholam_6025969.jpg?20230116150021",
-      "excerpt": "Robbie Savage earned his first home win as Peterborough manager with a nervy 2-1 victory over Wycombe.",
-      "published_label": "26 December 2026 · 17:15",
-      "published_iso": "2026-12-26T17:15:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Robbie Savage earned his first home win as Peterborough manager with a nervy 2-1 victory over Wycombe.",
-        "Goals from Owura Edwards and Harry Leonard inside the opening half-an-hour were enough to give struggling Posh a first victory in seven attempts.",
-        "But they were left clinging on after Fred Onyedinma's 58th-minute goal set up a tense finish. Watch FREE League One highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺",
-        "The hosts got off to an ideal start when Edwards slipped past Dan Casey and beat goalkeeper Joe Wildsmith after just six minutes."
       ]
     }
   ]
