@@ -1,10 +1,43 @@
 {
-  "synced_at": "2026-12-31T09:27:22+00:00",
+  "synced_at": "2026-12-31T17:54:42+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13626747",
+      "title": "Bournemouth end winless run to keep Palace in drop zone",
+      "url": "https://www.skysports.com/football/news/13626747/crystal-palace-0-2-bournemouth-david-brooks-and-justin-kluivert-score-as-cherries-snap-winless-run-at-selhurst-park",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13626753",
+      "title": "Newcastle's fortress crumbles again to surrender two-goal lead in Forest draw",
+      "url": "https://www.skysports.com/football/news/13626753/newcastle-2-2-nottingham-forest-magpies-booed-off-after-blowing-two-goal-half-time-lead-through-harvey-barnes-double",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13626749",
+      "title": "Arsenal edge past Fulham to go six clear as pressure heaps on Arbeloa",
+      "url": "https://www.skysports.com/football/news/13626749/fulham-1-2-arsenal-gunners-go-six-points-clear-at-top-of-premier-league-as-pressure-mounts-on-alvaro-arbeloa",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
     {
       "slug": "13628549",
       "title": "Papers: Everton and Man Utd keen on Stones",
@@ -131,6 +164,85 @@
       "byline": ""
     },
     {
+      "slug": "13628381",
+      "title": "Parkinson on setting standards that help Wrexham's Premier League bid",
+      "url": "https://www.skysports.com/football/news/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-wrexham-championship_7428319.jpg?20261208223302",
+      "excerpt": "\"We're in a good groove at the moment,\" replied Phil Parkinson when questioned about Wrexham's recent upturn. \"It's like any manager in this division, you're looking for consistency.\"",
+      "published_label": "31 December 2026 · 17:00",
+      "published_iso": "2026-12-31T17:00:00+00:00",
+      "byline": "Simeon Gholam, with words by Laura Hunter",
+      "body": [
+        "\"We're in a good groove at the moment,\" replied Phil Parkinson when questioned about Wrexham's recent upturn. \"It's like any manager in this division, you're looking for consistency.\"",
+        "But it's hard to be just any manager at Wrexham, a club intentionally put on the global map by its Hollywood owners, with budgets that outstrip most competitors in the Championship and expectations arguably loftier too.",
+        "\"It's the nature of this division,\" he continues, \"if you're not quite at the level, you can get punished.\" Wrexham beat in-form Stoke on Boxing Day before falling to Blackburn three days later, despite being the dominant side. In the most chaotic of divisions, that can happen to any team.",
+        "Wrexham endured difficult starts to both of their two Championship campaigns since promotion, finding themselves 18th after 10 games in 2025/26 and 17th at the same stage this year. Both seasons saw them drop into the bottom four. Transfer Centre LIVE! | Latest EFL news and rumours Championship table | Championship fixtures & results"
+      ]
+    },
+    {
+      "slug": "13628951",
+      "title": "'He's got a grip of his team!' - G Nev praises Poch for making Man Utd more SOLID",
+      "url": "https://www.skysports.com/football/video/13628951/gary-neville-praises-mauricio-pochettino-in-making-manchester-united-solid-in-midfield",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-pochettino-gray-neville_7445195.jpg?20261231162118",
+      "excerpt": "Gary Neville says Manchester United's defence is not as exposed after Mauricio Pochettino has made the midfield more solid.",
+      "published_label": "31 December 2026 · 16:16",
+      "published_iso": "2026-12-31T16:16:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Gary Neville says Manchester United's defence is not as exposed after Mauricio Pochettino has made the midfield more solid."
+      ]
+    },
+    {
+      "slug": "13628950",
+      "title": "JJ Gabriel's Real move explained and why Man Utd were left 'disappointed'",
+      "url": "https://www.skysports.com/football/video/13628950/real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-jj-gabriel",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-manchester-united_7445215.jpg?20261231163218",
+      "excerpt": "Sky Sports News' Danyal Khan explains what led to Real Madrid agreeing a deal with Manchester United to sign 16-year-old JJ Gabriel",
+      "published_label": "31 December 2026 · 16:13",
+      "published_iso": "2026-12-31T16:13:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Sky Sports News' Danyal Khan explains what led to Real Madrid agreeing a deal with Manchester United to sign 16-year-old JJ Gabriel"
+      ]
+    },
+    {
+      "slug": "13628948",
+      "title": "'Rashford and Bruno are dangerous!' - G Nev warns teams of Man Utd's attacking threat",
+      "url": "https://www.skysports.com/football/video/13628948/gary-neville-warns-teams-to-be-wary-of-manchester-uniteds-attacking-threat-of-marcus-rashford-and-bruno-fernandes",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-gary-neville-podcast_7445180.jpg?20261231155702",
+      "excerpt": "Gary Neville warns teams to be wary of Manchester United's attacking threat, with the likes of Marcus Rashford and Bruno Fernandes being back on the scoresheet in their last two 2-0 wins against Nottingham Forest and Sunderland respectively…",
+      "published_label": "31 December 2026 · 15:54",
+      "published_iso": "2026-12-31T15:54:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Gary Neville warns teams to be wary of Manchester United's attacking threat, with the likes of Marcus Rashford and Bruno Fernandes being back on the scoresheet in their last two 2-0 wins against Nottingham Forest and Sunderland respectively."
+      ]
+    },
+    {
+      "slug": "13627098",
+      "title": "Rangers vs Celtic: Manager thoughts, RefCam, key stats, score predictor & more!",
+      "url": "https://www.skysports.com/football/news/13627098/rangers-vs-celtic-predict-the-score-as-old-firm-meet-in-scottish-premiership-for-the-first-time-in-2027",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-scottish-premiership_7440523.jpg?20261223125520",
+      "excerpt": "An Old Firm clash never needs any extra hype, but Rangers could take a huge step towards ending Celtic's Premiership dominance by winning the first meeting of 2027.",
+      "published_label": "31 December 2026 · 15:30",
+      "published_iso": "2026-12-31T15:30:00+00:00",
+      "byline": "Alison Conroy",
+      "body": [
+        "An Old Firm clash never needs any extra hype, but Rangers could take a huge step towards ending Celtic's Premiership dominance by winning the first meeting of 2027.",
+        "There is harmony at Ibrox this season, with Derek McInnes leading Rangers to a 21-game unbeaten streak to see them four points clear at the top of the table.",
+        "Across the city, there is unrest with Celtic playing catch-up, having already lost to Rangers in the Premiership and in the League Cup to the eventual winners. Scottish Premiership fixtures | Table | Live on Sky Sports Got Sky? Watch Scottish Premiership games on your phone Not got Sky? Stream Scottish Premiership games flexibly on your phone",
+        "The teams go head-to-head on Sunday in a huge match at Ibrox, live on Sky Sports , so here is all you need to know ahead of the 455th Old Firm meeting - including why it will be a historic occasion as RefCam makes its debut in Scottish football. Head-to-head this season"
+      ]
+    },
+    {
       "slug": "13628842",
       "title": "Carra still concerned about Liverpool despite Villa recovery",
       "url": "https://www.skysports.com/football/news/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
@@ -161,6 +273,17 @@
       "body": [
         "With the 2026 calendar year drawing to a close, we look back at the biggest and most controversial VAR decisions of the 2026/27 Premier League season so far."
       ]
+    },
+    {
+      "slug": "bedingham-182-masterclass-south-africa-vs-england-2nd-test",
+      "title": "Bedingham Palace: 182-Run Masterclass Saves South Africa’s Series Agai",
+      "url": "https://www.sportytrader.com/en-za/news/bedingham-182-masterclass-south-africa-vs-england-2nd-test/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/football/2026/jackson_and_isak.webp",
+      "excerpt": "South Africa’s Test series against England was hanging by a thread at SuperSport Park until David Bedingham turned the tie on its head with a stunning knock to help the P",
+      "published_label": "31 December 2026 · 05:00",
+      "published_iso": "2026-12-31T05:00:00+00:00",
+      "byline": "Devesh Jaganath"
     },
     {
       "slug": "13628812",
@@ -385,6 +508,23 @@
       ]
     },
     {
+      "slug": "13626743",
+      "title": "Thiago plays key role as Brentford overcome 10-man Coventry",
+      "url": "https://www.skysports.com/football/news/13626743/coventry-x-x-brentford",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-igor-thiago-brentford_7444606.jpg?20261230202003",
+      "excerpt": "Igor Thiago scored one goal and set up the other two as Brentford earned a 3-1 victory over 10-man Coventry.",
+      "published_label": "30 December 2026 · 21:30",
+      "published_iso": "2026-12-30T21:30:00+00:00",
+      "byline": "Dan Long",
+      "body": [
+        "Igor Thiago scored one goal and set up the other two as Brentford earned a 3-1 victory over 10-man Coventry.",
+        "The Brazilian striker provided the assist for Jaidon Anthony to score a stylish opener at the Coventry Building Society Arena, then converted a penalty to score his first league goal away from home since February 28.",
+        "Jack Rudoni had levelled between those two goals, but Fabio Carvalho added the crucial third for Brentford just two minutes after his introduction to seal a first win in three for Brentford and a third away win in their last four. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
+        "Struggling Coventry, who have now conceded 40 goals in 18 league games, ended the game with 10 men, after former Bees midfielder Frank Onyeka was sent off for a second yellow card."
+      ]
+    },
+    {
       "slug": "13628669",
       "title": "Neville: Poch won't let Rashford go... he's too valuable to Man Utd",
       "url": "https://www.skysports.com/football/video/13628669/gary-neville-mauricio-pochettino-wont-let-marcus-rashford-go-hes-too-valuable-to-man-utd",
@@ -487,8 +627,8 @@
       "source": "SportyTrader",
       "image": "https://static.sportytrader.com/images/news/darts/2027-world-championship-r3-recap.webp",
       "excerpt": "Aston Villa and Liverpool renew their rivalry at Villa Park on Matchday 18 of the Premier League, with both sides chasing a place in the top four as they look to finish 2",
-      "published_label": "30 December 2026 · 06:00",
-      "published_iso": "2026-12-30T06:00:00+00:00",
+      "published_label": "30 December 2026 · 05:00",
+      "published_iso": "2026-12-30T05:00:00+00:00",
       "byline": "Thobelani Moyo"
     },
     {
@@ -554,195 +694,35 @@
       ]
     },
     {
-      "slug": "13628032",
-      "title": "PL talking points: Man Utd set for six-pointer as Arbeloa faces Arsenal test",
-      "url": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+      "slug": "13622399",
+      "title": "BEST Premier League goals of 2026: Cherki, Szoboszlai and more!",
+      "url": "https://www.skysports.com/football/video/13622399/sensational-the-best-premier-league-goals-of-2026-rayan-cherki-dominik-szoboszlai-and-more",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-premier-league_7444279.jpg?20261230103013",
-      "excerpt": "Coventry vs Brentford - Wednesday, December 29 - live on Sky Sports Tennis; kick-off 7.30pm",
-      "published_label": "29 December 2026 · 23:16",
-      "published_iso": "2026-12-29T23:16:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Coventry vs Brentford - Wednesday, December 29 - live on Sky Sports Tennis; kick-off 7.30pm",
-        "Coventry have lost more games than any team in the Premier League this season and have the worst goal difference as a result. But they have found five victories too, which is the reason why they host Brentford still three points clear of the relegation zone.",
-        "Frank Lampard has been, well, frank about the step up in class that saw the Sky Blues beaten at home to Chelsea last time out, having previously shipped five at home to Brighton and six at home to Aston Villa. When Coventry are caught, they are caught.",
-        "\"Some of our players are playing in the Premier League and feeling it for the first time in their lives at the back of the pitch,\" said Lampard. \"The movement and the quality, the individual skills, are things that the players are trying to adjust to collectively, to be fair.\""
-      ]
-    },
-    {
-      "slug": "13628550",
-      "title": "Rochdale 0-0 Salford",
-      "url": "https://www.skysports.com/football/video/13628550/rochdale-0-0-salford-league-two-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/e4d2f2e4a3490c402cad7c099e882645497cb54fd2ed4e7514940fbef37647c9_7444139.jpg?20261229231722",
-      "excerpt": "Highlights of the Sky Bet League Two match between Rochdale and Salford.",
-      "published_label": "29 December 2026 · 23:16",
-      "published_iso": "2026-12-29T23:16:00+00:00",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-best-goal-2026-pl_7429725.jpg?20261210145309",
+      "excerpt": "Take a look at our picks of the best Premier League goals of 2026, including strikes from Rayan Cherki, Dominik Szoboszlai and more.",
+      "published_label": "25 December 2026 · 06:00",
+      "published_iso": "2026-12-25T06:00:00+00:00",
       "byline": "Sky Sports",
       "kind": "video",
       "body": [
-        "Highlights of the Sky Bet League Two match between Rochdale and Salford."
+        "Take a look at our picks of the best Premier League goals of 2026, including strikes from Rayan Cherki, Dominik Szoboszlai and more."
       ]
     },
     {
-      "slug": "13628551",
-      "title": "York 2-2 Fleetwood",
-      "url": "https://www.skysports.com/football/video/13628551/york-2-2-fleetwood-league-two-highlights",
+      "slug": "13622048",
+      "title": "January transfer window 2027 - all you need to know ahead of opening",
+      "url": "https://www.skysports.com/football/news/13622048/january-transfer-window-2027-when-does-the-window-open-and-when-is-deadline-day-for-premier-league-efl-and-more",
       "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/0a8f24fb5a5be47ad8b52e4268036e08b6d244e1a161cbf2930b62c7b9c6a12f_7444150.jpg?20261229232018",
-      "excerpt": "Highlights of the Sky Bet League Two match between York and Fleetwood.",
-      "published_label": "29 December 2026 · 23:16",
-      "published_iso": "2026-12-29T23:16:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Highlights of the Sky Bet League Two match between York and Fleetwood."
-      ]
-    },
-    {
-      "slug": "13628548",
-      "title": "Newport 0-0 Shrewsbury",
-      "url": "https://www.skysports.com/football/video/13628548/newport-0-0-shrewsbury-league-two-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/644ea51ce70fa70fc8ab8ffa842161fddc9b0f1bfca1dbe33ee4e8d022e5ab6b_7444133.jpg?20261229231517",
-      "excerpt": "Highlights of the Sky Bet League Two match between Newport County and Shrewsbury Town.",
-      "published_label": "29 December 2026 · 23:13",
-      "published_iso": "2026-12-29T23:13:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Highlights of the Sky Bet League Two match between Newport County and Shrewsbury Town."
-      ]
-    },
-    {
-      "slug": "13628547",
-      "title": "Crewe 1-0 Tranmere",
-      "url": "https://www.skysports.com/football/video/13628547/crewe-1-0-tranmere-league-two-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/acc3a94005a25ac3823f18102828f85cae3f5df37d3cc6c2fe7335f5ffcb56c6_7444132.jpg?20261229231418",
-      "excerpt": "Highlights of the Sky Bet League Two match between Crewe and Tranmere",
-      "published_label": "29 December 2026 · 23:11",
-      "published_iso": "2026-12-29T23:11:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Highlights of the Sky Bet League Two match between Crewe and Tranmere"
-      ]
-    },
-    {
-      "slug": "13628545",
-      "title": "Grimsby 2-1 Oldham",
-      "url": "https://www.skysports.com/football/video/13628545/grimsby-2-1-oldham-league-two-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/3336a7c5a98cea003f7485a756107083f9609edfe9b1c2ff699b187656745835_7444128.jpg?20261229231153",
-      "excerpt": "Highlights of the Sky Bet League Two match between Grimsby Town and Oldham Athletic.",
-      "published_label": "29 December 2026 · 23:09",
-      "published_iso": "2026-12-29T23:09:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Highlights of the Sky Bet League Two match between Grimsby Town and Oldham Athletic."
-      ]
-    },
-    {
-      "slug": "13628544",
-      "title": "Wigan 1-1 Notts County",
-      "url": "https://www.skysports.com/football/video/13628544/wigan-athletic-1-1-notts-county-league-one-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/5f902a2a796e7de0f9526fba8e6edae6959a8eb58233c14778b73c0dae88e379_7444140.jpg?20261229231736",
-      "excerpt": "Highlights of the Sky Bet League One match between Wigan Athletic and Notts County.",
-      "published_label": "29 December 2026 · 23:07",
-      "published_iso": "2026-12-29T23:07:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Highlights of the Sky Bet League One match between Wigan Athletic and Notts County."
-      ]
-    },
-    {
-      "slug": "13626741",
-      "title": "Rulli earns Man City draw with Everton after replacing Donnarumma",
-      "url": "https://www.skysports.com/football/news/13626741/everton-0-0-man-city-geronimo-rulli-justifies-replacing-gianluigi-donnarumma-as-saves-earn-a-point",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-geronimo-rulli-premier-league_7444044.jpg?20261229221416",
-      "excerpt": "Everton were the better team as they drew 0-0 with a lacklustre Manchester City side who had Geronimo Rulli to thank for the point having replaced Gianluigi Donnarumma.",
-      "published_label": "29 December 2026 · 22:15",
-      "published_iso": "2026-12-29T22:15:00+00:00",
-      "byline": "Adam Bate",
-      "body": [
-        "Everton were the better team as they drew 0-0 with a lacklustre Manchester City side who had Geronimo Rulli to thank for the point having replaced Gianluigi Donnarumma.",
-        "Rulli was making his Premier League debut in place of the Italian, who finally paid the price for his poor form by being dropped, and the goalkeeper was City's best player on the night. Everton had lost three in a row but looked like a team full of confidence.",
-        "The point moves David Moyes' side up a place to 13th but Enzo Maresca will be less enthused by a draw that means his City side missed the chance to move within one of Premier League leaders Arsenal. They are three points behind having played a game more. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 No Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "Moyes had responded to the home defeat to Sunderland on Boxing Day by changing five of the line-up, bringing in Charly Alcaraz for his first start of the season as Thierno Barry was benched. The fresh legs helped Everton unsettle City and get the crowd behind them."
-      ]
-    },
-    {
-      "slug": "13621980",
-      "title": "Moylan hat-trick sees Cardiff win at Birmingham in seven-goal epic",
-      "url": "https://www.skysports.com/football/news/13621980/birmingham-3-4-cardiff-jack-moylan-scores-hat-trick-in-thrilling-bluebirds-win",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-efl-championship_7443998.jpg?20261229215139",
-      "excerpt": "Jack Moylan scored a stunning hat-trick as 10-man Cardiff upset Birmingham 4-3 at St Andrew's at Knighthead Park in a Sky Bet Championship thriller.",
-      "published_label": "29 December 2026 · 22:00",
-      "published_iso": "2026-12-29T22:00:00+00:00",
+      "image": "https://e0.365dm.com/25/09/2048x1152/skysports-graphic-transfers_7009869.jpg?20250903091502",
+      "excerpt": "The 2027 January transfer window is looming and these are the key dates you need to know.",
+      "published_label": "18 December 2026 · 10:00",
+      "published_iso": "2026-12-18T10:00:00+00:00",
       "byline": "Sky Sports",
       "body": [
-        "Jack Moylan scored a stunning hat-trick as 10-man Cardiff upset Birmingham 4-3 at St Andrew's at Knighthead Park in a Sky Bet Championship thriller.",
-        "With Real Madrid's former Blues star Jude Bellingham watching on from the stands, Moylan took his tally to the season to 19 goals with a treble in a pulsating game that saw the visitors have Yousef Salech sent off straight after going 3-2 ahead and Birmingham goalkeeper James Beadle score at the death to set up a grandstand finish.",
-        "Moylan thumped in his first after 26 minutes before Tomoki Iwata levelled with a tremendous volley six minutes later.",
-        "Blues controversially had a goal direct from a corner disallowed before Moylan's devastating first-time finish put the visitors ahead at the break."
-      ]
-    },
-    {
-      "slug": "13622376",
-      "title": "Swindon 0-1 Exeter",
-      "url": "https://www.skysports.com/football/news/13622376/swindon-0-1-exeter",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/23/01/2048x1152/skysports-efl-league-one-gholam_6025969.jpg?20230116150021",
-      "excerpt": "Substitute Ethan Sunderland's cool finish decided the West Country derby as Exeter won 1-0 at Swindon.",
-      "published_label": "29 December 2026 · 21:45",
-      "published_iso": "2026-12-29T21:45:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Substitute Ethan Sunderland's cool finish decided the West Country derby as Exeter won 1-0 at Swindon.",
-        "The Grecians broke the deadlock in the 68th minute when Charlie Cummins sent the wing-back racing down the left and he calmly lifted the ball over goalkeeper Connor Ripley into the far corner.",
-        "A slow first half saw Exeter's Luca Woodhouse nod wide at the near post while at the other end Aaron Drinan surged forward and unleashed a low shot which fizzed wide. Watch FREE League One highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺",
-        "After the break, Ollie Clarke hit a grass-cutter from outside the box forcing a save from ex-Town keeper Jack Bycroft."
-      ]
-    },
-    {
-      "slug": "13621974",
-      "title": "QPR strike in stoppage time to deny Swansea",
-      "url": "https://www.skysports.com/football/news/13621974/swansea-2-2-qpr-harvey-vale-nets-in-stoppage-time-to-deny-swans",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-swansea-city_7443945.jpg?20261229212125",
-      "excerpt": "Harvey Vale's stoppage-time equaliser gave QPR a dramatic 2-2 Sky Bet Championship draw at Swansea.",
-      "published_label": "29 December 2026 · 21:45",
-      "published_iso": "2026-12-29T21:45:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Harvey Vale's stoppage-time equaliser gave QPR a dramatic 2-2 Sky Bet Championship draw at Swansea.",
-        "QPR led for 13 first-half minutes before Melker Widell's own goal was cancelled out by Joseph Opuku's seventh of the season.",
-        "The chances piled up for Swansea after the break, and boss Freyr Alexandersson seemed set to celebrate his first home win at the third attempt after Eom Ji-sung's sensational strike seven minutes from time.",
-        "But, in the first minute of added time, Rangers substitute Vale slipped the ball through the legs of advancing goalkeeper Lawrence Vigouroux and over the line, with Stephen Welsh's desperate attempted clearance proving just too late."
-      ]
-    },
-    {
-      "slug": "13621956",
-      "title": "Burnley finally win their first home game of 2026 at the last time of asking",
-      "url": "https://www.skysports.com/football/news/13621956/burnley-1-0-lincoln-clarets-finally-win-their-first-home-game-of-2026-at-the-last-time-of-asking",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-efl-championship_7443994.jpg?20261229214918",
-      "excerpt": "Max Alleyne ended Burnley's 437-day wait for a home league victory as they overcame the sending off of captain Josh Cullen to beat Lincoln 1-0.",
-      "published_label": "29 December 2026 · 21:45",
-      "published_iso": "2026-12-29T21:45:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Max Alleyne ended Burnley's 437-day wait for a home league victory as they overcame the sending off of captain Josh Cullen to beat Lincoln 1-0.",
-        "On-loan Manchester City defender Alleyne, 21, scored his first career league goal in the 66th minute, driving in from the edge of the penalty area after Adam Reach had failed to clear Oliver Sonne's left-wing cross with any conviction.",
-        "It secured Burnley's first league victory at Turf Moor since October 18, 2025 - when Leeds were defeated 2-0 in the Premier League.",
-        "The win had looked unlikely when midfielder Cullen - the subject of reported interest from West Ham, on which Burnley have declined to comment - was dismissed in the 50th minute for two bookings in quick succession."
+        "The 2027 January transfer window is looming and these are the key dates you need to know.",
+        "You can follow all the latest transfer news on the go in the Sky Sports Transfer Centre live blog.",
+        "Looking for dedicated news about your club? Bookmark your Premier League club's page for live updates and transfer developments or track the latest news from the Championship, League One and League Two . For WSL news and Scottish Premiership news , Sky Sports also has you covered. When is the January transfer window in England?",
+        "The winter transfer window opens for Premier League and EFL clubs on Friday January 1."
       ]
     }
   ]
