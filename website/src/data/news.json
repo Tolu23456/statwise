@@ -1,60 +1,61 @@
 {
-  "synced_at": "2026-12-31T01:03:17+00:00",
+  "synced_at": "2026-12-31T09:27:22+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
     {
+      "slug": "13628549",
+      "title": "Papers: Everton and Man Utd keen on Stones",
+      "url": "https://www.skysports.com/football/transfer-paper-talk/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13627820",
+      "title": "What unmissable sporting moments are coming up in 2027?",
+      "url": "https://www.skysports.com/football/news/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13626759",
+      "title": "Liverpool put five past 10-man Villa in astonishing turnaround",
+      "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13628807",
+      "title": "Rangers 3-0 Dundee",
+      "url": "https://www.skysports.com/football/video/13628807/rangers-3-0-dundee-scottish-premiership-highlights",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
       "slug": "13621276",
       "title": "Minsu shines as table-topping Rangers beat Dundee to extend winning run",
       "url": "https://www.skysports.com/football/news/13621276/rangers-3-0-dundee-minsu-kim-scores-twice-as-gers-punish-10-man-dundee-to-earn-11th-consecutive-victory",
       "source": "Sky Sports",
       "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13621263",
-      "title": "Klidje scores winner as Hibs beat St Mirren",
-      "url": "https://www.skysports.com/football/news/13621263/hibs-1-0-st-mirren-thibault-klidje-scores-first-half-winner-for-hibernian-at-easter-road",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-hibernian-thibault_7444789.jpg?20261230221803",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13626519",
-      "title": "Hits and misses: Rashford emerges as Poch's main man",
-      "url": "https://www.skysports.com/football/news/13626519/premier-league-hits-and-misses-marcus-rashford-emerges-as-mauricio-pochettinos-main-man",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13621270",
-      "title": "Reus saves last-gasp penalty as Hearts hold on for point at St Johnstone",
-      "url": "https://www.skysports.com/football/news/13621270/st-johnstone-0-0-hearts-beau-reus-saves-last-gasp-penalty-as-hearts-hold-on-for-point-at-mcdiarmid-park",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-hearts-st-johnstone_7444828.jpg?20261230225246",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13621268",
-      "title": "Kilmarnock off the bottom as Hugill's double sees off Falkirk",
-      "url": "https://www.skysports.com/football/news/13621268/kilmarnock-2-1-falkirk-joe-hugill-scores-twice-in-the-first-half-to-earn-killie-victory-at-rugby-park",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-joe-hugill-kilmarnock_7444812.jpg?20261230223545",
       "excerpt": "",
       "published_label": "",
       "published_iso": "",
@@ -128,6 +129,38 @@
       "published_label": "",
       "published_iso": "",
       "byline": ""
+    },
+    {
+      "slug": "13628842",
+      "title": "Carra still concerned about Liverpool despite Villa recovery",
+      "url": "https://www.skysports.com/football/news/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-liverpool-carragher_7444944.jpg?20261231084156",
+      "excerpt": "Jamie Carragher says he is still worried about Liverpool despite their 5-2 comeback win at Aston Villa .",
+      "published_label": "31 December 2026 · 09:10",
+      "published_iso": "2026-12-31T09:10:00+00:00",
+      "byline": "Jamie Carragher",
+      "body": [
+        "Jamie Carragher says he is still worried about Liverpool despite their 5-2 comeback win at Aston Villa .",
+        "Villa stormed into an early two-goal lead, before Tyrone Mings was sent off for a dangerous challenge on Alexis Mac Allister.",
+        "The centre-back was initially handed a yellow card, but the Video Assistant Referee intervened to suggest an onfield review, which led to referee Andy Madley deciding that it was serious foul play. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 No Sky? Get Sky Sports or stream with no contract on NOW 📺",
+        "Trey Nyoni, Mac Allister, Federico Chiesa, Lewis Koumas and Florian Wirtz then scored to secure all three points for the Reds."
+      ]
+    },
+    {
+      "slug": "13628813",
+      "title": "The biggest VAR controversies of the 2026/27 Premier League season so far",
+      "url": "https://www.skysports.com/football/video/13628813/the-most-contentious-var-decisions-of-the-2026-2027-premier-league-season-so-far",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-var-premier-league_7444882.jpg?20261231002439",
+      "excerpt": "With the 2026 calendar year drawing to a close, we look back at the biggest and most controversial VAR decisions of the 2026/27 Premier League season so far.",
+      "published_label": "31 December 2026 · 08:00",
+      "published_iso": "2026-12-31T08:00:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "With the 2026 calendar year drawing to a close, we look back at the biggest and most controversial VAR decisions of the 2026/27 Premier League season so far."
+      ]
     },
     {
       "slug": "13628812",
@@ -220,6 +253,23 @@
       ]
     },
     {
+      "slug": "13626519",
+      "title": "Hits and misses: Rashford emerges as Poch's main man",
+      "url": "https://www.skysports.com/football/news/13626519/premier-league-hits-and-misses-marcus-rashford-emerges-as-mauricio-pochettinos-main-man",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-marcus-rashford-manchester-united_7444537.jpg?20261230193644",
+      "excerpt": "Mauricio Pochettino left his press conference after beating Sunderland by wishing all journalists \"health, peace and love\" for the New Year - before amending his sentence to preface \"after three points\". The change in mood is palpable.",
+      "published_label": "30 December 2026 · 23:00",
+      "published_iso": "2026-12-30T23:00:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Mauricio Pochettino left his press conference after beating Sunderland by wishing all journalists \"health, peace and love\" for the New Year - before amending his sentence to preface \"after three points\". The change in mood is palpable.",
+        "His side have actually collected six points in the last three days without conceding a single goal, the only team since Christmas Day to do so. Quite the turnaround from the Premier League's basement club.",
+        "It's taken six weeks, but Pochettino's stamp on this side is becoming clearer. His impact on the structure of the team, it's organisation out of possession and confidence with the ball has been apparent in back-to-back wins over Nottingham Forest and Sunderland. Man Utd 2-0 Sunderland - Match report and highlights As it happened | Teams | Stats",
+        "And there have been personnel wins, too. Marcus Rashford has resurfaced. Kobbie Mainoo is beginning to look like a class act again. And the back four Gary Neville previously dubbed \"the worst in Manchester United history\" are starting to resemble some sort of coherent unit."
+      ]
+    },
+    {
       "slug": "13628779",
       "title": "O'Neill provides Nygren update after Celtic win",
       "url": "https://www.skysports.com/football/video/13628779/martin-oneill-celtic-boss-praises-resilience-and-provides-benjamin-nygren-update",
@@ -232,6 +282,89 @@
       "kind": "video",
       "body": [
         "Martin O’Neill on Celtic’s 2-1 win at Dundee Utd, while also providing an update on Benjamin Nygren"
+      ]
+    },
+    {
+      "slug": "13628757",
+      "title": "Newcastle let two-goal lead slip and Burn sees red in draw with Forest",
+      "url": "https://www.skysports.com/football/video/13628757/newcastle-2-2-nottm-forest-premier-league-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-notts_7444697.jpg?20261230213109",
+      "excerpt": "FREE TO WATCH: Highlights from Newcastle’s match against Nottingham Forest in the Premier League.",
+      "published_label": "30 December 2026 · 22:02",
+      "published_iso": "2026-12-30T22:02:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "FREE TO WATCH: Highlights from Newcastle’s match against Nottingham Forest in the Premier League."
+      ]
+    },
+    {
+      "slug": "13621270",
+      "title": "Reus saves last-gasp penalty as Hearts hold on for point at St Johnstone",
+      "url": "https://www.skysports.com/football/news/13621270/st-johnstone-0-0-hearts-beau-reus-saves-last-gasp-penalty-as-hearts-hold-on-for-point-at-mcdiarmid-park",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-hearts-st-johnstone_7444828.jpg?20261230225246",
+      "excerpt": "Hearts goalkeeper Beau Reus made a late penalty save to deny St Johnstone's Josh Campbell in a 0-0 draw at McDiarmid Park.",
+      "published_label": "30 December 2026 · 21:35",
+      "published_iso": "2026-12-30T21:35:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Hearts goalkeeper Beau Reus made a late penalty save to deny St Johnstone's Josh Campbell in a 0-0 draw at McDiarmid Park.",
+        "The third-placed Jambos failed to score in a William Hill Premiership match for the first time this season on a frustrating night in Perth.",
+        "But in the end the league's most prolific side were indebted to their keeper for getting away with a point after he pushed away on-loan Hibernian midfielder Campbell's 83rd-minute spot-kick to make it seven clean sheets in his last 11 matches in all competitions. Teams | Stats Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract",
+        "Saints boss Simo Valakari made three changes to the side that started Saturday's 3-2 defeat by Aberdeen, with former Hearts midfielder Macaulay Tait - making his first league start - Dan Finlayson and Reece McAlear all added."
+      ]
+    },
+    {
+      "slug": "13621263",
+      "title": "Klidje scores winner as Hibs beat St Mirren",
+      "url": "https://www.skysports.com/football/news/13621263/hibs-1-0-st-mirren-thibault-klidje-scores-first-half-winner-for-hibernian-at-easter-road",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-hibernian-thibault_7444789.jpg?20261230221803",
+      "excerpt": "Hibs striker Thibault Klidje's early strike was enough to see off St Mirren in a 1-0 win and hand the hosts a much-needed victory in a congested battle at the Scottish Premiership basement.",
+      "published_label": "30 December 2026 · 21:35",
+      "published_iso": "2026-12-30T21:35:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Hibs striker Thibault Klidje's early strike was enough to see off St Mirren in a 1-0 win and hand the hosts a much-needed victory in a congested battle at the Scottish Premiership basement.",
+        "Klidje's goal was a welcome ending to a tumultuous day at Easter Road after sporting director Malky Mackay departed on Wednesday morning in a revamp of the club's recruitment department.",
+        "The Togo international - the club's record signing - finished up a counter-attacking move in the 10th minute to grab only his fifth league goal. Teams | Stats Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract",
+        "Klidje's recall to the Hibs team was the only alteration to the side that lost the Edinburgh derby at Hearts on Sunday. St Mirren added Ryan Carr and Nikolas Agrafiotis to their starting line-up following a Boxing Day defeat at Dundee."
+      ]
+    },
+    {
+      "slug": "13621268",
+      "title": "Kilmarnock off the bottom as Hugill's double sees off Falkirk",
+      "url": "https://www.skysports.com/football/news/13621268/kilmarnock-2-1-falkirk-joe-hugill-scores-twice-in-the-first-half-to-earn-killie-victory-at-rugby-park",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-joe-hugill-kilmarnock_7444812.jpg?20261230223545",
+      "excerpt": "Joe Hugill struck twice to lift Kilmarnock off the foot of the Scottish Premiership table with a 2-1 victory over Falkirk at Rugby Park.",
+      "published_label": "30 December 2026 · 21:35",
+      "published_iso": "2026-12-30T21:35:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Joe Hugill struck twice to lift Kilmarnock off the foot of the Scottish Premiership table with a 2-1 victory over Falkirk at Rugby Park.",
+        "The Killie top scorer bounced back from having an early goal ruled out by finding the net twice more before the interval.",
+        "Ben Parkinson pulled one back for the Bairns in the 83rd minute after latching on to Deniss Melniks' perfect delivery, but the hosts held on.",
+        "And in recording their second victory in three home matches under new boss David Gray, Killie moved above St Mirren on goal difference at the foot of a congested table in which just two points separate seven sides. Teams | Stats Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract"
+      ]
+    },
+    {
+      "slug": "13621272",
+      "title": "Duran at the double as Celtic remain in touch at the top",
+      "url": "https://www.skysports.com/football/news/13621272/dundee-united-1-2-celtic-camilo-durans-double-keeps-hoops-in-touching-distance-of-rangers-in-premiership-title-race",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-duran-camilo-celtic_7444732.jpg?20261230215030",
+      "excerpt": "Camilo Duran scored twice against Dundee United to earn Celtic a 2-1 win and ensure they lost no more ground on Rangers ahead of their trip to Ibrox.",
+      "published_label": "30 December 2026 · 21:35",
+      "published_iso": "2026-12-30T21:35:00+00:00",
+      "byline": "Alison Conroy",
+      "body": [
+        "Camilo Duran scored twice against Dundee United to earn Celtic a 2-1 win and ensure they lost no more ground on Rangers ahead of their trip to Ibrox.",
+        "Duran netted either side of Bert Esselink's equaliser at Tannadice as Celtic stayed four points behind the Scottish Premiership leaders before Sunday's derby, live on Sky Sports.",
+        "The Colombian headed home the opener and Celtic dominated before Dutch defender Esselink scored his second goal in as many games three minutes before the interval. As it happened | Teams | Stats Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract",
+        "The Colombian headed home the opener and Celtic dominated before Dutch defender Esselink scored his second goal in as many games three minutes before the interval."
       ]
     },
     {
@@ -610,128 +743,6 @@
         "On-loan Manchester City defender Alleyne, 21, scored his first career league goal in the 66th minute, driving in from the edge of the penalty area after Adam Reach had failed to clear Oliver Sonne's left-wing cross with any conviction.",
         "It secured Burnley's first league victory at Turf Moor since October 18, 2025 - when Leeds were defeated 2-0 in the Premier League.",
         "The win had looked unlikely when midfielder Cullen - the subject of reported interest from West Ham, on which Burnley have declined to comment - was dismissed in the 50th minute for two bookings in quick succession."
-      ]
-    },
-    {
-      "slug": "13628444",
-      "title": "Bottom side Preston stun West Brom with six-goal thrashing",
-      "url": "https://www.skysports.com/football/news/13628444/west-brom-0-6-preston-baggies-stunned-as-north-end-romp-to-victory",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-preston-north-end_7444015.jpg?20261229215710",
-      "excerpt": "Preston turned the form book on its head to thrash West Brom 6-0 in the Sky Bet Championship at The Hawthorns.",
-      "published_label": "29 December 2026 · 21:30",
-      "published_iso": "2026-12-29T21:30:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Preston turned the form book on its head to thrash West Brom 6-0 in the Sky Bet Championship at The Hawthorns.",
-        "Graham Alexander's side, who started the game at the bottom of the table, stunned promotion-chasing Albion with four unanswered goals before half-time.",
-        "Preston dominated as they made it five matches unbeaten away and clinched a first clean sheet in seven to condemn West Brom to only their second defeat in 15 games.",
-        "Chances came early for the visitors, with Andrew Moran's deflected volley from the edge of the box forcing goalkeeper Max O'Leary to palm the ball upwards after Albion half-cleared the second corner."
-      ]
-    },
-    {
-      "slug": "13628427",
-      "title": "Poor cross or intentional?! Dewsbury-Hall hits crossbar with big Everton chance",
-      "url": "https://www.skysports.com/football/video/13628427/post-k-dewsbury-hall-everton-0-0-manchester-city",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-everton-man-city_7443930.jpg?20261229210541",
-      "excerpt": "Kiernan Dewsbury-Hall hits the crossbar in Everton's Premier League clash with Manchester City.",
-      "published_label": "29 December 2026 · 21:04",
-      "published_iso": "2026-12-29T21:04:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Kiernan Dewsbury-Hall hits the crossbar in Everton's Premier League clash with Manchester City."
-      ]
-    },
-    {
-      "slug": "13628425",
-      "title": "Wow! Rulli fumbles then makes INCREDIBLE save to deny Everton",
-      "url": "https://www.skysports.com/football/video/13628425/save-g-rulli-28-everton-0-0-manchester-city",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-man-city-everton_7443923.jpg?20261229205517",
-      "excerpt": "Geronimo Rulli makes a double save in Manchester City's Premier League clash with Everton.",
-      "published_label": "29 December 2026 · 20:50",
-      "published_iso": "2026-12-29T20:50:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Geronimo Rulli makes a double save in Manchester City's Premier League clash with Everton."
-      ]
-    },
-    {
-      "slug": "13628424",
-      "title": "'Only he knows how he's missed!' - HUGE Spurs chance as Marmoush hits crossbar",
-      "url": "https://www.skysports.com/football/video/13628424/post-o-marmoush-57-tottenham-hotspur-1-1-brighton",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-spurs-brighton_7443919.jpg?20261229205202",
-      "excerpt": "Omar Marmoush hits the crossbar in Tottenham's Premier League clash with Brighton.",
-      "published_label": "29 December 2026 · 20:47",
-      "published_iso": "2026-12-29T20:47:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Omar Marmoush hits the crossbar in Tottenham's Premier League clash with Brighton."
-      ]
-    },
-    {
-      "slug": "13628422",
-      "title": "'What a way to equalise!' Iwata produces thunderous volley against Cardiff!",
-      "url": "https://www.skysports.com/football/video/13628422/tomoki-iwata-scores-a-stunning-volley-to-equalise-for-birmingham-against-cardiff",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-tomoki-goal_7443911.jpg?20261229204143",
-      "excerpt": "Tomoki Iwata fires home a thunderous volley to bring Birmingham City level against Cardiff City.",
-      "published_label": "29 December 2026 · 20:36",
-      "published_iso": "2026-12-29T20:36:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Tomoki Iwata fires home a thunderous volley to bring Birmingham City level against Cardiff City."
-      ]
-    },
-    {
-      "slug": "13628416",
-      "title": "'Peach of a header!' - Elvedi makes it THREE for Leeds at Hull",
-      "url": "https://www.skysports.com/football/video/13628416/goal-n-elvedi-40-hull-0-3-leeds",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-premier-league_7443894.jpg?20261229202312",
-      "excerpt": "Nico Elvedi's header puts Leeds 3-0 against Hull before the break.",
-      "published_label": "29 December 2026 · 20:14",
-      "published_iso": "2026-12-29T20:14:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Nico Elvedi's header puts Leeds 3-0 against Hull before the break."
-      ]
-    },
-    {
-      "slug": "13628414",
-      "title": "Kostoulas volleys stunning Brighton leveller as Spurs players fume at ref",
-      "url": "https://www.skysports.com/football/video/13628414/goal-c-kostoulas-33-tottenham-hotspur-1-1-brighton",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-spurs-brighton_7443880.jpg?20261229201109",
-      "excerpt": "Charalampos Kostoulas scored the equaliser for Brighton in their Premier League clash with Tottenham, but Spurs players insisted the free-kick was taken too early.",
-      "published_label": "29 December 2026 · 20:09",
-      "published_iso": "2026-12-29T20:09:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Charalampos Kostoulas scored the equaliser for Brighton in their Premier League clash with Tottenham, but Spurs players insisted the free-kick was taken too early."
-      ]
-    },
-    {
-      "slug": "13628407",
-      "title": "'That is redemption!' - Marmoush fires Spurs ahead inside FOUR minutes!",
-      "url": "https://www.skysports.com/football/video/13628407/goal-o-marmoush-4-tottenham-hotspur-1-0-brighton",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-spurs-brighton_7443902.jpg?20261229203246",
-      "excerpt": "Omar Marmoush fires Tottenham in front inside four minutes in their Premier League clash with Brighton.",
-      "published_label": "29 December 2026 · 19:38",
-      "published_iso": "2026-12-29T19:38:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Omar Marmoush fires Tottenham in front inside four minutes in their Premier League clash with Brighton."
       ]
     }
   ]
