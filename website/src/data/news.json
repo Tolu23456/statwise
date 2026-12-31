@@ -1,10 +1,65 @@
 {
-  "synced_at": "2026-12-30T19:32:47+00:00",
+  "synced_at": "2026-12-31T01:03:17+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13621276",
+      "title": "Minsu shines as table-topping Rangers beat Dundee to extend winning run",
+      "url": "https://www.skysports.com/football/news/13621276/rangers-3-0-dundee-minsu-kim-scores-twice-as-gers-punish-10-man-dundee-to-earn-11th-consecutive-victory",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13621263",
+      "title": "Klidje scores winner as Hibs beat St Mirren",
+      "url": "https://www.skysports.com/football/news/13621263/hibs-1-0-st-mirren-thibault-klidje-scores-first-half-winner-for-hibernian-at-easter-road",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/768x432/skysports-hibernian-thibault_7444789.jpg?20261230221803",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13626519",
+      "title": "Hits and misses: Rashford emerges as Poch's main man",
+      "url": "https://www.skysports.com/football/news/13626519/premier-league-hits-and-misses-marcus-rashford-emerges-as-mauricio-pochettinos-main-man",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13621270",
+      "title": "Reus saves last-gasp penalty as Hearts hold on for point at St Johnstone",
+      "url": "https://www.skysports.com/football/news/13621270/st-johnstone-0-0-hearts-beau-reus-saves-last-gasp-penalty-as-hearts-hold-on-for-point-at-mcdiarmid-park",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/768x432/skysports-hearts-st-johnstone_7444828.jpg?20261230225246",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
+    {
+      "slug": "13621268",
+      "title": "Kilmarnock off the bottom as Hugill's double sees off Falkirk",
+      "url": "https://www.skysports.com/football/news/13621268/kilmarnock-2-1-falkirk-joe-hugill-scores-twice-in-the-first-half-to-earn-killie-victory-at-rugby-park",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/768x432/skysports-joe-hugill-kilmarnock_7444812.jpg?20261230223545",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": ""
+    },
     {
       "slug": "13621978",
       "title": "Wolves drop out of top two after draw at Watford",
@@ -73,6 +128,128 @@
       "published_label": "",
       "published_iso": "",
       "byline": ""
+    },
+    {
+      "slug": "13628812",
+      "title": "Hibernian 1-0 St Mirren",
+      "url": "https://www.skysports.com/football/video/13628812/hibernian-1-0-st-mirren-scottish-premiership-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/06215fd4aedfd3d743aef6b34f070106c9b9c0e9b3d857339fc3127b86c67668_7444887.jpg?20261231003320",
+      "excerpt": "Watch highlights from Scottish Premiership match between Hibernian and St Mirren",
+      "published_label": "31 December 2026 · 00:25",
+      "published_iso": "2026-12-31T00:25:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Watch highlights from Scottish Premiership match between Hibernian and St Mirren"
+      ]
+    },
+    {
+      "slug": "13628809",
+      "title": "Kilmarnock 2-1 Falkirk",
+      "url": "https://www.skysports.com/football/video/13628809/kilmarnock-2-1-falkirk-scottish-premiership-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/23dc35421779b5c8a2e831c8308852812c217beb834143e020aba0cbbb2d3ee5_7444881.jpg?20261231002250",
+      "excerpt": "Watch Premiership highlights from Scottish Premiership match between Kilmarnock and Falkirk",
+      "published_label": "31 December 2026 · 00:21",
+      "published_iso": "2026-12-31T00:21:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Watch Premiership highlights from Scottish Premiership match between Kilmarnock and Falkirk"
+      ]
+    },
+    {
+      "slug": "13628811",
+      "title": "St Johnstone 0-0 Hearts",
+      "url": "https://www.skysports.com/football/video/13628811/st-johnstone-0-0-hearts-scottish-premiership-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/d2915d524d4284a5c2188d420b6e2e6c68f9fd6c06ac72159e162de5b6d8cf0f_7444889.jpg?20261231005945",
+      "excerpt": "Watch highlights from the Scottish Premiership match between St Johnstone and Hearts.",
+      "published_label": "31 December 2026 · 00:18",
+      "published_iso": "2026-12-31T00:18:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Watch highlights from the Scottish Premiership match between St Johnstone and Hearts."
+      ]
+    },
+    {
+      "slug": "13628810",
+      "title": "Dundee United 1-2 Celtic",
+      "url": "https://www.skysports.com/football/video/13628810/dundee-united-1-2-celtic-scottish-premiership-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/07cadc3d1cc16e48c1b922dfacb926112b4e2ad2315b44b0b9bc91c3fc5b0eb4_7444888.jpg?20261231005658",
+      "excerpt": "Watch the highlights between Dundee United and Celtic",
+      "published_label": "31 December 2026 · 00:15",
+      "published_iso": "2026-12-31T00:15:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Watch the highlights between Dundee United and Celtic"
+      ]
+    },
+    {
+      "slug": "13628804",
+      "title": "Aberdeen 1-1 Motherwell",
+      "url": "https://www.skysports.com/football/video/13628804/aberdeen-1-1-motherwell-scottish-premiership-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/fefa12ca9143d37a68834f67e48f29f286a4416a8da841c39f54393605e45c2d_7444874.jpg?20261231000627",
+      "excerpt": "Watch the highlights from the Scottish Premiership match between Aberdeen and Motherwell.",
+      "published_label": "31 December 2026 · 00:10",
+      "published_iso": "2026-12-31T00:10:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Watch the highlights from the Scottish Premiership match between Aberdeen and Motherwell."
+      ]
+    },
+    {
+      "slug": "13628796",
+      "title": "Confusion at Ibrox! Dundee goalkeeper dismissed after drop-ball incident!",
+      "url": "https://www.skysports.com/football/video/13628796/rangers-vs-dundee-confusion-at-ibrox-dundee-goalkeeper-owen-goodman-dismissed-after-drop-ball-incident",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-dundee_7444845.jpg?20261230230734",
+      "excerpt": "Dundee's goalkeeper Owen Goodman was dismissed after this drop-ball incident in the game against Rangers.",
+      "published_label": "31 December 2026 · 00:00",
+      "published_iso": "2026-12-31T00:00:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Dundee's goalkeeper Owen Goodman was dismissed after this drop-ball incident in the game against Rangers."
+      ]
+    },
+    {
+      "slug": "13628779",
+      "title": "O'Neill provides Nygren update after Celtic win",
+      "url": "https://www.skysports.com/football/video/13628779/martin-oneill-celtic-boss-praises-resilience-and-provides-benjamin-nygren-update",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/10/2048x1152/skysports-martin-celtic-oneill_7372246.jpg?20261009152357",
+      "excerpt": "Martin O’Neill on Celtic’s 2-1 win at Dundee Utd, while also providing an update on Benjamin Nygren",
+      "published_label": "30 December 2026 · 22:28",
+      "published_iso": "2026-12-30T22:28:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Martin O’Neill on Celtic’s 2-1 win at Dundee Utd, while also providing an update on Benjamin Nygren"
+      ]
+    },
+    {
+      "slug": "13621259",
+      "title": "Motherwell hold off Aberdeen after Fadinger red card to earn a point",
+      "url": "https://www.skysports.com/football/news/13621259/aberdeen-1-1-motherwell-lukas-fadinger-scores-before-being-sent-off-as-motherwell-hang-on-for-a-point-at-aberdeen",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-lukas-fadinger-aberdeen_7444844.jpg?20261230230357",
+      "excerpt": "Aberdeen failed to make their extra man count as Motherwell held on to claim a battling point in a scrappy 1-1 Scottish Premiership draw at Pittodrie.",
+      "published_label": "30 December 2026 · 21:35",
+      "published_iso": "2026-12-30T21:35:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Aberdeen failed to make their extra man count as Motherwell held on to claim a battling point in a scrappy 1-1 Scottish Premiership draw at Pittodrie.",
+        "Lukas Fadinger fired the Steelmen in front early on before he was sent off soon after for conceding a penalty, which Kevin Nisbet duly dispatched.",
+        "The Dons went on to dominate possession but they struggled to trouble Alex Paulsen as the teams shared the points, which denied both a return to the top six. Teams | Stats Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract",
+        "Motherwell were quick out of the blocks and Alex Lowry twice went close in the opening minutes before Tawanda Maswanhise tested Marius Muller with a curling effort from the edge of the penalty area."
+      ]
     },
     {
       "slug": "13628669",
@@ -177,8 +354,8 @@
       "source": "SportyTrader",
       "image": "https://static.sportytrader.com/images/news/darts/2027-world-championship-r3-recap.webp",
       "excerpt": "Aston Villa and Liverpool renew their rivalry at Villa Park on Matchday 18 of the Premier League, with both sides chasing a place in the top four as they look to finish 2",
-      "published_label": "30 December 2026 · 05:00",
-      "published_iso": "2026-12-30T05:00:00+00:00",
+      "published_label": "30 December 2026 · 06:00",
+      "published_iso": "2026-12-30T06:00:00+00:00",
       "byline": "Thobelani Moyo"
     },
     {
@@ -555,199 +732,6 @@
       "kind": "video",
       "body": [
         "Omar Marmoush fires Tottenham in front inside four minutes in their Premier League clash with Brighton."
-      ]
-    },
-    {
-      "slug": "13628304",
-      "title": "Martinez returns to Man Utd training but De Ligt, Cunha and Mount miss out",
-      "url": "https://www.skysports.com/football/video/13628304/manchester-utd-latest-lisandro-martinez-returns-to-training-ahead-of-sunderland-clash",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-manchester-utd-lisandro_7443625.jpg?20261229115646",
-      "excerpt": "Sky Sports' Danyal Khan is at Manchester United training where Lisandro Martínez returns, but there are a number of notable absentees.",
-      "published_label": "29 December 2026 · 11:52",
-      "published_iso": "2026-12-29T11:52:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Sky Sports' Danyal Khan is at Manchester United training where Lisandro Martínez returns, but there are a number of notable absentees."
-      ]
-    },
-    {
-      "slug": "13628300",
-      "title": "'I understand the frustrations' - Arbeloa vows to turn Fulham form around",
-      "url": "https://www.skysports.com/football/video/13628300/fulham-latest-alvaro-arbeloa-vows-to-turn-relegation-form-around",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-alvaro-arbeloa-fulham_7443604.jpg?20261229112259",
-      "excerpt": "Fulham head coach Alvaro Arbeloa says he and the club are 'on the same page' and has vowed to turn their current form around.",
-      "published_label": "29 December 2026 · 11:17",
-      "published_iso": "2026-12-29T11:17:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Fulham head coach Alvaro Arbeloa says he and the club are 'on the same page' and has vowed to turn their current form around."
-      ]
-    },
-    {
-      "slug": "13628292",
-      "title": "'A safe pair of hands' - O'Hara backs Moyes to turn Everton form around",
-      "url": "https://www.skysports.com/football/video/13628292/everton-latest-jamie-ohara-believes-david-moyes-can-turn-form-around",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-david-moyes-jamie_7443579.jpg?20261229105606",
-      "excerpt": "Jamie O'Hara tells Sky Sports FC that although Everton are in a poor run of form, they should stick with David Moyes to steer them through the difficult times.",
-      "published_label": "29 December 2026 · 10:46",
-      "published_iso": "2026-12-29T10:46:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Jamie O'Hara tells Sky Sports FC that although Everton are in a poor run of form, they should stick with David Moyes to steer them through the difficult times."
-      ]
-    },
-    {
-      "slug": "13628285",
-      "title": "'It's a kick in the teeth' - O'Hara says De Zerbi comments about Marmoush are 'tough love'",
-      "url": "https://www.skysports.com/football/video/13628285/spurs-latest-jamie-ohara-calls-roberto-de-zerbi-comments-about-omar-marmoush-a-kick-in-the-teeth",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-omar-marmoush-tottenham_7443554.jpg?20261229102336",
-      "excerpt": "Jamie O'Hara has described Roberto De Zerbi's comments about Tottenham's Omar Marmoush as a 'kick in the teeth'.",
-      "published_label": "29 December 2026 · 10:15",
-      "published_iso": "2026-12-29T10:15:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Jamie O'Hara has described Roberto De Zerbi's comments about Tottenham's Omar Marmoush as a 'kick in the teeth'."
-      ]
-    },
-    {
-      "slug": "13628275",
-      "title": "From shock cup exits, to the reopening of 'Sandpapergate'! - What's the biggest plot twist of 2026?",
-      "url": "https://www.skysports.com/football/video/13628275/what-is-the-biggest-sporting-plot-twist-of-2026",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/sky-sports-plot-twists-explainer_7443607.jpg?20261229113147",
-      "excerpt": "From shocking domestic cup exits, to the reopening of one of cricket's biggest ever scandals, what is the biggest sporting plot twist of 2026? Sky Sports' William Bitibiri takes a closer look!",
-      "published_label": "29 December 2026 · 09:41",
-      "published_iso": "2026-12-29T09:41:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "From shocking domestic cup exits, to the reopening of one of cricket's biggest ever scandals, what is the biggest sporting plot twist of 2026? Sky Sports' William Bitibiri takes a closer look!"
-      ]
-    },
-    {
-      "slug": "southampton-vs-west-ham-spygate-sackings-and-35-point-purgatory",
-      "title": "Southampton vs West Ham: Spygate, Sackings, and 35-Point Purgatory",
-      "url": "https://www.sportytrader.com/en/news/southampton-vs-west-ham-spygate-sackings-and-35-point-purgatory/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/football/2027/spurs-vs-brighton-md18.webp",
-      "excerpt": "West Ham have burned through four managers in two years. Southampton are carrying a four-point deduction for spying on opponents. Both sit on 35 points, outside the play-",
-      "published_label": "29 December 2026 · 06:00",
-      "published_iso": "2026-12-29T06:00:00+00:00",
-      "byline": "Geoffrey Ejiga"
-    },
-    {
-      "slug": "tottenham-vs-brighton-premier-league-de-zerbi-first-clash-former-club",
-      "title": "Tottenham vs Brighton: “No Regrets” - De Zerbi On First Clash Against",
-      "url": "https://www.sportytrader.com/en-gb/news/tottenham-vs-brighton-premier-league-de-zerbi-first-clash-former-club/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/cricket/ind-vs-sl-3rd-t20i-sooryavanshi.webp",
-      "excerpt": "Roberto De Zerbi has insisted he has “no regrets” about his Brighton & Hove Albion departure as he prepares to go head-to-head with his former employers - who are absolut",
-      "published_label": "29 December 2026 · 03:15",
-      "published_iso": "2026-12-29T03:15:00+00:00",
-      "byline": "Devesh Jaganath"
-    },
-    {
-      "slug": "13628206",
-      "title": "Papers: Cherki considering his Man City future",
-      "url": "https://www.skysports.com/football/transfer-paper-talk/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/08/2048x1152/skysports-paper-talk-football_7317647.jpg?20260809160824",
-      "excerpt": "The top stories and transfer rumours from Tuesday's newspapers... TRANSFERS",
-      "published_label": "28 December 2026 · 22:15",
-      "published_iso": "2026-12-28T22:15:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "The top stories and transfer rumours from Tuesday's newspapers... TRANSFERS",
-        "Rayan Cherki is starting to think about his future being beyond Manchester City after losing his place in the team - L'Equipe",
-        "Fulham have targeted Vitor Pereira as their new head coach with Alvaro Arbeloa on a knife edge at Craven Cottage - The Times",
-        "Everton are ready to trigger the £29m release clause for Espanyol striker Roberto Fernandez - The Times Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW"
-      ]
-    },
-    {
-      "slug": "13628200",
-      "title": "'I live in the moment' - Ronaldo coy on future as forward nears 1000 goal record",
-      "url": "https://www.skysports.com/football/video/13628200/i-live-in-the-moment-cristiano-ronaldo-coy-on-future-as-al-nassr-forward-nears-1000-goal-milestone",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-ronaldo-football_7443317.jpg?20261228204126",
-      "excerpt": "Speaking at the Globe Soccer Awards, Cristiano Ronaldo says he is uncertain about his future, as the Portuguese forward edges closer to the 1000 goal milestone.",
-      "published_label": "28 December 2026 · 20:33",
-      "published_iso": "2026-12-28T20:33:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Speaking at the Globe Soccer Awards, Cristiano Ronaldo says he is uncertain about his future, as the Portuguese forward edges closer to the 1000 goal milestone."
-      ]
-    },
-    {
-      "slug": "13628184",
-      "title": "Who got the better centre back deal? Van Hecke vs Vuskovic's analysed",
-      "url": "https://www.skysports.com/football/video/13628184/who-got-the-better-centre-back-deal-jan-paul-van-hecke-vs-luka-vuskovics-analysed",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-vuskovic-van-hecke_7443286.jpg?20261228183152",
-      "excerpt": "Ahead of their sides' clash, Sky Sports break down the performances from Jan Paul Van Hecke and Luka Vuskovic for Spurs and Brighton respectively.",
-      "published_label": "28 December 2026 · 18:26",
-      "published_iso": "2026-12-28T18:26:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Ahead of their sides' clash, Sky Sports break down the performances from Jan Paul Van Hecke and Luka Vuskovic for Spurs and Brighton respectively."
-      ]
-    },
-    {
-      "slug": "13627892",
-      "title": "PL Predictions: How will your team fare this midweek?",
-      "url": "https://www.skysports.com/football/news/13627892/premier-league-predictions-and-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/10/2048x1152/skysports-premier-league-predictions_7385438.jpg?20261024123906",
-      "excerpt": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no con…",
-      "published_label": "28 December 2026 · 18:00",
-      "published_iso": "2026-12-28T18:00:00+00:00",
-      "byline": "Lewis Jones",
-      "body": [
-        "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League . Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺 Play our NEW Premier League predictor! Hull vs Leeds, Tuesday 7.30pm, live on Sky Sports",
-        "Konstantinos Tzolakis is fast becoming a friend of this column. The Hull goalkeeper did the business for us against Liverpool in the saves market and I see little reason to desert him, especially with the 7/4 available with Sky Bet for him to make five or more saves against Leeds.",
-        "Not only has Tzolakis made the most saves of any Premier League goalkeeper this season (74), he's also operating at a league-high save percentage of 81.3 per cent.",
-        "Hull's willingness to soak up pressure and concede shots makes him a particularly attractive betting proposition against teams that struggle to convert their chances."
-      ]
-    },
-    {
-      "slug": "13628176",
-      "title": "Should players be sent off for feigning injury?",
-      "url": "https://www.skysports.com/football/news/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-mount-man-utd_7443265.jpg?20261228175038",
-      "excerpt": "After a spicy encounter between Manchester United and Nottingham Forest, is it time for red cards to be handed out for players trying to feign injury?",
-      "published_label": "28 December 2026 · 17:48",
-      "published_iso": "2026-12-28T17:48:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "After a spicy encounter between Manchester United and Nottingham Forest, is it time for red cards to be handed out for players trying to feign injury?",
-        "At Old Trafford on Sunday, United's Mason Mount and Forest's Ousmane Diomande were involved in two incidents that brought the controversy of 'play-acting' into the spotlight. Ref Watch: Should Havertz have been penalised for handball? Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "In the first half, Mount went down holding his back after minimal contact off-the-ball from Diomande, in an apparent attempt to get the Forest defender sent off for violent conduct.",
-        "There was another flashpoint later on in the game. This time, Diomande was the culprit - going down holding his face after an altercation with Harry Maguire. Again, there was minimal to no contact between Maguire and the defender's face."
-      ]
-    },
-    {
-      "slug": "13628165",
-      "title": "'That's phenomenal!' - Does this stat prove how 'vital' Bruno is for Man Utd?",
-      "url": "https://www.skysports.com/football/video/13628165/thats-phenomenal-does-this-stat-prove-how-vital-bruno-fernandes-is-for-manchester-united-this-season",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-bruno-fernandes_7443258.jpg?20261228174253",
-      "excerpt": "Speaking on The Premier League Show, Warren Barton reacts to a stat related to Bruno Fernandes, which might highlight how 'vital' the Portuguese midfielder is to Manchester United.",
-      "published_label": "28 December 2026 · 17:15",
-      "published_iso": "2026-12-28T17:15:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Speaking on The Premier League Show, Warren Barton reacts to a stat related to Bruno Fernandes, which might highlight how 'vital' the Portuguese midfielder is to Manchester United."
       ]
     }
   ]
