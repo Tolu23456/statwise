@@ -1,10 +1,34 @@
 {
-  "synced_at": "2027-01-01T16:42:28+00:00",
+  "synced_at": "2027-01-01T23:38:43+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
+    {
+      "slug": "13629225",
+      "title": "IT'S THREE! Calvert-Lewin scores against former club Everton",
+      "url": "https://www.skysports.com/football/video/13629225/goal-d-calvert-lewin-45-leeds-3-0-everton",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
+    {
+      "slug": "13629221",
+      "title": "Longstaff STUNNER doubles Leeds' lead over Everton",
+      "url": "https://www.skysports.com/football/video/13629221/goal-s-longstaff-24-leeds-2-0-everton",
+      "source": "Sky Sports",
+      "image": "",
+      "excerpt": "",
+      "published_label": "",
+      "published_iso": "",
+      "byline": "",
+      "kind": "video"
+    },
     {
       "slug": "13629097",
       "title": "Castellanos puts West Ham in front at Bristol City",
@@ -51,6 +75,134 @@
       "published_iso": "",
       "byline": "",
       "kind": "video"
+    },
+    {
+      "slug": "13629242",
+      "title": "Calvert-Lewin: Scoring against Everton was about more than football",
+      "url": "https://www.skysports.com/football/news/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/27/01/2048x1152/skysports-calvert-lewin-everton_7445988.jpg?20270101223511",
+      "excerpt": "Leeds striker Dominic Calvert-Lewin said his goal against former club Everton was about \"more than football\" after revealing the emotional toll of receiving death threats in the wake of his Toffees' exit.",
+      "published_label": "01 January 2027 · 22:17",
+      "published_iso": "2027-01-01T22:17:00+00:00",
+      "byline": "Sam Blitz",
+      "body": [
+        "Leeds striker Dominic Calvert-Lewin said his goal against former club Everton was about \"more than football\" after revealing the emotional toll of receiving death threats in the wake of his Toffees' exit.",
+        "Calvert-Lewin scored one and set up another in Leeds' 3-1 win over Everton on Friday Night Football, with the England international revealing how much the strike meant to him personally.",
+        "The 29-year-old spoke about an incident in May 2025, when his wife, Sandra, posted on Instagram defending him after his final match at Goodison Park. Leeds 3-1 Everton - report and highlights As it happened | Teams | Stats Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
+        "\"It was a difficult ending to my Everton career,\" Calvert-Lewin told Sky Sports . \"I was there a long time and for me, this is football."
+      ]
+    },
+    {
+      "slug": "13629206",
+      "title": "Papers: Man Utd open talks for defender amid PSG interest",
+      "url": "https://www.skysports.com/football/news/13629206/man-utd-open-talks-with-paris-fc-to-sign-defender-mohamed-sylla-with-psg-also-interested-paper-talk",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/08/768x432/skysports-paper-talk-football_7317647.jpg?20260809160824",
+      "excerpt": "The top stories and transfer rumours from Saturday's newspapers... TRANSFERS",
+      "published_label": "01 January 2027 · 22:15",
+      "published_iso": "2027-01-01T22:15:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "The top stories and transfer rumours from Saturday's newspapers... TRANSFERS",
+        "Manchester United have opened talks with Paris FC for 17-year-old defender Mohamed Sylla, with Paris Saint-Germain also interested - L'Equipe.",
+        "Manchester United have sanctioned the sale of Harry Amass in the January transfer window to free up squad space and finances - The Sun.",
+        "Lisandro Martinez's preferred choice for his next club is Atletico Madrid with the defender's contract set to expire in the summer - The Times. Transfer Centre LIVE! | Latest on YOUR PL club! Got Sky? Watch LIVE football on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW"
+      ]
+    },
+    {
+      "slug": "13629238",
+      "title": "Calvert-Lewin opens up on threats aimed at family after Everton exit",
+      "url": "https://www.skysports.com/football/video/13629238/dominic-calvert-lewin-describes-win-as-more-than-football-after-difficult-end-to-everton-career",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/27/01/2048x1152/skysports-lewin-dominic-calvert_7445974.jpg?20270101221704",
+      "excerpt": "Dominic Calvert-Lewin described Leeds’ win as being ‘more than football’, after a difficult end to his Everton career, where his family received online abuse.",
+      "published_label": "01 January 2027 · 22:09",
+      "published_iso": "2027-01-01T22:09:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Dominic Calvert-Lewin described Leeds’ win as being ‘more than football’, after a difficult end to his Everton career, where his family received online abuse."
+      ]
+    },
+    {
+      "slug": "13629236",
+      "title": "Leeds dominate Everton as Calvert-Lewin haunts former side",
+      "url": "https://www.skysports.com/football/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/27/01/2048x1152/skysports-premier-league-everton_7445967.jpg?20270101220629",
+      "excerpt": "FREE TO WATCH: Highlights from the Premier League match between Leeds and Everton.",
+      "published_label": "01 January 2027 · 22:04",
+      "published_iso": "2027-01-01T22:04:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "FREE TO WATCH: Highlights from the Premier League match between Leeds and Everton."
+      ]
+    },
+    {
+      "slug": "13626788",
+      "title": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
+      "url": "https://www.skysports.com/football/news/13626788/leeds-3-1-everton-dominic-calvert-lewin-shines-and-jordan-pickford-has-difficult-night-as-daniel-farkes-move-fourth",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/27/01/2048x1152/skysports-leeds-everton_7445961.jpg?20270101214811",
+      "excerpt": "Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order.",
+      "published_label": "01 January 2027 · 22:00",
+      "published_iso": "2027-01-01T22:00:00+00:00",
+      "byline": "Sam Blitz",
+      "body": [
+        "Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order.",
+        "David Moyes' Everton were booed off by their fans again as Leeds raced into a 3-0 first-half lead for the second game in a row. It was men against boys throughout, starting with the opener after nine minutes.",
+        "Pickford's long ball out was poor and Nico Elvedi played one simple long pass up to Calvert-Lewin on the edge of the Everton box. He set up Noah Okafor, who slid a shot past Pickford at the near post. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
+        "Leeds were rampant with Calvert-Lewin missing a big chance at the back post. But the second came as Sean Longstaff curled home a sumptuous second from the edge of the box, after Everton called for a foul on Merlin Rohl from Gabriel Gudmundsson in the build-up."
+      ]
+    },
+    {
+      "slug": "13629232",
+      "title": "'The highlight of their match so far!' - Alcaraz pulls one back for Everton",
+      "url": "https://www.skysports.com/football/video/13629232/goal-c-alcaraz-leeds-3-1-everton",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/27/01/2048x1152/skysports-premier-league-everton_7445960.jpg?20270101214719",
+      "excerpt": "Charly Alcaraz pulls one back for Everton against Leeds in the Premier League.",
+      "published_label": "01 January 2027 · 21:45",
+      "published_iso": "2027-01-01T21:45:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Charly Alcaraz pulls one back for Everton against Leeds in the Premier League."
+      ]
+    },
+    {
+      "slug": "13629224",
+      "title": "Ronaldo misses chances as Al Hilal move six clear of Al Nassr",
+      "url": "https://www.skysports.com/football/video/13629224/al-nassr-0-1-al-hilal-saudi-pro-league-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/27/01/2048x1152/skysports-football-al-nassr_7445936.jpg?20270101205358",
+      "excerpt": "Highlights of Al Nassr against Al Hilal in the Saudi Pro League.",
+      "published_label": "01 January 2027 · 20:49",
+      "published_iso": "2027-01-01T20:49:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of Al Nassr against Al Hilal in the Saudi Pro League."
+      ]
+    },
+    {
+      "slug": "13628877",
+      "title": "Burnley match 2026 home win total with New Year's Day fightback",
+      "url": "https://www.skysports.com/football/news/13628877/burnley-4-2-sheffield-united-clarets-match-2026-home-win-total-with-new-years-day-fightback",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/27/01/2048x1152/skysports-burnley-sheffield-united_7445896.jpg?20270101194651",
+      "excerpt": "Burnley began the new year with a dramatic comeback from two goals down to beat Sheffield United 4-2.",
+      "published_label": "01 January 2027 · 19:20",
+      "published_iso": "2027-01-01T19:20:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Burnley began the new year with a dramatic comeback from two goals down to beat Sheffield United 4-2.",
+        "It was a victory that ensured the Clarets, on New Year's Day, have already equalled their tally of home league wins from the entirety of 2026 as they built on the success over Lincoln three days prior, which ended an unwanted 14-month streak.",
+        "But the Championship clash could hardly have got off to a worse start for the hosts as Jordan Ayew tapped in at the back post after 52 seconds. Watch FREE Championship highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺",
+        "The 35-year-old was perfectly placed to finish following Rhys Norrington-Davies' flick-on and net a sixth goal of the season."
+      ]
     },
     {
       "slug": "13629116",
@@ -613,164 +765,6 @@
         "Jack Rudoni had levelled between those two goals, but Fabio Carvalho added the crucial third for Brentford just two minutes after his introduction to seal a first win in three for Brentford and a third away win in their last four. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
         "Struggling Coventry, who have now conceded 40 goals in 18 league games, ended the game with 10 men, after former Bees midfielder Frank Onyeka was sent off for a second yellow card."
       ]
-    },
-    {
-      "slug": "13626747",
-      "title": "Bournemouth end winless run to keep Palace in drop zone",
-      "url": "https://www.skysports.com/football/news/13626747/crystal-palace-0-2-bournemouth-david-brooks-and-justin-kluivert-score-as-cherries-snap-winless-run-at-selhurst-park",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-david-brooks-bournemouth_7444704.jpg?20261230213505",
-      "excerpt": "Bournemouth ended their seven-game winless run with a 2-0 victory over Crystal Palace at Selhurst Park, leaving Thomas Frank's side to finish 2026 in the Premier League relegation zone.",
-      "published_label": "30 December 2026 · 21:30",
-      "published_iso": "2026-12-30T21:30:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Bournemouth ended their seven-game winless run with a 2-0 victory over Crystal Palace at Selhurst Park, leaving Thomas Frank's side to finish 2026 in the Premier League relegation zone.",
-        "Marco Rose's side had to be patient for their breakthrough with substitute David Brooks firing in on the rebound with a clever finish on 72 minutes before Justin Kluivert doubled their lead from the penalty spot in stoppage-time to lift them up to 10th in the table.",
-        "Bournemouth were fortunate not to be down to 10 men in the first half after defender James Hill was spared a second booking for a challenge on Palace striker Jorgen Strand Larsen that went unpunished. Hill was later forced off with a head injury before the break. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "Evann Guessand should have scored a late equaliser for Palace when it was 1-0 but the substitute fired well over from a golden opportunity as the home side's six-match unbeaten run came to an end in disappointing fashion, finishing the match with one shot on target."
-      ]
-    },
-    {
-      "slug": "13626753",
-      "title": "Newcastle's fortress crumbles again to surrender two-goal lead in Forest draw",
-      "url": "https://www.skysports.com/football/news/13626753/newcastle-2-2-nottingham-forest-magpies-booed-off-after-blowing-two-goal-half-time-lead-through-harvey-barnes-double",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-morgan-gibbs-white_7444657.jpg?20261230210535",
-      "excerpt": "Newcastle's dismal home record was extended by a resurgent Nottm Forest side who came from two goals down to snatch a 2-2 draw at St James’ Park in a classic game of two halves.",
-      "published_label": "30 December 2026 · 21:30",
-      "published_iso": "2026-12-30T21:30:00+00:00",
-      "byline": "Ron Walker",
-      "body": [
-        "Newcastle's dismal home record was extended by a resurgent Nottm Forest side who came from two goals down to snatch a 2-2 draw at St James’ Park in a classic game of two halves.",
-        "The Magpies looked home and hosed by the interval, in what would have been just their third home win of the season, after Harvey Barnes helped them race into a two-goal lead inside the opening 20 minutes with a pair of fine finishes.",
-        "He first fired home a rebound from the edge of the box before nodding in his ninth goal in eight games 10 minutes later from Malick Thiaw's flick-on.",
-        "Newcastle should have had the game wrapped up inside half an hour against a limp Forest outfit when an unmarked Jacob Murphy headed straight at Matz Sels."
-      ]
-    },
-    {
-      "slug": "13626749",
-      "title": "Arsenal edge past Fulham to go six clear as pressure heaps on Arbeloa",
-      "url": "https://www.skysports.com/football/news/13626749/fulham-1-2-arsenal-gunners-go-six-points-clear-at-top-of-premier-league-as-pressure-mounts-on-alvaro-arbeloa",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-christos-tzolis-arsenal_7444607.jpg?20261230202040",
-      "excerpt": "Arsenal moved six points clear at the top of the Premier League with a 2-1 victory over Fulham, increasing the pressure of Alvaro Arbeloa at Craven Cottage.",
-      "published_label": "30 December 2026 · 21:28",
-      "published_iso": "2026-12-30T21:28:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Arsenal moved six points clear at the top of the Premier League with a 2-1 victory over Fulham, increasing the pressure of Alvaro Arbeloa at Craven Cottage.",
-        "A run of nine league games without a win led to speculation Arbeloa was clinging to his job in west London ahead of the visit of Arsenal but Fulham did threaten an upset when Shea Charles' cross picked out Calvin Bassey, and the defender slammed the ball home from close range in the 12th minute as Arsenal's defensive woes continued.",
-        "However, the champions responded just eight minutes later as Piero Hincapie slid in to convert Noni Madueke's cross for the equaliser. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "The turnaround was complete just before the break when David Raya's superb throw from inside his own penalty box released Kai Havertz. Antonee Robinson should have done better defending the throw but Havertz got the better of him on the edge of Fulham's box before teeing up Christos Tzolis to give the Gunners the lead heading into the break."
-      ]
-    },
-    {
-      "slug": "13628669",
-      "title": "Neville: Poch won't let Rashford go... he's too valuable to Man Utd",
-      "url": "https://www.skysports.com/football/video/13628669/gary-neville-mauricio-pochettino-wont-let-marcus-rashford-go-hes-too-valuable-to-man-utd",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-man-utd_7444511.jpg?20261230175637",
-      "excerpt": "Gary Neville has his say on whether Mauricio Pochettino will let Marcus Rashford depart Manchester United in January.",
-      "published_label": "30 December 2026 · 17:50",
-      "published_iso": "2026-12-30T17:50:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Gary Neville has his say on whether Mauricio Pochettino will let Marcus Rashford depart Manchester United in January."
-      ]
-    },
-    {
-      "slug": "13628262",
-      "title": "Bristol City appoint Ramsey as head coach",
-      "url": "https://www.skysports.com/football/news/13628262/aaron-ramsey-appointed-bristol-city-head-coach-former-cardiff-city-captain-joins-robins-from-oxford-united",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-aaron-ramsey-bristol-city_7443608.jpg?20261229113252",
-      "excerpt": "Oxford United boss and former Wales captain Aaron Ramsey has been named as the new head coach of Bristol City on a three-and-a-half-year contract.",
-      "published_label": "30 December 2026 · 17:00",
-      "published_iso": "2026-12-30T17:00:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "Oxford United boss and former Wales captain Aaron Ramsey has been named as the new head coach of Bristol City on a three-and-a-half-year contract.",
-        "The 36-year-old joins the Robins only 30 games into his managerial career, having taken over at Oxford in June following their relegation from the Championship.",
-        "Ramsey made an immediate impact at the Kassam Stadium, losing only three of his 21 league games in charge and leading them to third in the League One table.",
-        "As a player, he came through the ranks at City's arch-rivals Cardiff before moving to Arsenal for around £5m in 2008, and later returned to south Wales in 2023. Transfer Centre LIVE! | Latest Championship news and rumours FREE Championship highlights | Championship fixtures & scores Got Sky? Watch EFL games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺"
-      ]
-    },
-    {
-      "slug": "13618362",
-      "title": "Meet the ex-Barnet coach now one of football's most exciting tacticians",
-      "url": "https://www.skysports.com/football/news/13618362/dick-schreuder-interview-nec-nijmegen-tactics-explained-and-the-journey-from-barnet-to-mls-with-sporting-kansas-city",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/11/2048x1152/skysports-dick-schreuder-nec-nijmegen_7420503.jpg?20261130124427",
-      "excerpt": "NEC Nijmegen had re-established themselves as a respectable Eredivisie side but it took Dick Schreuder’s arrival at the start of last season to propel the club to a new level, while playing some of the most innovative and entertaining footb…",
-      "published_label": "30 December 2026 · 11:30",
-      "published_iso": "2026-12-30T11:30:00+00:00",
-      "byline": "Adam Bate",
-      "body": [
-        "NEC Nijmegen had re-established themselves as a respectable Eredivisie side but it took Dick Schreuder’s arrival at the start of last season to propel the club to a new level, while playing some of the most innovative and entertaining football in Europe.",
-        "Schreuder's side defied their modest budget to become a dominant possession team, winning the ball back high up the pitch more often than anyone in the Eredivisie as they finished in third place. NEC were the second highest scorers in the competition too.",
-        "It was the first top-three finish in 43 years for a club that was in the second tier as recently as 2021. This week, Schreuder was headhunted by Major League Soccer side Sporting Kansas City. But just before that came the chance to talk to the reigning Dutch coach of the year to find out about his different way of playing.",
-        "\"It is so difficult to explain because sometimes I do not understand it myself,\" Schreuder tells Sky Sports . But think marauding centre-backs, switches of position to move the opposition around, and a willingness to take risks with and without the ball."
-      ]
-    },
-    {
-      "slug": "13628095",
-      "title": "How to watch every midweek PL game on Sky Sports this week",
-      "url": "https://www.skysports.com/football/news/13628095/premier-league-watch-every-game-of-midweek-matchweek-18-festive-fixtures-on-sky-sports-and-stream-with-no-contract-on-now",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/768x432/skysports-premier-league-manchester-city_7421293.jpg?20261201115559",
-      "excerpt": "The festive football in the Premier League continues tonight – and you can watch every match on Sky Sports.",
-      "published_label": "30 December 2026 · 09:10",
-      "published_iso": "2026-12-30T09:10:00+00:00",
-      "byline": "Sky Sports",
-      "body": [
-        "The festive football in the Premier League continues tonight – and you can watch every match on Sky Sports.",
-        "There are then SEVEN live matches on Wednesday December 30. Five games kick-off at 7.30pm, including the London derby between league leaders Arsenal at struggling Fulham and Manchester United host Sunderland to close out 2026. Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Latest Sky Sports deals or stream PL games with no contract 📺",
-        "The other two matches kick-off at 8.15pm and include Liverpool's trip to Aston Villa as fourth faces fifth.",
-        "If you are a Sky Sports subscriber, you can also watch all the action on the Sky Sports app ."
-      ]
-    },
-    {
-      "slug": "13628583",
-      "title": "Benfica come from behind to beat Sporting 3-1 in thrilling Lisbon derby",
-      "url": "https://www.skysports.com/football/video/13628583/benfica-3-1-sporting-lisbon-liga-portugal-highlights",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-benfica-sporting_7444233.jpg?20261230080003",
-      "excerpt": "Watch highlights as Benfica came from a goal down to defeat city rivals Sporting 3-1 at the Estádio da Luz, keeping their title push firmly on track.",
-      "published_label": "30 December 2026 · 07:44",
-      "published_iso": "2026-12-30T07:44:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Watch highlights as Benfica came from a goal down to defeat city rivals Sporting 3-1 at the Estádio da Luz, keeping their title push firmly on track."
-      ]
-    },
-    {
-      "slug": "13628580",
-      "title": "What a knee-slide! Savage celebrates dramatic Peterborough win in style",
-      "url": "https://www.skysports.com/football/video/13628580/robbie-savage-celebrates-peterboroughs-last-gasp-win-with-epic-knee-slide",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-robbie-savage-knee_7444227.jpg?20261230073017",
-      "excerpt": "Robbie Savage celebrates Peterborough's late winner at Reading in the only way he knows how - with a knee-slide in front of the fans.",
-      "published_label": "30 December 2026 · 07:20",
-      "published_iso": "2026-12-30T07:20:00+00:00",
-      "byline": "Sky Sports",
-      "kind": "video",
-      "body": [
-        "Robbie Savage celebrates Peterborough's late winner at Reading in the only way he knows how - with a knee-slide in front of the fans."
-      ]
-    },
-    {
-      "slug": "aston-villa-vs-liverpool-top-four-six-pointer-at-villa-park",
-      "title": "Aston Villa vs Liverpool: Top-Four Six-Pointer at Villa Park",
-      "url": "https://www.sportytrader.com/en/news/aston-villa-vs-liverpool-top-four-six-pointer-at-villa-park/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/darts/2027-world-championship-r3-recap.webp",
-      "excerpt": "Aston Villa and Liverpool renew their rivalry at Villa Park on Matchday 18 of the Premier League, with both sides chasing a place in the top four as they look to finish 2",
-      "published_label": "30 December 2026 · 05:00",
-      "published_iso": "2026-12-30T05:00:00+00:00",
-      "byline": "Thobelani Moyo"
     }
   ]
 }
