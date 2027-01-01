@@ -1,79 +1,10 @@
 {
-  "synced_at": "2026-12-31T23:37:30+00:00",
+  "synced_at": "2027-01-01T06:56:07+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
-    {
-      "slug": "13621978",
-      "title": "Wolves drop out of top two after draw at Watford",
-      "url": "https://www.skysports.com/football/news/13621978/watford-0-0-wolves-adam-armstrong-sees-late-red-in-goalless-draw",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13628415",
-      "title": "'Leeds at the double' - Justin adds to scoresheet at Hull",
-      "url": "https://www.skysports.com/football/video/13628415/goal-j-justin-37-hull-0-2-leeds",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13628411",
-      "title": "Blackburn claim three points at 10-man Wrexham",
-      "url": "https://www.skysports.com/football/video/13628411/wrexham-0-1-blackburn-rovers-championship-highlights",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13628409",
-      "title": "Leeds lead inside FIVE minutes with Calvert-Lewin pen!",
-      "url": "https://www.skysports.com/football/video/13628409/goal-d-calvert-lewin-pen-hull-0-1-leeds",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13621951",
-      "title": "Gudjohnsen fires Blackburn past Wrexham",
-      "url": "https://www.skysports.com/football/news/13621951/wrexham-0-1-blackburn-andri-gudjohnsen-heads-in-second-half-winner-for-rovers",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13619995",
-      "title": "The stories that defined sport in 2026",
-      "url": "https://www.skysports.com/football/news/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
     {
       "slug": "13628381",
       "title": "Parkinson on setting standards that help Wrexham's Premier League bid",
@@ -186,6 +117,17 @@
       ]
     },
     {
+      "slug": "bedingham-182-masterclass-south-africa-vs-england-2nd-test",
+      "title": "Bedingham Palace: 182-Run Masterclass Saves South Africa’s Series Agai",
+      "url": "https://www.sportytrader.com/en-za/news/bedingham-182-masterclass-south-africa-vs-england-2nd-test/",
+      "source": "SportyTrader",
+      "image": "https://static.sportytrader.com/images/news/football/2026/jackson_and_isak.webp",
+      "excerpt": "South Africa’s Test series against England was hanging by a thread at SuperSport Park until David Bedingham turned the tie on its head with a stunning knock to help the P",
+      "published_label": "31 December 2026 · 07:00",
+      "published_iso": "2026-12-31T07:00:00+00:00",
+      "byline": "Devesh Jaganath"
+    },
+    {
       "slug": "13627820",
       "title": "What unmissable sporting moments are coming up in 2027?",
       "url": "https://www.skysports.com/football/news/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
@@ -201,17 +143,6 @@
         "There is more to the story, though. Amidst the hectic festive schedule, Mikel Arteta's side have won just three of their last 10 games in all competitions, drawing six and suffering a damaging 4-2 loss to Real Madrid at the Emirates. Got Sky? Watch live sport in 2027 on the Sky Sports app Not got Sky? Latest Sky Sports deals or stream contract-free with NOW",
         "Performances like the one against Mourinho's men cast some doubt over their ability to surpass the final frontier and win the Champions League. Gunners fans will need no reminding of their painful penalty-shootout loss to Paris Saint-Germain, and becoming the second team in the capital to conquer Europe will be close to the top of their 2027 wishlist."
       ]
-    },
-    {
-      "slug": "bedingham-182-masterclass-south-africa-vs-england-2nd-test",
-      "title": "Bedingham Palace: 182-Run Masterclass Saves South Africa’s Series Agai",
-      "url": "https://www.sportytrader.com/en-za/news/bedingham-182-masterclass-south-africa-vs-england-2nd-test/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/football/2026/jackson_and_isak.webp",
-      "excerpt": "South Africa’s Test series against England was hanging by a thread at SuperSport Park until David Bedingham turned the tie on its head with a stunning knock to help the P",
-      "published_label": "31 December 2026 · 05:00",
-      "published_iso": "2026-12-31T05:00:00+00:00",
-      "byline": "Devesh Jaganath"
     },
     {
       "slug": "13628812",
@@ -485,6 +416,23 @@
       ]
     },
     {
+      "slug": "13626743",
+      "title": "Thiago plays key role as Brentford overcome 10-man Coventry",
+      "url": "https://www.skysports.com/football/news/13626743/coventry-x-x-brentford",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-igor-thiago-brentford_7444606.jpg?20261230202003",
+      "excerpt": "Igor Thiago scored one goal and set up the other two as Brentford earned a 3-1 victory over 10-man Coventry.",
+      "published_label": "30 December 2026 · 21:30",
+      "published_iso": "2026-12-30T21:30:00+00:00",
+      "byline": "Dan Long",
+      "body": [
+        "Igor Thiago scored one goal and set up the other two as Brentford earned a 3-1 victory over 10-man Coventry.",
+        "The Brazilian striker provided the assist for Jaidon Anthony to score a stylish opener at the Coventry Building Society Arena, then converted a penalty to score his first league goal away from home since February 28.",
+        "Jack Rudoni had levelled between those two goals, but Fabio Carvalho added the crucial third for Brentford just two minutes after his introduction to seal a first win in three for Brentford and a third away win in their last four. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
+        "Struggling Coventry, who have now conceded 40 goals in 18 league games, ended the game with 10 men, after former Bees midfielder Frank Onyeka was sent off for a second yellow card."
+      ]
+    },
+    {
       "slug": "13626747",
       "title": "Bournemouth end winless run to keep Palace in drop zone",
       "url": "https://www.skysports.com/football/news/13626747/crystal-palace-0-2-bournemouth-david-brooks-and-justin-kluivert-score-as-cherries-snap-winless-run-at-selhurst-park",
@@ -516,23 +464,6 @@
         "The Magpies looked home and hosed by the interval, in what would have been just their third home win of the season, after Harvey Barnes helped them race into a two-goal lead inside the opening 20 minutes with a pair of fine finishes.",
         "He first fired home a rebound from the edge of the box before nodding in his ninth goal in eight games 10 minutes later from Malick Thiaw's flick-on.",
         "Newcastle should have had the game wrapped up inside half an hour against a limp Forest outfit when an unmarked Jacob Murphy headed straight at Matz Sels."
-      ]
-    },
-    {
-      "slug": "13626743",
-      "title": "Thiago plays key role as Brentford overcome 10-man Coventry",
-      "url": "https://www.skysports.com/football/news/13626743/coventry-x-x-brentford",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-igor-thiago-brentford_7444606.jpg?20261230202003",
-      "excerpt": "Igor Thiago scored one goal and set up the other two as Brentford earned a 3-1 victory over 10-man Coventry.",
-      "published_label": "30 December 2026 · 21:30",
-      "published_iso": "2026-12-30T21:30:00+00:00",
-      "byline": "Dan Long",
-      "body": [
-        "Igor Thiago scored one goal and set up the other two as Brentford earned a 3-1 victory over 10-man Coventry.",
-        "The Brazilian striker provided the assist for Jaidon Anthony to score a stylish opener at the Coventry Building Society Arena, then converted a penalty to score his first league goal away from home since February 28.",
-        "Jack Rudoni had levelled between those two goals, but Fabio Carvalho added the crucial third for Brentford just two minutes after his introduction to seal a first win in three for Brentford and a third away win in their last four. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
-        "Struggling Coventry, who have now conceded 40 goals in 18 league games, ended the game with 10 men, after former Bees midfielder Frank Onyeka was sent off for a second yellow card."
       ]
     },
     {
@@ -655,8 +586,8 @@
       "source": "SportyTrader",
       "image": "https://static.sportytrader.com/images/news/darts/2027-world-championship-r3-recap.webp",
       "excerpt": "Aston Villa and Liverpool renew their rivalry at Villa Park on Matchday 18 of the Premier League, with both sides chasing a place in the top four as they look to finish 2",
-      "published_label": "30 December 2026 · 05:00",
-      "published_iso": "2026-12-30T05:00:00+00:00",
+      "published_label": "30 December 2026 · 07:00",
+      "published_iso": "2026-12-30T07:00:00+00:00",
       "byline": "Thobelani Moyo"
     },
     {
@@ -739,26 +670,132 @@
       ]
     },
     {
-      "slug": "southampton-vs-west-ham-spygate-sackings-and-35-point-purgatory",
-      "title": "Southampton vs West Ham: Spygate, Sackings, and 35-Point Purgatory",
-      "url": "https://www.sportytrader.com/en/news/southampton-vs-west-ham-spygate-sackings-and-35-point-purgatory/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/football/2027/spurs-vs-brighton-md18.webp",
-      "excerpt": "West Ham have burned through four managers in two years. Southampton are carrying a four-point deduction for spying on opponents. Both sit on 35 points, outside the play-",
-      "published_label": "29 December 2026 · 06:00",
-      "published_iso": "2026-12-29T06:00:00+00:00",
-      "byline": "Geoffrey Ejiga"
+      "slug": "13621978",
+      "title": "Wolves drop out of top two after draw at Watford",
+      "url": "https://www.skysports.com/football/news/13621978/watford-0-0-wolves-adam-armstrong-sees-late-red-in-goalless-draw",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-watford-wolves_7443934.jpg?20261229211259",
+      "excerpt": "Wolves were booed off by their travelling fans after a gritty 0-0 draw at Watford, their fourth game without a win.",
+      "published_label": "29 December 2026 · 21:45",
+      "published_iso": "2026-12-29T21:45:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Wolves were booed off by their travelling fans after a gritty 0-0 draw at Watford, their fourth game without a win.",
+        "Reduced to 10 men after top scorer Adam Armstrong's late dismissal for two bookings, Cesar Peixoto's men dropped out of the automatic promotion places.",
+        "Before kick-off, Watford head coach Edward Iordanescu had warned: \"We face one of the strongest teams in the Championship, a team with the ambition and quality to achieve promotion, and I believe they will.\"",
+        "But for long periods Wolves, wounded after taking only two points from three earlier games either side of Christmas, did not play with the conviction of a team heading for a swift return to the Premier League."
+      ]
     },
     {
-      "slug": "tottenham-vs-brighton-premier-league-de-zerbi-first-clash-former-club",
-      "title": "Tottenham vs Brighton: “No Regrets” - De Zerbi On First Clash Against",
-      "url": "https://www.sportytrader.com/en-gb/news/tottenham-vs-brighton-premier-league-de-zerbi-first-clash-former-club/",
-      "source": "SportyTrader",
-      "image": "https://static.sportytrader.com/images/news/cricket/ind-vs-sl-3rd-t20i-sooryavanshi.webp",
-      "excerpt": "Roberto De Zerbi has insisted he has “no regrets” about his Brighton & Hove Albion departure as he prepares to go head-to-head with his former employers - who are absolut",
-      "published_label": "29 December 2026 · 03:15",
-      "published_iso": "2026-12-29T03:15:00+00:00",
-      "byline": "Devesh Jaganath"
+      "slug": "13628415",
+      "title": "'Leeds at the double' - Justin adds to scoresheet at Hull",
+      "url": "https://www.skysports.com/football/video/13628415/goal-j-justin-37-hull-0-2-leeds",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-premier-league_7443887.jpg?20261229201555",
+      "excerpt": "James Justin buries his shot into the back of the net as he puts Leeds 2-0 at Hull.",
+      "published_label": "29 December 2026 · 20:12",
+      "published_iso": "2026-12-29T20:12:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "James Justin buries his shot into the back of the net as he puts Leeds 2-0 at Hull."
+      ]
+    },
+    {
+      "slug": "13628411",
+      "title": "Blackburn claim three points at 10-man Wrexham",
+      "url": "https://www.skysports.com/football/video/13628411/wrexham-0-1-blackburn-rovers-championship-highlights",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-wrexham-blacburn_7443876.jpg?20261229200230",
+      "excerpt": "Highlights of the Sky Bet Championship match between Wrexham and Blackburn.",
+      "published_label": "29 December 2026 · 19:58",
+      "published_iso": "2026-12-29T19:58:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Highlights of the Sky Bet Championship match between Wrexham and Blackburn."
+      ]
+    },
+    {
+      "slug": "13628409",
+      "title": "Leeds lead inside FIVE minutes with Calvert-Lewin pen!",
+      "url": "https://www.skysports.com/football/video/13628409/goal-d-calvert-lewin-pen-hull-0-1-leeds",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-football-premier-league_7443863.jpg?20261229195033",
+      "excerpt": "Dominic Calvert-Lewin puts Leeds ahead early on after they were awarded a penalty for a Matt Crooks handball in the box.",
+      "published_label": "29 December 2026 · 19:53",
+      "published_iso": "2026-12-29T19:53:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Dominic Calvert-Lewin puts Leeds ahead early on after they were awarded a penalty for a Matt Crooks handball in the box."
+      ]
+    },
+    {
+      "slug": "13621951",
+      "title": "Gudjohnsen fires Blackburn past Wrexham",
+      "url": "https://www.skysports.com/football/news/13621951/wrexham-0-1-blackburn-andri-gudjohnsen-heads-in-second-half-winner-for-rovers",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-blackb-blackburn_7443847.jpg?20261229192759",
+      "excerpt": "Andri Gudjohnsen put Wrexham to the sword once again as Blackburn ended a five-match winless run with a 1-0 Sky Bet Championship victory that halted the Red Dragons' play-off charge.",
+      "published_label": "29 December 2026 · 19:45",
+      "published_iso": "2026-12-29T19:45:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Andri Gudjohnsen put Wrexham to the sword once again as Blackburn ended a five-match winless run with a 1-0 Sky Bet Championship victory that halted the Red Dragons' play-off charge.",
+        "Gudjohnsen, who scored both goals in a 2-0 Rovers win over Wrexham back in October, marked his return to the starting line-up after illness by heading in his 12th league goal of the season just before the hour on a wet and windy night in north Wales.",
+        "Any hopes of a Wrexham fightback were dealt a major blow when Nathan Broadhead was shown a straight red card for a reckless lunge on Yuri Ribeiro 15 minutes after the goal, and Blackburn hung on for a vital three points as Wrexham lost for only the second time in their last 11 matches. Watch FREE Championship highlights | Latest EFL news and rumours Not got Sky? Latest Sky Sports deals or stream EFL games with no contract 📺",
+        "Wrexham came into the match having dropped only two points from their last six at home as Phil Parkinson's men looked to muscle their way into the top eight. Their first-half performance lacked the verve of a side top of the Championship's form table, but they nevertheless had enough chances to be leading at the break."
+      ]
+    },
+    {
+      "slug": "13619995",
+      "title": "The stories that defined sport in 2026",
+      "url": "https://www.skysports.com/football/news/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-eoy-eoy-2026-end-of-year_7428551.jpg?20261209093138",
+      "excerpt": "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting year. Here, Sky Sports looks back at some of the biggest stories…",
+      "published_label": "25 December 2026 · 08:00",
+      "published_iso": "2026-12-25T08:00:00+00:00",
+      "byline": "Sky Sports writers",
+      "body": [
+        "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting year. Here, Sky Sports looks back at some of the biggest stories that shaped sport in 2026... England come up short at the World Cup",
+        "A recap of 2026 would not be complete without delving into England's World Cup travails - not that any of us want to.",
+        "A stellar campaign, spearheaded by the goals of Harry Kane and Jude Bellingham, gave England fans so many moments to remember. Kane's wonderstrike against DR Congo, THAT night at the Azteca, and Bellingham's extra-time heroics against Norway, to name just a few.",
+        "But it ended in the most painful way. After head coach Thomas Tuchel's much-maligned substitution - bringing goalscorer and winger Anthony Gordon off for centre-back Ezri Konsa - Argentina piled on the pressure, and Lionel Messi manufactured two goals in seven minutes, consigning England to a 2-1 loss and preventing them from reaching a first World Cup final since 1966."
+      ]
+    },
+    {
+      "slug": "13622399",
+      "title": "BEST Premier League goals of 2026: Cherki, Szoboszlai and more!",
+      "url": "https://www.skysports.com/football/video/13622399/sensational-the-best-premier-league-goals-of-2026-rayan-cherki-dominik-szoboszlai-and-more",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-best-goal-2026-pl_7429725.jpg?20261210145309",
+      "excerpt": "Take a look at our picks of the best Premier League goals of 2026, including strikes from Rayan Cherki, Dominik Szoboszlai and more.",
+      "published_label": "25 December 2026 · 06:00",
+      "published_iso": "2026-12-25T06:00:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Take a look at our picks of the best Premier League goals of 2026, including strikes from Rayan Cherki, Dominik Szoboszlai and more."
+      ]
+    },
+    {
+      "slug": "13622048",
+      "title": "January transfer window 2027 - all you need to know ahead of opening",
+      "url": "https://www.skysports.com/football/news/13622048/january-transfer-window-2027-when-does-the-window-open-and-when-is-deadline-day-for-premier-league-efl-and-more",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/25/09/2048x1152/skysports-graphic-transfers_7009869.jpg?20250903091502",
+      "excerpt": "The 2027 January transfer window is looming and these are the key dates you need to know.",
+      "published_label": "18 December 2026 · 10:00",
+      "published_iso": "2026-12-18T10:00:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "The 2027 January transfer window is looming and these are the key dates you need to know.",
+        "You can follow all the latest transfer news on the go in the Sky Sports Transfer Centre live blog.",
+        "Looking for dedicated news about your club? Bookmark your Premier League club's page for live updates and transfer developments or track the latest news from the Championship, League One and League Two . For WSL news and Scottish Premiership news , Sky Sports also has you covered. When is the January transfer window in England?",
+        "The winter transfer window opens for Premier League and EFL clubs on Friday January 1."
+      ]
     }
   ]
 }
