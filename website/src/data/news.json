@@ -1,81 +1,10 @@
 {
-  "synced_at": "2027-01-01T23:38:43+00:00",
+  "synced_at": "2027-01-02T06:17:25+00:00",
   "sources": {
     "SportyTrader": "https://www.sportytrader.com/en/news/",
     "Sky Sports": "https://www.skysports.com/football/news"
   },
   "items": [
-    {
-      "slug": "13629225",
-      "title": "IT'S THREE! Calvert-Lewin scores against former club Everton",
-      "url": "https://www.skysports.com/football/video/13629225/goal-d-calvert-lewin-45-leeds-3-0-everton",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13629221",
-      "title": "Longstaff STUNNER doubles Leeds' lead over Everton",
-      "url": "https://www.skysports.com/football/video/13629221/goal-s-longstaff-24-leeds-2-0-everton",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13629097",
-      "title": "Castellanos puts West Ham in front at Bristol City",
-      "url": "https://www.skysports.com/football/video/13629097/the-nightmare-start-for-aaron-ramsey-and-bristol-city-taty-castellanos-opens-scoring-for-west-ham",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13629095",
-      "title": "How important is Calvert-Lewin for Leeds and can they make Europe this season?",
-      "url": "https://www.skysports.com/football/video/13629095/leeds-how-important-is-dominic-calvert-lewin-for-leeds-form-and-can-they-make-europe-this-season",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
-    {
-      "slug": "13626605",
-      "title": "Every Premier League club's January transfer plans revealed",
-      "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-      "source": "Sky Sports",
-      "image": "https://e0.365dm.com/27/01/768x432/skysports-premier-league-badges_7445657.jpg?20270101150244",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": ""
-    },
-    {
-      "slug": "13628618",
-      "title": "Kane, Kerr, Kimi? Who is Sky Sports' 2026 STAR of the year?!",
-      "url": "https://www.skysports.com/football/video/13628618/who-is-sky-sports-2026-star-of-the-year",
-      "source": "Sky Sports",
-      "image": "",
-      "excerpt": "",
-      "published_label": "",
-      "published_iso": "",
-      "byline": "",
-      "kind": "video"
-    },
     {
       "slug": "13629242",
       "title": "Calvert-Lewin: Scoring against Everton was about more than football",
@@ -173,6 +102,21 @@
       ]
     },
     {
+      "slug": "13629225",
+      "title": "IT'S THREE! Calvert-Lewin scores against former club Everton",
+      "url": "https://www.skysports.com/football/video/13629225/goal-d-calvert-lewin-45-leeds-3-0-everton",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/27/01/2048x1152/skysports-premier-league-leeds_7445940.jpg?20270101205632",
+      "excerpt": "Dominic Calvert-Lewin scores his first Leeds goal against former club Everton.",
+      "published_label": "01 January 2027 · 20:55",
+      "published_iso": "2027-01-01T20:55:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Dominic Calvert-Lewin scores his first Leeds goal against former club Everton."
+      ]
+    },
+    {
       "slug": "13629224",
       "title": "Ronaldo misses chances as Al Hilal move six clear of Al Nassr",
       "url": "https://www.skysports.com/football/video/13629224/al-nassr-0-1-al-hilal-saudi-pro-league-highlights",
@@ -185,6 +129,21 @@
       "kind": "video",
       "body": [
         "Highlights of Al Nassr against Al Hilal in the Saudi Pro League."
+      ]
+    },
+    {
+      "slug": "13629221",
+      "title": "Longstaff STUNNER doubles Leeds' lead over Everton",
+      "url": "https://www.skysports.com/football/video/13629221/goal-s-longstaff-24-leeds-2-0-everton",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/27/01/2048x1152/skysports-premier-league-leeds_7445926.jpg?20270101203809",
+      "excerpt": "Sean Longstaff's beauty doubles Leeds' advantage over Everton in the Premier League.",
+      "published_label": "01 January 2027 · 20:33",
+      "published_iso": "2027-01-01T20:33:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Sean Longstaff's beauty doubles Leeds' advantage over Everton in the Premier League."
       ]
     },
     {
@@ -265,6 +224,21 @@
       ]
     },
     {
+      "slug": "13629097",
+      "title": "Castellanos puts West Ham in front at Bristol City",
+      "url": "https://www.skysports.com/football/video/13629097/the-nightmare-start-for-aaron-ramsey-and-bristol-city-taty-castellanos-opens-scoring-for-west-ham",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/27/01/2048x1152/skysports-castellanos-west-ham_7445665.jpg?20270101151041",
+      "excerpt": "Taty Castellanos opens the scoring early on for West Ham at Bristol City in a nightmare start for new manager Aaron Ramsey.",
+      "published_label": "01 January 2027 · 15:06",
+      "published_iso": "2027-01-01T15:06:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "Taty Castellanos opens the scoring early on for West Ham at Bristol City in a nightmare start for new manager Aaron Ramsey."
+      ]
+    },
+    {
       "slug": "13629103",
       "title": "FNF Prediction: A slow burner but Leeds to go marching on?",
       "url": "https://www.skysports.com/football/news/13629103/premier-league-predictions-and-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
@@ -279,6 +253,21 @@
         "Granted, this isn't a bet for everyone. Backing the 0-0 at half-time is an uncomfortable one. But there's something brewing in the data surrounding Premier League football on New Year's Day.",
         "Across the 32 Premier League fixtures played on January 1 over the last 10 years, there's been a noticeable drop-off from seasonal averages across key metrics, including goals, shots and cards.",
         "There have only been six New Year's Day fixtures across the last three seasons, four of which have been goalless at half-time, with just two first-half goals scored."
+      ]
+    },
+    {
+      "slug": "13629095",
+      "title": "How important is Calvert-Lewin for Leeds and can they make Europe this season?",
+      "url": "https://www.skysports.com/football/video/13629095/leeds-how-important-is-dominic-calvert-lewin-for-leeds-form-and-can-they-make-europe-this-season",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/27/01/2048x1152/skysports-leeds-calvert-lewin_7445669.jpg?20270101152130",
+      "excerpt": "The Soccer Special panel discuss Leeds' current form, whether they could clinch a European spot and how important Dominic Calvert-Lewin is to their success.",
+      "published_label": "01 January 2027 · 14:59",
+      "published_iso": "2027-01-01T14:59:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "The Soccer Special panel discuss Leeds' current form, whether they could clinch a European spot and how important Dominic Calvert-Lewin is to their success."
       ]
     },
     {
@@ -337,7 +326,13 @@
       "excerpt": "Twelve top-20 players, a defending champion without its biggest star, and a former world No. 4 competing on a protected ranking. The fifth United Cup might just be the be",
       "published_label": "1 January 2027 · 03:00",
       "published_iso": "2027-01-01T03:00:00+00:00",
-      "byline": "Geoffrey Ejiga"
+      "byline": "Geoffrey Ejiga",
+      "body": [
+        "The 2027 professional tennis season opens today, and for the fifth year running, Australia hosts the curtain-raiser.",
+        "The United Cup brings 18 nations to Perth's RAC Arena and Sydney's Ken Rosewall Arena from January 1 to 10, with each tie decided by men's singles, women's singles, and mixed doubles. Twelve of the world's top 20 players are entered (six men and six women), and the draw is stacked from Perth to Sydney.",
+        "\"Some matches, some confidence, and hopefully a win,\" Coco Gauff said ahead of her third straight United Cup. \"I always go into a tournament hoping to win.\"",
+        "Gauff and new partner Ben Shelton, both ranked world No. 4, give the USA the strongest combined ranking in the draw."
+      ]
     },
     {
       "slug": "13628381",
@@ -419,6 +414,21 @@
       ]
     },
     {
+      "slug": "13628618",
+      "title": "Kane, Kerr, Kimi? Who is Sky Sports' 2026 STAR of the year?!",
+      "url": "https://www.skysports.com/football/video/13628618/who-is-sky-sports-2026-star-of-the-year",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/26/12/2048x1152/skysports-harry-kane-josh-kerr_7444314.jpg?20261230115326",
+      "excerpt": "As year draws to a close, take a look at who Sky Sports' pundits, presenters and writers say is their sporting star for 2026.",
+      "published_label": "31 December 2026 · 12:00",
+      "published_iso": "2026-12-31T12:00:00+00:00",
+      "byline": "Sky Sports",
+      "kind": "video",
+      "body": [
+        "As year draws to a close, take a look at who Sky Sports' pundits, presenters and writers say is their sporting star for 2026."
+      ]
+    },
+    {
       "slug": "13628842",
       "title": "Carra still concerned about Liverpool despite Villa recovery",
       "url": "https://www.skysports.com/football/news/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
@@ -476,7 +486,13 @@
       "excerpt": "South Africa’s Test series against England was hanging by a thread at SuperSport Park until David Bedingham turned the tie on its head with a stunning knock to help the P",
       "published_label": "31 December 2026 · 05:00",
       "published_iso": "2026-12-31T05:00:00+00:00",
-      "byline": "Devesh Jaganath"
+      "byline": "Devesh Jaganath",
+      "body": [
+        "South Africa kept their hopes of securing a Test series victory over England alive earlier this week by beating the visitors by 191 runs at SuperSport Park in Centurion and confirming our cricket predictions .",
+        "Starting at a 20-run first-innings deficit and trailing 1-0 in the three-match series following a heavy defeat at The Wanderers, the Proteas needed a big performance from the top order, and David Bedingham rose to challenge in style.",
+        "Alongside captain Temba Bavuma, who anchored the innings with a gritty 56 to follow his first-innings 84, Bedingham absorbed England’s initial burst before producing a knock of incredible quality, displaying immaculate footwork and fearless intent.",
+        "By the time Bedingham finally fell for 182 - surpassing his previous Test high score - he had posted the best innings for a South African batter against England since Hashim Amla’s famous 201-run masterclass at Newlands in January 2016."
+      ]
     },
     {
       "slug": "13628812",
@@ -764,6 +780,23 @@
         "The Brazilian striker provided the assist for Jaidon Anthony to score a stylish opener at the Coventry Building Society Arena, then converted a penalty to score his first league goal away from home since February 28.",
         "Jack Rudoni had levelled between those two goals, but Fabio Carvalho added the crucial third for Brentford just two minutes after his introduction to seal a first win in three for Brentford and a third away win in their last four. As it happened | Teams | Stats Live Premier League table | Watch FREE PL highlights Got Sky? Watch Premier League games LIVE on your phone 📱 Not got Sky? Get Sky Sports or stream with no contract on NOW 📺",
         "Struggling Coventry, who have now conceded 40 goals in 18 league games, ended the game with 10 men, after former Bees midfielder Frank Onyeka was sent off for a second yellow card."
+      ]
+    },
+    {
+      "slug": "13626605",
+      "title": "Every Premier League club's January transfer plans revealed",
+      "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+      "source": "Sky Sports",
+      "image": "https://e0.365dm.com/27/01/768x432/skysports-premier-league-badges_7445657.jpg?20270101150244",
+      "excerpt": "Arsenal's priority in 2027 is to strengthen forward areas, including on the left side of attack, after failing to sign Morgan Rogers , Vinicius Junior and Julian Alvarez in the summer. Want more Arsenal news & video? Follow club in the Sky…",
+      "published_label": "22 December 2026 · 13:51",
+      "published_iso": "2026-12-22T13:51:00+00:00",
+      "byline": "Sky Sports",
+      "body": [
+        "Arsenal's priority in 2027 is to strengthen forward areas, including on the left side of attack, after failing to sign Morgan Rogers , Vinicius Junior and Julian Alvarez in the summer. Want more Arsenal news & video? Follow club in the Sky Sports app",
+        "Sky Sports News revealed Arsenal are stepping up their interest in RB Leipzig's Antonio Nusa ahead of the window. However, they would have to break their own transfer record to prise the £100m-plus forward away mid-season as the Bundesliga club are determined to keep the Norwegian until the summer and he does not have a release clause.",
+        "Arsenal have also been monitoring Brentford's Kevin Schade and AC Milan's Alphadjo Cisse as other options, but if they buy someone, they want a top player who can improve on what they have.",
+        "The other significant name Arsenal have been pursuing recently is Bournemouth's Alex Scott . Sky Sports News understands the Gunners would be willing to make midfield changes to beat Chelsea and Liverpool to the 23-year-old's signature."
       ]
     }
   ]
